@@ -48,6 +48,26 @@ test('selects the standard playlist for a new quiz',async({page})=>{
   await expect(page.getByRole('button',{name:'Quiz starten'})).toBeEnabled();
 });
 
+test('stops the old track and reuses the Spotify device for the next quiz',async({page})=>{
+  await mockPlayer(page);
+  const starts:string[]=[];
+  page.on('request',request=>{
+    if(request.method()==='PUT'&&request.url().includes('/me/player/play?'))starts.push(request.url());
+  });
+  await page.getByRole('button',{name:/Spielen/}).first().click();
+  const start=page.getByRole('button',{name:'Quiz starten'});
+  const pause=page.getByRole('button',{name:'Pause'});
+  await start.click();
+  await expect(pause).toBeVisible();
+  const device=await page.evaluateHandle(()=>Reflect.get(window,'quizPlayer'));
+  await page.getByRole('button',{name:'Beenden'}).click();
+  expect(await page.evaluate(()=>Reflect.get(window,'pauses'))).toBe(1);
+  await start.click();
+  await expect(pause).toBeVisible();
+  expect(starts).toHaveLength(2);
+  expect(await device.evaluate(first=>first===Reflect.get(window,'quizPlayer'))).toBe(true);
+});
+
 test('plays through the questions, resumes after a pause and stops for the review',async({page})=>{
   await mockPlayer(page);
   const starts:string[]=[];

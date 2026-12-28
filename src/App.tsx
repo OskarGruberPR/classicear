@@ -78,7 +78,8 @@ export default function App(){
  }
  function prepareQuizAudio(){
   // Preconnect without starting a track so the Start click can activate the SDK directly.
-  if(!spotifyPlayer.current)void createSpotifyPlayer().initialize().catch(()=>{});
+  const player=spotifyPlayer.current??createSpotifyPlayer();
+  if(!player.isReady())void player.initialize().catch(()=>{});
  }
  function changeQuiz(next:Session){
   setSession(next);
@@ -182,7 +183,8 @@ export default function App(){
   </details>}
  </section>}
  {screen==='quiz'&&session&&<QuizRound lang={lang} session={session} onChange={changeQuiz} controls={controls} onStop={stop} onExit={()=>{
-   stop();setSession(null);spotifyPlayer.current?.disconnect();spotifyPlayer.current=null;setScreen('play');
+   // Keep the registered Spotify device until we leave the quiz and its setup.
+   stop();setSession(null);setScreen('play');
  }}/>}
  {(screen==='spotify'||(screen==='setup'&&source==='spotify'))&&<section className="content narrow" hidden={screen!=='spotify'}><Back onClick={()=>setScreen('play')} label={t.back}/><SpotifyPlaylists lang={lang} onReady={startSpotifySetup}/></section>}
  {(screen==='local'||(screen==='setup'&&source==='local'))&&<section className="content narrow" hidden={screen!=='local'}><Back onClick={()=>setScreen('play')} label={t.back}/><div className="section-head"><div><div className="eyebrow">01 / YOUR MUSIC</div><h2>{t.local}</h2><p>{t.localHelp}</p></div></div><div className="panel upload-panel"><label className="upload"><Upload/><b>{t.import}</b><small>CSV / JSON</small><input type="file" accept=".csv,.json,application/json,text/csv" onChange={e=>void importPlaylist(e.target.files?.[0])}/></label><label className="upload"><Music2/><b>{t.audio}</b><small>MP3 / WAV / OGG</small><input type="file" multiple accept="audio/*" onChange={e=>void importAudio(e.target.files)}/></label><p>{localTracks.length} {t.ready}</p></div>
