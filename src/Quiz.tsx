@@ -21,7 +21,8 @@ function playlistPieces(playlist?:Prepared){
   })));
 }
 
-export function QuizSetup({lang,initialId,onStart,onImport,onPrepare}:{
+export function QuizSetup({lang,initialId,onStart,onImport,onPrepare,ready,playerError}:{
+  ready:boolean;playerError:string;
   lang:Language;initialId:string;onStart:(session:Session)=>void;onImport:()=>void;onPrepare:()=>void
 }){
   const de=lang==='de';
@@ -38,7 +39,7 @@ export function QuizSetup({lang,initialId,onStart,onImport,onPrepare}:{
   const [rounds,setRounds]=useState(5);
   const maximum=mode==='turns'?Math.floor(count/players.length):count;
   const length=Math.min(rounds,maximum);
-  useEffect(()=>{window.scrollTo(0,0)},[]);
+  useEffect(()=>{window.scrollTo(0,0);onPrepare()},[]);
 
   return <>
     <div className="spotify-heading"><div>
@@ -48,13 +49,13 @@ export function QuizSetup({lang,initialId,onStart,onImport,onPrepare}:{
     </div><SpotifyBrand href={playlist && spotifyUrl('playlist',playlist.id)}/></div>
     <div className="panel quiz-setup">
       <label htmlFor="quiz-list">Playlist</label>
-      <select id="quiz-list" value={playlist?.id??''} onFocus={onPrepare} onChange={e=>setId(e.target.value)}>
+      <select id="quiz-list" value={playlist?.id??''} onChange={e=>setId(e.target.value)}>
         {catalog.map(p=><option key={p.id} value={p.id}>{p.name}</option>)}
       </select>
       <div className="quiz-meta"><span>{count} {de?'verschiedene Stücke':'distinct pieces'}</span>
         <button className="text-button" onClick={onImport}>{de?'Playlist importieren':'Import playlist'}</button>
       </div>
-      <div className="year-modes" role="group" aria-label={de?'Spielmodus':'Mode'} onFocus={onPrepare}>
+      <div className="year-modes" role="group" aria-label={de?'Spielmodus':'Mode'}>
         <button aria-pressed={mode==='solo'} onClick={()=>setMode('solo')}>Solo</button>
         <button aria-pressed={mode==='turns'} onClick={()=>setMode('turns')}>{de?'Reihum':'Take turns'}</button>
         <button aria-pressed={mode==='duel'} onClick={()=>setMode('duel')}>{de?'Duell':'Duel'}</button>
@@ -77,15 +78,18 @@ export function QuizSetup({lang,initialId,onStart,onImport,onPrepare}:{
       </>}
       {maximum>0?<div className="settings-row">
         <label htmlFor="rounds">{de?(mode==='turns'?'Stücke pro Person':'Stücke pro Spiel'):(mode==='turns'?'Pieces per player':'Pieces per game')}</label>
-        <select id="rounds" value={length} onFocus={onPrepare} onChange={e=>setRounds(Number(e.target.value))}>
+        <select id="rounds" value={length} onChange={e=>setRounds(Number(e.target.value))}>
           {Array.from(new Set([1,3,5,10,15,20,maximum])).filter(v=>v<=maximum).map(v=><option key={v}>{v}</option>)}
         </select>
       </div>:<p role="alert">{mode==='turns'
         ?(de?'Ihr braucht mindestens ein vollständiges Stück pro Person.':'You need at least one complete piece per player.')
         :(de?'Ihr braucht mindestens ein vollständiges Stück.':'You need at least one complete piece.')}</p>}
     </div>
-    <button className="button primary wide" disabled={!valid||!maximum} onPointerEnter={onPrepare} onFocus={onPrepare}
-      onClick={()=>onStart({quiz:createQuiz(pool,players,length,Math.random,mode),pool})}>{de?'Quiz starten':'Start quiz'}<ArrowRight size={18}/></button>
+    {playerError?<><p role="status">{playerError}</p>
+      <button className="button primary wide" onClick={onPrepare}>{de?'Player erneut verbinden':'Retry player'}</button></>:
+      <button className="button primary wide" disabled={!ready||!valid||!maximum}
+        onClick={()=>onStart({quiz:createQuiz(pool,players,length,Math.random,mode),pool})}>
+        {ready?(de?'Quiz starten':'Start quiz'):(de?'Verbinde mit Spotify …':'Connecting to Spotify…')}<ArrowRight size={18}/></button>}
     <p className="notice">{de?'Spotify und die Systemsteuerung können den Titel verraten.':'Spotify and system controls may reveal the title.'}</p>
   </>;
 }

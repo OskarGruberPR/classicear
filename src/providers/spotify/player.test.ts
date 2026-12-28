@@ -15,6 +15,8 @@ function playbackFixture(){
   async connect(){this.handlers.get('ready')?.({device_id:this.id});return true}
   disconnect=vi.fn(()=>this.handlers.get('not_ready')?.({device_id:this.id}));
   activateElement=vi.fn(async()=>{});
+  resume=vi.fn(async()=>{});
+  getCurrentState=vi.fn(async()=>({paused:true,track_window:{current_track:{uri:'spotify:track:other'}}}));
   pause=vi.fn(async()=>{});
  }
  vi.stubGlobal('window',{Spotify:{Player:BrowserDevice}});
@@ -26,6 +28,21 @@ function playbackFixture(){
 }
 
 const missing=(reason:string)=>Response.json({error:{status:404,reason}},{status:404});
+
+it('never resumes an unrelated track after blocked autoplay and ignores late events after stop',async()=>{
+ const {player,request,devices,onError}=playbackFixture();
+ await player.play('spotify:track:quiz');
+ const blocked=devices[0].handlers.get('autoplay_failed');
+ blocked?.({});
+ expect(onError).toHaveBeenCalledWith(expect.objectContaining({code:'autoplay'}));
+ await player.play('spotify:track:quiz');
+ expect(devices[0].resume).not.toHaveBeenCalled();
+ expect(request).toHaveBeenCalledTimes(2);
+ player.stop();
+ blocked?.({});
+ expect(onError).toHaveBeenCalledOnce();
+ player.disconnect();
+});
 
 it('gives a newly announced device time to register without immediately disconnecting it',async()=>{
  const {player,request,devices}=playbackFixture();
@@ -42,7 +59,21 @@ it('gives a newly announced device time to register without immediately disconne
  player.disconnect();
 });
 
-it('re-registers a missing device once and tolerates a slow replacement mid-game',async()=>{
+it('keeps the click-activated player through two consecutive device 404s',async()=>{
+ const {player,request,devices}=playbackFixture();
+ for(let i=0;i<2;i++)request.mockResolvedValueOnce(Response.json({error:{status:404,message:'Device not found'}},{status:404}));
+ await player.initialize();
+ const pending=player.play('spotify:track:abc');
+ await vi.advanceTimersByTimeAsync(1500);
+ await pending;
+ expect(request).toHaveBeenCalledTimes(3);
+ expect(devices).toHaveLength(1);
+ expect(devices[0].activateElement).toHaveBeenCalledOnce();
+ expect(devices[0].disconnect).not.toHaveBeenCalled();
+ player.disconnect();
+});
+
+it('re-registers a persistently missing device once mid-game',async()=>{
  const {player,request,devices,onError,refresh}=playbackFixture();
  await player.initialize();
  await player.play('spotify:track:first');
@@ -53,7 +84,7 @@ it('re-registers a missing device once and tolerates a slow replacement mid-game
  await pending;
  expect(request.mock.calls.slice(1).map(([path])=>path)).toEqual([
   '/v1/me/player/play?device_id=browser-1','/v1/me/player/play?device_id=browser-1',
-  '/v1/me/player/play?device_id=browser-2','/v1/me/player/play?device_id=browser-2'
+  '/v1/me/player/play?device_id=browser-1','/v1/me/player/play?device_id=browser-2'
  ]);
  for(const [,init] of request.mock.calls.slice(1)){
   expect(init?.body).toBe(JSON.stringify({uris:['spotify:track:second'],position_ms:0}));
@@ -119,7 +150,7 @@ it('limits recovery for ambiguous 404s and discards the device if retry fails',a
  expect(request).toHaveBeenCalledTimes(2);
  expect(player.isReady()).toBe(false);
  await player.play('spotify:track:abc');
- expect(request.mock.calls[2][0]).toBe('/v1/me/player/play?device_id=browser-3');
+ expect(request.mock.calls[2][0]).toBe('/v1/me/player/play?device_id=browser-2');
  player.disconnect();
 });
 

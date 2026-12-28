@@ -36,12 +36,12 @@ test('selects a Spotify playlist and plays a mystery track with the official pla
   }
   let payload:unknown;if(url.pathname==='/v1/me')payload={id:'host',display_name:'Test Host'};else if(url.pathname==='/v1/me/playlists')payload={items:[{id:'p1',name:'My Mix',owner:{id:'host'},items:{total:8}}],next:null};else if(url.pathname==='/v1/playlists/p1/items')payload={items:Array.from({length:8},(_,i)=>({item:{type:'track',id:`song${i}`,name:`Song ${i}`,artists:[{name:'Artist'}],album:{name:'Album',release_date:String(1980+i)}}})),next:null};else throw Error('Unexpected mocked API path');await route.fulfill({status:200,headers,body:JSON.stringify(payload)})});
  await page.goto('http://127.0.0.1:5174/');await page.getByRole('button',{name:'Start playing'}).click();await page.getByRole('button',{name:'Play quiz'}).click();await page.getByRole('button',{name:'Sign in with Spotify'}).click();await page.waitForURL(/127\.0\.0\.1:5174\/#\//);await page.getByText('Timeline and demo').click();await page.getByRole('button',{name:'Choose Spotify playlist'}).click();await page.getByRole('button',{name:/My Mix/}).click();await expect(page.getByText('8 playable')).toBeVisible();await page.getByRole('button',{name:'Continue with this playlist'}).click();await expect(page.getByText('Spotify player is ready.')).toBeVisible();expect(await page.evaluate(()=>Reflect.get(window,'__spotifySdkReceivedToken'))).toBe(true);expect(await page.evaluate(()=>Reflect.get(window,'__spotifySdkAttempts'))).toBe(2);await page.getByLabel('Cards to win').selectOption('5');await page.getByRole('button',{name:'Start game'}).click();await expect(page.getByText('Mystery track')).toBeVisible();await expect(page.getByRole('link',{name:/Song/})).toHaveCount(1);await page.getByRole('button',{name:'Play track'}).click();await expect(page.getByRole('button',{name:'Pause'})).toBeVisible();expect(playbackCalls[0].device).toBe('mock-device-2');expect(await page.evaluate(()=>localStorage.getItem('trackback.game.v1'))).toBeNull();await page.getByRole('button',{name:'Insert at position 1'}).click();await page.getByRole('button',{name:'Lock in answer'}).click();await expect(page.getByText('THE TRACK WAS')).toBeVisible();await page.getByRole('button',{name:'Next turn'}).click();await expect(page.getByText('Mystery track')).toBeVisible();
- // Spotify still cannot find the browser after a short wait. Retry the same song on a fresh device.
+ // Two transient 404s should not discard the device activated by the click.
  missingDevices=2;
  await page.getByRole('button',{name:'Insert at position 1'}).click();
  await page.getByRole('button',{name:'Play track'}).click();
  await expect(page.getByRole('button',{name:'Pause'})).toBeVisible();
- expect(playbackCalls.map(c=>c.device)).toEqual(['mock-device-2','mock-device-2','mock-device-2','mock-device-3']);
+ expect(playbackCalls.map(c=>c.device)).toEqual(Array(4).fill('mock-device-2'));
  expect(new Set(playbackCalls.slice(1).map(c=>c.uri)).size).toBe(1);
  expect(playbackCalls[1].uri).not.toBe(playbackCalls[0].uri);
  await expect(page.getByRole('alert')).toHaveCount(0);
@@ -61,14 +61,14 @@ test('selects a Spotify playlist and plays a mystery track with the official pla
  await expect(page.getByRole('button',{name:'Pause'})).toBeVisible();
  await expect(page.getByRole('alert')).toHaveCount(0);
  await expect(page.getByRole('button',{name:'Insert at position 1'})).toHaveAttribute('aria-pressed','true');
- expect(playbackCalls.slice(turnStart).map(c=>c.device)).toEqual(['mock-device-3','mock-device-3','mock-device-4','mock-device-4','mock-device-5']);
+ expect(playbackCalls.slice(turnStart).map(c=>c.device)).toEqual(['mock-device-2','mock-device-2','mock-device-2','mock-device-3','mock-device-4']);
  expect(new Set(playbackCalls.slice(turnStart).map(c=>c.uri)).size).toBe(1);
 
  // Losing device readiness during playback must not resume a stale SDK session.
- await page.evaluate(()=>Reflect.get(window,'__trackbackDevice').handlers.not_ready({device_id:'mock-device-5'}));
+ await page.evaluate(()=>Reflect.get(window,'__trackbackDevice').handlers.not_ready({device_id:'mock-device-4'}));
  await expect(page.getByRole('alert')).toContainText('device is not ready');
  await page.getByRole('button',{name:'Try again'}).click();
  await expect(page.getByRole('button',{name:'Pause'})).toBeVisible();
- expect(playbackCalls.at(-1)).toEqual({device:'mock-device-6',uri:playbackCalls[turnStart].uri});
+ expect(playbackCalls.at(-1)).toEqual({device:'mock-device-5',uri:playbackCalls[turnStart].uri});
  await expect(page.getByRole('alert')).toHaveCount(0);
 });

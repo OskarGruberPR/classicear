@@ -73,7 +73,9 @@ export class SpotifyPlayer{
    }) as (value:never)=>void);
    player.addListener('player_state_changed',((state:PlayerState)=>{if(generation!==this.lifecycle||this.player!==player)return;const uri=state?.track_window?.current_track?.uri;if(!this.expectedUri||!uri)return;if(uri===this.expectedUri)this.expectedTrackStarted=true;else if(this.expectedTrackStarted){this.expectedUri=null;this.expectedTrackStarted=false;void player.pause().catch(()=>{});this.onError(new SpotifyPlayerError('ended'))}}) as (value:never)=>void);
    for(const event of ['initialization_error','authentication_error','account_error','playback_error'])player.addListener(event,(()=>{if(generation!==this.lifecycle||this.player!==player)return;const code:SpotifyPlayerErrorCode=event==='account_error'?'account':event==='authentication_error'?'authentication':event==='initialization_error'?'initialization':'playback';const error=new SpotifyPlayerError(code);if(finish)finish(error);else{if(code==='authentication'||code==='account'||code==='initialization')this.deviceId=null;this.onError(error)}}) as (value:never)=>void);
-   player.addListener('autoplay_failed',(()=>{if(generation===this.lifecycle&&this.player===player)this.onError(new SpotifyPlayerError('autoplay'))}) as (value:never)=>void);
+   player.addListener('autoplay_failed',(()=>{
+    if(generation===this.lifecycle&&this.player===player&&this.playbackRequested)this.onError(new SpotifyPlayerError('autoplay'));
+   }) as (value:never)=>void);
    void player.connect().then(ok=>{if(!ok)finish?.(new SpotifyPlayerError('temporary'))}).catch(()=>finish?.(new SpotifyPlayerError('temporary')));
   });
  }
@@ -85,6 +87,7 @@ export class SpotifyPlayer{
   this.request=controller;
   const checkCurrent=()=>{if(command!==this.command)throw new SpotifyPlayerError('cancelled')};
   let transfer=false;
+  let deviceFailures=0;
   let activated:SdkPlayer|null=null;
   try{
    for(let attempt=0;attempt<=deviceRetryDelays.length;attempt++){
@@ -95,9 +98,20 @@ export class SpotifyPlayer{
     try{
      if(!player)throw new SpotifyPlayerError('not_ready');
      if(activated!==player){
+      deviceFailures=0;
       try{await player.activateElement()}catch{throw new SpotifyPlayerError('autoplay')}
       activated=player;
       checkCurrent();
+      // A blocked start can leave the requested track loaded and paused.
+      if(this.playbackRequested&&this.expectedUri===uri){
+       const state=await player.getCurrentState().catch(()=>null);
+       checkCurrent();
+       if(this.deviceId===deviceId&&state?.track_window?.current_track?.uri===uri){
+        if(state.paused)await player.resume();
+        checkCurrent();
+        return;
+       }
+      }
      }
      if(attempt>0)await waitForConnect(controller.signal,deviceRetryDelays[attempt-1]);
      checkCurrent();
@@ -126,8 +140,12 @@ export class SpotifyPlayer{
      this.playbackRequested=false;
      const ambiguous=missing&&error.playbackFailure==='unknown';
      const exhausted=attempt>=(ambiguous?1:deviceRetryDelays.length);
-     // Retry a live device in place, then re-register once. Keep any newer ready ID.
-     if(this.deviceId===deviceId&&(attempt===1||ambiguous||exhausted))this.releaseSdk();
+     // Keep the player activated by the click through two transient play failures.
+     // Replacing it during a timer can lose browser playback permission.
+     if(this.deviceId===deviceId){
+      deviceFailures++;
+      if(exhausted||transfer||deviceFailures>=3)this.releaseSdk();
+     }
      if(exhausted)throw error;
      if(missing&&error.playbackFailure==='no_active_device')transfer=true;
     }

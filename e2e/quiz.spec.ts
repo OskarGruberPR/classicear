@@ -22,11 +22,11 @@ test.beforeEach(async({page})=>{
   await expect(page.locator('.quiz-menu .source-card')).toHaveCount(2);
 });
 
-async function mockPlayer(page:Page){
+async function mockPlayer(page:Page,autoReady=true){
   await page.route('https://sdk.scdn.co/spotify-player.js',route=>route.fulfill({
     contentType:'application/javascript',body:`window.Spotify={Player:class {
       addListener(name,fn){this[name]=fn}
-      connect(){window.quizPlayer=this;this.ready({device_id:'mock'});return Promise.resolve(true)}
+      connect(){window.quizPlayer=this;if(${autoReady})this.ready({device_id:'mock'});return Promise.resolve(true)}
       disconnect(){} activateElement(){return Promise.resolve()}
       async pause(){window.pauses=(window.pauses||0)+1}
       async resume(){window.resumes=(window.resumes||0)+1}
@@ -43,8 +43,12 @@ async function mockPlayer(page:Page){
 }
 
 test('selects the standard playlist for a new quiz',async({page})=>{
+  await mockPlayer(page,false);
   await page.getByRole('button',{name:/Spielen/}).first().click();
   await expect(page.locator('#quiz-list')).toHaveValue(playlist.id);
+  await expect(page.getByRole('button',{name:/Verbinde mit Spotify/})).toBeDisabled();
+  await page.waitForFunction(()=>!!Reflect.get(window,'quizPlayer'));
+  await page.evaluate(()=>Reflect.get(window,'quizPlayer').ready({device_id:'mock'}));
   await expect(page.getByRole('button',{name:'Quiz starten'})).toBeEnabled();
 });
 
@@ -96,16 +100,26 @@ test('plays through the questions, resumes after a pause and stops for the revie
 
 test('allows a manual retry on the same question when the browser blocks autoplay',async({page})=>{
   const currentWork=await mockPlayer(page);
+  const starts:string[]=[];
+  page.on('request',request=>{
+    if(request.method()==='PUT'&&request.url().includes('/me/player/play?'))starts.push(request.postDataJSON().uris[0]);
+  });
   await page.getByRole('button',{name:/Spielen/}).first().click();
   await page.locator('#quiz-list').selectOption(playlist.id);
   await page.getByRole('button',{name:'Quiz starten'}).click();
   await expect(page.getByRole('button',{name:'Pause'})).toBeVisible();
   const first=currentWork();
-  await page.evaluate(()=>Reflect.get(window,'quizPlayer').autoplay_failed());
+  await page.evaluate(uri=>{
+    const player=Reflect.get(window,'quizPlayer');
+    player.getCurrentState=async()=>({paused:true,track_window:{current_track:{uri}}});
+    player.autoplay_failed();
+  },starts[0]);
   await expect(page.getByRole('alert')).toContainText('Bitte die Wiedergabe erneut antippen');
   await page.getByRole('button',{name:'Erneut versuchen'}).click();
   await expect(page.getByRole('button',{name:'Pause'})).toBeVisible();
   await expect(page.getByRole('alert')).toHaveCount(0);
+  expect(starts).toHaveLength(1);
+  expect(await page.evaluate(()=>Reflect.get(window,'resumes'))).toBe(1);
   await expect(page.getByText('FRAGE 1 / 5',{exact:false})).toBeVisible();
   expect(currentWork()).toEqual(first);
 });
@@ -276,6 +290,7 @@ test.describe('duel on one phone',()=>{
 });
 
 test('imports by ISRC, restores edits after reload and separates Spotify accounts',async({page})=>{
+  await mockPlayer(page);
   const id=randomBytes(11).toString('hex');
   await page.setViewportSize({width:375,height:812});
   const sent:string[]=[];

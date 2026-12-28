@@ -32,11 +32,11 @@ export default function App(){
  const [session,setSession]=useState<Session|null>(null);
  const [selectedId,setSelectedId]=useState(()=>sessionStorage.getItem('trackback.playlist')??'');
  const activeTrack=screen==='quiz'?session?.quiz.deck[session.quiz.turn]:game?.current;
- const inQuiz=screen==='play'||screen==='quiz';
+ const usesSpotifyPlayer=screen==='play'||screen==='quiz'||screen==='spotify'||(source==='spotify'&&(screen==='setup'||screen==='game'));
  useEffect(()=>{
-  if(!inQuiz)return;
+  if(!usesSpotifyPlayer)return;
   return ()=>{spotifyPlayer.current?.disconnect();spotifyPlayer.current=null};
- },[inQuiz]);
+ },[usesSpotifyPlayer]);
  useEffect(()=>{sessionStorage.removeItem('trackback.intent');sessionStorage.removeItem('trackback.playlist')},[]);
  useEffect(()=>{saveGame(game)},[game]);useEffect(()=>{localStorage.setItem('trackback.lang',lang);document.documentElement.lang=lang},[lang]);useEffect(()=>{if(source==='local')saveLocalTracks(localTracks)},[localTracks,source]);
  useEffect(()=>()=>{audio.current?.pause();spotifyPlayer.current?.disconnect();spotifyPlayer.current=null;spotifyStarted.current=false;if(objectUrl.current)URL.revokeObjectURL(objectUrl.current)},[]);
@@ -79,7 +79,7 @@ export default function App(){
  function prepareQuizAudio(){
   // Preconnect without starting a track so the Start click can activate the SDK directly.
   const player=spotifyPlayer.current??createSpotifyPlayer();
-  if(!player.isReady())void player.initialize().catch(()=>{});
+  void prepareSpotifyPlayer(player).catch(()=>{});
  }
  function changeQuiz(next:Session){
   setSession(next);
@@ -102,7 +102,7 @@ export default function App(){
     if(cause.code==='not_ready')return;
     playbackVersion.current++;
     playbackPending.current=false;
-    p.stop();
+    if(cause.code!=='autoplay')p.stop();
    }
    const message=spotifyError(cause);
    setError(message);
@@ -117,13 +117,13 @@ export default function App(){
   return p;
  }
  function startSpotifySetup(items:Track[]){
-  const p=createSpotifyPlayer();
+  const p=spotifyPlayer.current??createSpotifyPlayer();
   setTracks(items);setSource('spotify');setScreen('setup');
   void prepareSpotifyPlayer(p).catch(()=>{});
  }
  async function importPlaylist(file?:File){if(!file)return;try{const parsed=parsePlaylist(await file.text(),file.name);setLocalTracks(parsed);setLocalImport(n=>n+1);setSource('local');setError('')}catch{setError(t.error)}}
  async function importAudio(files:FileList|null){if(!files)return;try{await saveFiles(Array.from(files));setError('')}catch{setError(t.error)}}
- function spotifyError(cause:unknown){if(cause instanceof SpotifyPlayerError){const de=lang==='de';const messages={authentication:de?'Spotify hat den Player-Zugriff abgelehnt. Bitte Premium und die Streaming-Berechtigung prüfen oder Spotify erneut verbinden.':'Spotify rejected player access. Check Premium and streaming permission, or reconnect Spotify.',reauthorize:de?'Deine Spotify-Anmeldung ist nicht mehr gültig. Bitte erneut anmelden.':'Your Spotify authorization is no longer valid. Please sign in again.',configuration:de?'Spotify hat die Client ID abgelehnt. Bitte pruefe die App-Konfiguration.':'Spotify rejected the client ID. Check the app configuration.',account:de?'Spotify meldet, dass fuer dieses Konto Premium erforderlich ist.':'Spotify reports that this account needs Premium.',initialization:de?'Der Spotify-Webplayer konnte nicht starten. Bitte Browser und geschützte Inhalte prüfen.':'The Spotify web player could not start. Check your browser and protected-content settings.',temporary:de?'Spotify ist vorübergehend nicht erreichbar. Bitte erneut versuchen.':'Spotify is temporarily unavailable. Please try again.',not_ready:de?'Das Spotify-Wiedergabegerät ist nicht bereit. Bitte erneut versuchen.':'The Spotify playback device is not ready. Please try again.',playback:de?'Spotify konnte den Titel nicht abspielen.':'Spotify could not play this track.',autoplay:de?'Bitte die Wiedergabe erneut antippen.':'Please tap play again.',ended:de?'Der Titel ist zu Ende. Bitte den nächsten Spielzug starten.':'The track has ended. Continue to the next turn.',cancelled:de?'Der Spotify-Player wurde gestoppt.':'The Spotify player was stopped.'};return messages[cause.code]}if(cause instanceof SpotifyApiError){
+ function spotifyError(cause:unknown){if(cause instanceof SpotifyPlayerError){const de=lang==='de';const messages={authentication:de?'Spotify hat den Player-Zugriff abgelehnt. Bitte Premium und die Streaming-Berechtigung prüfen oder Spotify erneut verbinden.':'Spotify rejected player access. Check Premium and streaming permission, or reconnect Spotify.',reauthorize:de?'Deine Spotify-Anmeldung ist nicht mehr gültig. Bitte erneut anmelden.':'Your Spotify authorization is no longer valid. Please sign in again.',configuration:de?'Spotify hat die Client ID abgelehnt. Bitte pruefe die App-Konfiguration.':'Spotify rejected the client ID. Check the app configuration.',account:de?'Spotify meldet, dass fuer dieses Konto Premium erforderlich ist.':'Spotify reports that this account needs Premium.',initialization:de?'Der Spotify-Webplayer konnte nicht starten. Bitte Browser und geschützte Inhalte prüfen.':'The Spotify web player could not start. Check your browser and protected-content settings.',temporary:de?'Spotify ist vorübergehend nicht erreichbar. Bitte erneut versuchen.':'Spotify is temporarily unavailable. Please try again.',not_ready:de?'Das Spotify-Wiedergabegerät ist nicht bereit. Bitte erneut versuchen.':'The Spotify playback device is not ready. Please try again.',playback:de?'Spotify konnte den Titel nicht abspielen.':'Spotify could not play this track.',autoplay:de?'Bitte die Wiedergabe erneut antippen. Falls das nicht hilft, prüfe, ob dein Browser für diese Seite Ton und automatische Wiedergabe erlaubt.':'Please tap play again. If playback is still blocked, check whether your browser allows sound and autoplay for this site.',ended:de?'Der Titel ist zu Ende. Bitte den nächsten Spielzug starten.':'The track has ended. Continue to the next turn.',cancelled:de?'Der Spotify-Player wurde gestoppt.':'The Spotify player was stopped.'};return messages[cause.code]}if(cause instanceof SpotifyApiError){
   if(cause.status===404){
    const de=lang==='de';
    if(cause.playbackFailure==='track')return de?'Dieser Titel ist bei Spotify nicht verfügbar (404).':'This track is unavailable on Spotify (404).';
@@ -168,7 +168,7 @@ export default function App(){
  {(screen==='play'||screen==='import')&&<section className="content narrow">
   <Back onClick={()=>setScreen('source')} label={t.back}/>
   {screen==='import'&&spotify.canPlay&&spotify.status==='connected'&&spotify.profile&&<SpotifyPlaylists key={spotify.profile.id} lang={lang} onReady={startSpotifySetup} onSaved={id=>{setSelectedId(id);setScreen('play')}}/>}
-  {spotify.canPlay && spotify.status==='connected' ? screen==='play' && <QuizSetup lang={lang} initialId={selectedId} onPrepare={prepareQuizAudio} onImport={()=>setScreen('import')} onStart={session=>{
+  {spotify.canPlay && spotify.status==='connected' ? screen==='play' && <QuizSetup lang={lang} initialId={selectedId} ready={spotifyPlayerStatus==='ready'} playerError={spotifyPlayerStatus==='error'?spotifyPlayerMessage:''} onPrepare={prepareQuizAudio} onImport={()=>setScreen('import')} onStart={session=>{
        stop();setError('');setSource('spotify');setScreen('quiz');
        changeQuiz(session);
       }}/>
