@@ -1,0 +1,17 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "trackback-metadata",
+  "main": "index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "vars": {
+    "SITE_URL": "http://127.0.0.1:5173/"
+  },
+  "durable_objects": {
+    "bindings": [{"name": "LOOKUPS", "class_name": "MusicLookup"}]
+  },
+  "migrations": [{"tag": "v1", "new_sqlite_classes": ["MusicLookup"]}],
+  "ratelimits": [
+    {"name": "IMPORT_LIMIT", "namespace_id": "14381", "simple": {"limit": 60, "period": 60}}
+  ]
+}

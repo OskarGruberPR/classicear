@@ -1,0 +1,15 @@
+node_modules
+dist
+.env
+.env.*
+!.env.example
+coverage
+test-results
+audio-source.dat
+.wrangler
+.dev.vars*
+# Old local imports can include private playlist names. Publish only curated presets.
+/assets/playlists/*.json
+
+*.tsbuildinfo
+/assets/analysis/

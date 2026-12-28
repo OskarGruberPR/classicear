@@ -1,0 +1,6 @@
+{
+  "era": ["Barock", "Klassik", "Romantik", "Moderne", "Renaissance", "Spätromantik", "Gegenwart"],
+  "composer": ["Johann Sebastian Bach", "Wolfgang Amadeus Mozart", "Franz Schubert", "Clara Schumann", "Claude Debussy", "Maurice Ravel"],
+  "pieceType": ["Sinfonie", "Sonate", "Konzert", "Oper", "Lied", "Ballett", "Ouvertüre"],
+  "piece": ["Die Moldau", "Die Zauberflöte", "Der Nussknacker", "Die vier Jahreszeiten", "Eine kleine Nachtmusik", "Bilder einer Ausstellung"]
+}

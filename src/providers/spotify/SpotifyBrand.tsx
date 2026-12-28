@@ -1,0 +1,1 @@
+export function SpotifyBrand({href='https://open.spotify.com/'}:{href?:string}){return <a className="spotify-brand" href={href} target="_blank" rel="noreferrer" aria-label="Open in Spotify"><img src={import.meta.env.BASE_URL+'spotify/logo-white.svg'} alt="Spotify" width="100"/></a>}

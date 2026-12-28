@@ -1,0 +1,22 @@
+{
+  "id": "5Qzl6GyEPtMWOky2XPmYty",
+  "name": "ClassicEar 1.0",
+  "tracks": {
+    "spotify:2oLjhx7w8Hyd3gry9cCXr7": {
+      "piece": "Ungarischer Tanz Nr. 5",
+      "composer": "Johannes Brahms",
+      "era": "Romantik",
+      "pieceType": "Tanz",
+      "year": 1868,
+      "source": "reviewed"
+    },
+    "spotify:23ryVoyGTrfO3F0GblIfnz": {
+      "piece": "Enigma-Variationen, op. 36 · IX. Nimrod",
+      "composer": "Edward Elgar",
+      "era": "Spätromantik",
+      "pieceType": "Variationen",
+      "year": 1899,
+      "source": "reviewed"
+    }
+  }
+}
