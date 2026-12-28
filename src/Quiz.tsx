@@ -102,15 +102,22 @@ const prompts={
 function AnswerGrid({lang,question,choice,revealed,duel,onChoose}:{
   lang:Language;question:Question;choice?:string;revealed:boolean;duel?:boolean;onChoose:(value:string)=>void
 }){
-  return <div className="answer-grid">
+  const long=duel&&question.options.some(value=>term(value,lang).length>30);
+  const extraLong=duel&&question.options.some(value=>term(value,lang).length>70);
+  return <div className="answer-grid" data-long={long||undefined} data-extra-long={extraLong||undefined}>
     {question.options.map((value,i)=>{
       const selected=choice===value;
       const correct=revealed&&value===question.correct;
       const text=term(value,lang);
       return <button key={value} aria-pressed={selected} disabled={revealed||!!choice}
-        className={correct?'correct':selected?'incorrect':''} data-long={duel&&text.length>30||undefined}
-        onPointerDown={event=>{if(duel&&event.button===0)onChoose(value)}}
-        onClick={event=>{if(!duel||event.detail===0)onChoose(value)}}>
+        className={correct?'correct':selected?'incorrect':''}
+        onPointerDown={event=>{
+          if(!duel||event.button!==0)return;
+          // Leave scrolling available for unusually long imported titles. A tap still fires click.
+          const label=event.currentTarget.querySelector('b');
+          if(!label||label.scrollHeight<=label.clientHeight)onChoose(value);
+        }}
+        onClick={()=>onChoose(value)}>
         <span aria-hidden="true">
           {correct?<Check size={18}/>:selected?<X size={18}/>:'ABCD'[i]}
         </span>

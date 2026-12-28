@@ -281,17 +281,19 @@
   text-wrap:balance;
   font-size:clamp(14px,4.4cqw,20px);
   line-height:1.18;
-  touch-action:none;
   -webkit-tap-highlight-color:transparent;
 }
-.duel-side .answer-grid button b{font-weight:600;max-width:100%;overflow:auto}
+.duel-side .answer-grid button b{font-weight:600;max-width:100%;padding-block:1px;overflow:auto;overscroll-behavior:contain}
 .duel-side .answer-grid button span{width:24px;height:24px;font-size:12px}
 .duel-side .answer-grid button:enabled span{color:var(--accent)}
 .duel-side .answer-grid button:disabled:not(.correct,.incorrect){opacity:.6}
-.duel-side .answer-grid button[data-long]{font-size:clamp(12px,4cqw,17px);line-height:1.12}
+.duel-side .answer-grid[data-long] button{font-size:clamp(12px,4cqw,17px)}
+.duel-side .answer-grid[data-extra-long] button{font-size:clamp(10px,3.2cqw,14px);line-height:1.1;gap:3px;padding:5px}
+.duel-side .answer-grid[data-extra-long] button span{display:none}
+.duel-side .answer-grid[data-extra-long] button:is(.correct,.incorrect) span{display:grid;position:absolute;right:-4px;top:-5px;width:18px;height:18px}
 @container (height<340px){
-  .duel-side .answer-grid button[data-long] span{display:none}
-  .duel-side .answer-grid button[data-long]:is(.correct,.incorrect) span{display:grid;position:absolute;right:-4px;top:-5px;width:18px;height:18px}
+  .duel-side .answer-grid[data-long] button span{display:none}
+  .duel-side .answer-grid[data-long] button:is(.correct,.incorrect) span{display:grid;position:absolute;right:-4px;top:-5px;width:18px;height:18px}
 }
 @container (height<270px){
   .duel-side .answer-grid button span{width:19px;height:19px;font-size:10px}

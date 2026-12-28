@@ -5,7 +5,11 @@ import type {PlaylistTrack} from './years';
 const entry = workFields.extend({
   year: z.number().int().min(1000).max(2100),
   source: z.enum(['reviewed', 'musicbrainz', 'wikidata', 'foundry']),
-  work: z.uuid().optional()
+  work: z.uuid().optional(),
+  subEra: z.string().trim().max(100).nullable().optional(),
+  themes: z.array(z.string().trim().max(200)).max(5).optional(),
+  historicalFact: z.string().trim().max(1000).nullable().optional(),
+  funFact: z.string().trim().max(1000).nullable().optional()
 });
 export const lookupResult = z.union([
   entry.extend({source:z.enum(['musicbrainz','wikidata'])}),

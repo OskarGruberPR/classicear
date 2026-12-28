@@ -1,6 +1,6 @@
 import {describe,expect,it} from 'vitest';
 import {answerQuiz,createQuiz,eligiblePieces,nextQuiz,pickDuel,points,questionsFor,topics,type Piece} from './quiz';
-import playlist from '../../assets/playlists/public/3tb2u1zmjKfB7DzZvuQ2dy.json';
+import playlist from '../../assets/playlists/public/5Qzl6GyEPtMWOky2XPmYty.json';
 
 const pool=eligiblePieces(Object.entries(playlist.tracks).map(([id,t])=>({
   ...t,id,source:'spotify',yearSource:'composition',title:t.piece,artist:t.composer

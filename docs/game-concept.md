@@ -2,13 +2,17 @@
 
 ## Ziel und Einstieg
 
-ClassicEar ist ein Klassikquiz für eine Person oder für bis zu acht Personen an einem gemeinsamen Bildschirm. Gespielt wird mit einer vorbereiteten Spotify-Playlist. Nach der Spotify-Anmeldung wählen die Spielenden die Playlist, den Modus und die Anzahl der Stücke pro Person.
+ClassicEar ist ein Klassikquiz für eine bis acht Personen an einem gemeinsamen Bildschirm. Nach der Spotify-Anmeldung wählt ihr eine vorbereitete Playlist, den Spielmodus und die Anzahl der Stücke.
+
+- **Solo** spielst du allein.
+- **Reihum** spielt ihr abwechselnd. Alle erhalten gleich viele Stücke.
+- **Duell** spielt ihr zu zweit am selben Handy. Legt es zwischen euch, sodass ihr euch gegenübersitzt. Beide hören dieselben Stücke und sehen dieselben vier Karten. Die obere Bildschirmhälfte ist um 180° gedreht.
 
 Unter „Playlist importieren“ wählst du eine eigene Playlist aus oder fügst einen Spotify-Link ein. Mit „Playlist vorbereiten“ startest du die Suche nach den Werkdaten. Lass die Seite dabei geöffnet. Anschließend kannst du die Angaben prüfen und ergänzen. „Speichern und zum Spiel“ übernimmt vollständige Stücke ins Quiz und speichert die Playlist in diesem Browser für dein Spotify-Konto.
 
 ## Ablauf einer Runde
 
-Eine Person hört ein Stück und beantwortet nacheinander fünf Fragen:
+Zu jedem Stück gibt es fünf Fragen:
 
 1. Epoche
 2. Komponist
@@ -18,11 +22,11 @@ Eine Person hört ein Stück und beantwortet nacheinander fünf Fragen:
 
 Das Stück startet automatisch mit der ersten Frage jeder Runde. Bei „Nächste Frage“ läuft es ohne Unterbrechung weiter. Wurde es pausiert, setzt die Wiedergabe an derselben Stelle wieder ein. Bei der Auflösung stoppt die Musik.
 
-Jede Frage bietet vier unterschiedliche Karten mit genau einer richtigen Antwort. Die erste Auswahl gilt. Die richtige Karte erscheint sofort grün mit Haken. Eine falsch gewählte Karte erscheint rot mit Kreuz. Anschließend geht es über „Nächste Frage“ weiter.
+Jede Frage bietet vier unterschiedliche Karten mit genau einer richtigen Antwort. Die erste Auswahl gilt. Im Duell bekommt den Punkt, wer zuerst die richtige Karte antippt. Wer falsch tippt, hat für diese Frage keinen weiteren Versuch. Die andere Person kann den Punkt noch holen. Liegen beide falsch, gibt es keinen Punkt.
 
-Jede richtige Antwort bringt einen Punkt, also höchstens fünf Punkte pro Stück. Nach der fünften Frage zeigt die App alle Antworten und die Punkte der Runde. Im Modus „Reihum“ ist danach die nächste Person an der Reihe. Alle erhalten gleich viele Stücke.
+Sobald die Frage entschieden ist, erscheint die richtige Karte grün mit Haken. Eine falsch gewählte Karte erscheint rot mit Kreuz. Mit „Nächste Frage“ geht es weiter. Pro Stück gibt es höchstens fünf Punkte. Nach der fünften Frage zeigt die App alle Antworten und die Punkte der Runde.
 
-Auch die letzte Runde endet mit der Auflösung. „Endstand anzeigen“ öffnet die Gesamtwertung mit einem Balkendiagramm der Punkte je Frage über alle Stücke. Im Modus „Reihum“ lässt sich in der Rangliste auswählen, wessen Punkte das Diagramm zeigt. Bei Punktgleichheit teilen sich die Spielenden den Platz.
+Auch die letzte Runde endet mit der Auflösung. „Endstand anzeigen“ öffnet die Gesamtwertung mit einem Balkendiagramm der Punkte je Frage über alle Stücke. Bei mehreren Personen lässt sich in der Rangliste auswählen, wessen Punkte das Diagramm zeigt. Bei Punktgleichheit teilen sich die Spielenden den Platz.
 
 „Nochmal spielen“ startet mit derselben Playlist, denselben Personen und derselben Rundenzahl bei null Punkten. „Neues Spiel“ führt zurück zur Spielauswahl.
 

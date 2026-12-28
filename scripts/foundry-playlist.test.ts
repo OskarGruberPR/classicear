@@ -10,7 +10,7 @@ describe('Foundry playlist preparation',()=>{
   it('passes Spotify album year separately from the work year and marks agent results',()=>{
     expect(foundryInput(track)).toMatchObject({title:'Mars',releaseYear:2001,isrc:'DEA550105306'});
     expect(foundryPiece(foundryResultSchema.parse(data))).toEqual({piece:data.piece,composer:data.composer,
-      era:data.era,pieceType:data.pieceType,year:1914,source:'foundry'});
+      era:data.era,pieceType:data.pieceType,year:1914,source:'foundry',subEra:null,themes:[],historicalFact:null,funFact:null});
   });
   it('does not make incomplete or implausible answers playable',()=>{
     expect(foundryPiece(foundryResultSchema.parse({...data,year:null}))).toBeUndefined();

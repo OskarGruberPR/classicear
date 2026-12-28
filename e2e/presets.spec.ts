@@ -1,7 +1,7 @@
 import {expect, test} from '@playwright/test';
 
 const origin = 'http://127.0.0.1:5174/';
-const id = '3tb2u1zmjKfB7DzZvuQ2dy';
+const id = '5Qzl6GyEPtMWOky2XPmYty';
 const scope = 'playlist-read-private streaming user-read-email user-read-private user-modify-playback-state';
 
 test.beforeEach(async ({page}) => {
@@ -42,7 +42,7 @@ test('opens the preset before the library loads and keeps it usable if the libra
   await page.getByRole('button', {name: 'Spotify-Playlist wählen'}).click();
   await expect(page.getByText('Bibliothek wird geladen …')).toBeVisible();
   expect(requests).toBe(0);
-  await page.getByRole('region', {name: 'Im Spiel hinterlegt'}).getByRole('button', {name: 'Finlandia and Co'}).click();
+  await page.getByRole('region', {name: 'Im Spiel hinterlegt'}).getByRole('button', {name: 'ClassicEar 1.0'}).click();
   await expect(page.getByText('3 spielbar')).toBeVisible();
   expect(requests).toBe(1);
   releaseLibrary();
@@ -53,7 +53,7 @@ test('opens the preset before the library loads and keeps it usable if the libra
   await page.getByRole('button', {name: 'Andere Playlist wählen'}).click();
   await expect(page.getByRole('alert')).toContainText('Bibliothek konnte nicht geladen werden');
   expect(libraryRequests).toBe(1);
-  await page.getByRole('button', {name: 'Finlandia and Co'}).click();
+  await page.getByRole('button', {name: 'ClassicEar 1.0'}).click();
   await expect(page.getByText('3 spielbar')).toBeVisible();
   expect(requests).toBe(2);
 });
@@ -66,24 +66,24 @@ test('prepares the timeline by track ID without browser lookups or a CSV upload'
   });
   await page.route('https://api.spotify.com/v1/me/playlists**',route=>route.fulfill({json:{items:[],next:null}}));
   await page.route('https://api.spotify.com/v1/playlists/**',route=>route.fulfill({json:{
-    items:[['new','New work'],['1yDhYd4uajPFw3b62smSCl','Mars'],['2Q8rnPSOQBgJ4KGVXgEbnG','Finlandia']]
+    items:[['new','New work'],['20ZYjuXxzdfpCnYf6MXPjO','Tanz'],['0f8CP1qp31CMruelob5bEM','Romanze']]
       .map(([trackId,name])=>({item:{id:trackId,name,type:'track',artists:[{name:'Orchestra'}],album:{release_date:'2018'}}})),
     next:null
   }}));
   await page.getByRole('button',{name:'Spotify-Playlist wählen'}).click();
-  await page.getByRole('button',{name:/Finlandia and Co/}).click();
+  await page.getByRole('button',{name:/ClassicEar 1.0/}).click();
   await expect(page.getByRole('button',{name:'Kompositionsjahr'})).toHaveAttribute('aria-pressed','true');
-  await expect(page.getByLabel('Kompositionsjahr für Mars')).toHaveValue('1914');
-  await expect(page.getByLabel('Kompositionsjahr für Finlandia')).toHaveValue('1899');
+  await expect(page.getByLabel('Kompositionsjahr für Tanz')).toHaveValue('1886');
+  await expect(page.getByLabel('Kompositionsjahr für Romanze')).toHaveValue('1835');
   await expect(page.getByLabel('Kompositionsjahr für New work')).toHaveValue('');
-  const mars=page.locator('.work-row').filter({has:page.getByLabel('Kompositionsjahr für Mars')});
-  await expect(mars).toContainText('Gustav Holst · Moderne · Orchestersuite');
-  await mars.getByText('Werkdaten bearbeiten').click();
-  await expect(mars.getByLabel('Stück',{exact:true})).toHaveValue(/The Planets.*Mars/);
-  await expect(mars.getByLabel('Komponist')).toHaveValue('Gustav Holst');
-  await expect(mars.getByLabel('Stückart')).toHaveValue('Orchestersuite');
-  await mars.getByLabel('Epoche').fill('Frühe Moderne');
-  await expect(mars).toContainText('Gustav Holst · Frühe Moderne · Orchestersuite');
+  const work=page.locator('.work-row').filter({has:page.getByLabel('Kompositionsjahr für Tanz')});
+  await expect(work).toContainText('Antonín Dvořák · Romantik · Orchestertanz');
+  await work.getByText('Werkdaten bearbeiten').click();
+  await expect(work.getByLabel('Stück',{exact:true})).toHaveValue(/Slawische Tänze/);
+  await expect(work.getByLabel('Komponist')).toHaveValue('Antonín Dvořák');
+  await expect(work.getByLabel('Stückart')).toHaveValue('Orchestertanz');
+  await work.getByLabel('Epoche').fill('Spätromantik');
+  await expect(work).toContainText('Antonín Dvořák · Spätromantik · Orchestertanz');
   await expect(page.getByText('2 spielbar')).toBeVisible();
   expect(external).toEqual([]);
 });
@@ -91,13 +91,13 @@ test('prepares the timeline by track ID without browser lookups or a CSV upload'
 test('searches both groups and keeps the library usable if Spotify denies the preset', async ({page}) => {
   await page.route('https://api.spotify.com/v1/me/playlists**', route => route.fulfill({json: {
     items: [
-      {id, name: 'Finlandia and Co', owner: {id: 'host'}, items: {total: 12}},
+      {id, name: 'ClassicEar 1.0', owner: {id: 'host'}, items: {total: 12}},
       {id: 'other', name: 'Disco', owner: {id: 'host'}, items: {total: 15}},
     ], next: null,
   }}));
   await page.route('https://api.spotify.com/v1/playlists/**', route => route.fulfill({status: 403}));
   await page.getByRole('button', {name: 'Spotify-Playlist wählen'}).click();
-  const preset = page.getByRole('button', {name: /Finlandia and Co/});
+  const preset = page.getByRole('button', {name: /ClassicEar 1.0/});
   const other = page.getByRole('button', {name: /Disco/});
   await expect(other).toBeVisible();
   await expect(preset).toHaveCount(1);
@@ -106,7 +106,7 @@ test('searches both groups and keeps the library usable if Spotify denies the pr
   await search.fill('disco');
   await expect(preset).toHaveCount(0);
   await expect(other).toBeVisible();
-  await search.fill('FINLANDIA');
+  await search.fill('CLASSICEAR');
   await expect(other).toHaveCount(0);
   await preset.click();
   await expect(page.getByRole('alert')).toContainText('Spotify verweigert den Zugriff');

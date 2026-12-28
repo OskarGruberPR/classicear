@@ -1,7 +1,6 @@
 import {test,expect,type Page} from '@playwright/test';
 import {randomBytes} from 'node:crypto';
-import playlist from '../assets/playlists/public/3tb2u1zmjKfB7DzZvuQ2dy.json' with {type:'json'};
-import defaultPlaylist from '../assets/playlists/public/5Qzl6GyEPtMWOky2XPmYty.json' with {type:'json'};
+import playlist from '../assets/playlists/public/5Qzl6GyEPtMWOky2XPmYty.json' with {type:'json'};
 import type {Prepared} from '../src/data/prepared';
 
 const origin='http://127.0.0.1:5174/';
@@ -39,13 +38,13 @@ async function mockPlayer(page:Page){
     if(route.request().method()==='PUT')id=route.request().postDataJSON().uris[0].replace('spotify:track:','spotify:');
     return route.fulfill({status:204,headers:{'access-control-allow-origin':'*','access-control-allow-methods':'PUT, OPTIONS','access-control-allow-headers':'authorization,content-type'}});
   });
-  const tracks:Prepared['tracks']={...playlist.tracks,...defaultPlaylist.tracks} as Prepared['tracks'];
+  const tracks=playlist.tracks as Prepared['tracks'];
   return ()=>tracks[id];
 }
 
 test('selects the standard playlist for a new quiz',async({page})=>{
   await page.getByRole('button',{name:/Spielen/}).first().click();
-  await expect(page.locator('#quiz-list')).toHaveValue(defaultPlaylist.id);
+  await expect(page.locator('#quiz-list')).toHaveValue(playlist.id);
   await expect(page.getByRole('button',{name:'Quiz starten'})).toBeEnabled();
 });
 
@@ -195,11 +194,12 @@ test.describe('duel on one phone',()=>{
   test('mirrors the choices and counts only the first correct tap per question',async({page})=>{
     const currentWork=await mockPlayer(page);
     await page.getByRole('button',{name:/Spielen/}).first().tap();
+    const pieces=page.getByLabel('Stücke pro Spiel');
+    const count=await pieces.inputValue();
     await page.getByRole('button',{name:'Duell'}).tap();
     await expect(page.getByRole('textbox')).toHaveCount(2);
-    await expect(page.getByLabel('Stücke pro Spiel')).toHaveValue('2');
-    await page.getByLabel('Stücke pro Spiel').selectOption('1');
-    await page.screenshot({path:'test-results/duel-setup.png',fullPage:true});
+    await expect(pieces).toHaveValue(count);
+    await pieces.selectOption('1');
     await page.getByRole('button',{name:'Quiz starten'}).tap();
     await expect(page.getByRole('button',{name:'Pause'})).toBeVisible();
     const bottom=page.getByRole('region',{name:'Spieler 1'});
@@ -207,13 +207,21 @@ test.describe('duel on one phone',()=>{
     await expect(top).toHaveCSS('transform','matrix(-1, 0, 0, -1, 0, 0)');
     const work=currentWork();
     for(const [i,value] of [work.era,work.composer,work.pieceType,work.piece,work.year].entries()){
+      if(i===3)await page.setViewportSize({width:320,height:568});
+      if(i===4)await page.setViewportSize({width:667,height:375});
       const options=bottom.locator('.answer-grid button');
       await expect(options).toHaveCount(4);
       expect(await top.locator('.answer-grid button').allInnerTexts()).toEqual(await options.allInnerTexts());
       expect(await page.evaluate(()=>document.documentElement.scrollHeight<=innerHeight&&document.documentElement.scrollWidth<=innerWidth)).toBe(true);
+      expect(await options.locator('b').evaluateAll(labels=>labels.filter(label=>{
+        if(label.scrollHeight<=label.clientHeight)return false;
+        const original=label.scrollTop;
+        label.scrollTop=label.scrollHeight;
+        const scrollable=getComputedStyle(label).overflowY==='auto'&&label.scrollTop>0;
+        label.scrollTop=original;
+        return !scrollable;
+      }).map(label=>label.textContent))).toEqual([]);
       const correct={name:String(value),exact:true};
-      if(i===3)await page.setViewportSize({width:320,height:568});
-      await page.screenshot({path:'test-results/duel-'+i+'.png'});
       if(i===0){
         await top.getByRole('button',correct).dispatchEvent('pointerdown',{pointerType:'touch',pointerId:1});
         await bottom.getByRole('button',correct).dispatchEvent('pointerdown',{pointerType:'touch',pointerId:2});
@@ -232,28 +240,16 @@ test.describe('duel on one phone',()=>{
       }else await bottom.getByRole('button',correct).tap();
       await expect(page.locator('.answer-grid button:disabled')).toHaveCount(8);
       await expect(page.locator('.answer-grid .correct')).toHaveCount(2);
-      await page.screenshot({path:'test-results/duel-'+i+'-result.png'});
       await (i%2===0?top:bottom).getByRole('button',{name:i===4?'Runde auswerten':'Nächste Frage'}).tap();
     }
     await expect(page.locator('.duel-score')).toContainText('2 : 2');
     await expect(page.locator('.quiz-review')).toContainText('Kein Punkt');
-    await page.screenshot({path:'test-results/duel-review.png',fullPage:true});
     await page.getByRole('button',{name:'Endstand anzeigen'}).tap();
     await expect(page.getByText('Gleichstand!')).toBeVisible();
     await expect(page.getByRole('button',{name:/Spieler 2/})).toContainText('2 / 5');
     await page.getByRole('button',{name:'Nochmal spielen'}).tap();
     await expect(page.locator('.duel-player strong')).toHaveText(['0','0']);
     await expect(page.locator('.answer-grid button:enabled')).toHaveCount(8);
-    await page.locator('.answer-grid button').evaluateAll(buttons=>{
-      for(const button of buttons){
-        button.setAttribute('data-long','true');
-        const label=button.lastChild;
-        if(label)label.textContent='Scheherazade, op. 35 · III. Der junge Prinz und die junge Prinzessin';
-      }
-    });
-    await page.screenshot({path:'test-results/duel-long.png'});
-    await page.setViewportSize({width:667,height:375});
-    await page.screenshot({path:'test-results/duel-landscape.png'});
     await page.getByRole('button',{name:'Beenden'}).tap();
     await expect(page.getByRole('heading',{name:'Wie spielt ihr?'})).toBeVisible();
   });

@@ -1,10 +1,16 @@
 import {describe, expect, it} from 'vitest';
-import {groupPlaylists, preparedPlaylists} from './presets';
+import {defaultPlaylistId, groupPlaylists, preparedPlaylists} from './presets';
 import {spotifyUrl} from './api';
 
 describe('Spotify game playlists', () => {
   it('discovers the playlist JSON files without a Spotify library', () => {
     const ids = [...preparedPlaylists.keys()];
+    expect(ids).toContain(defaultPlaylistId);
+    expect(ids).not.toContain('3tb2u1zmjKfB7DzZvuQ2dy');
+    expect(Object.keys(preparedPlaylists.get(defaultPlaylistId)!.tracks).length).toBeGreaterThan(2);
+    expect(preparedPlaylists.get(defaultPlaylistId)!.tracks['spotify:0f8CP1qp31CMruelob5bEM']).toMatchObject({
+      source:'foundry',year:1835,historicalFact:expect.any(String),funFact:expect.any(String)
+    });
     expect(new Set(ids).size).toBe(ids.length);
     for (const id of ids) expect(id).toMatch(/^[a-zA-Z0-9]{22}$/);
     const {presets, library} = groupPlaylists([], '');

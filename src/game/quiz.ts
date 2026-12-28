@@ -9,6 +9,7 @@ export type Question = {topic:Topic; correct:string; options:string[]};
 export type QuizMode = 'solo'|'turns'|'duel';
 export type DuelPicks = [string?,string?];
 type QuizPlayer = {name:string; score:number; byTopic:Record<Topic,number>};
+type QuizAnswer = {winner:number|null; choice?:string};
 export type Quiz = {
   mode:QuizMode;
   rounds:number;
@@ -16,7 +17,7 @@ export type Quiz = {
   deck:Piece[];
   turn:number;
   questions:Question[];
-  answers:{winner:number|null;choice?:string}[];
+  answers:QuizAnswer[];
 };
 
 function clean(value?:string) {
@@ -114,7 +115,7 @@ export function pickDuel(question:Question, picks:DuelPicks, player:0|1, choice:
 export function answerQuiz(q:Quiz, choice:string|DuelPicks):Quiz {
   const question=q.questions[q.answers.length];
   if (!question) return q;
-  let answer;
+  let answer:QuizAnswer;
   if (typeof choice==='string') {
     if (q.mode==='duel' || !question.options.includes(choice)) return q;
     answer={choice,winner:choice===question.correct?q.turn%q.players.length:null};

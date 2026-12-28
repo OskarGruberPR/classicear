@@ -2,21 +2,3970 @@
   "id": "5Qzl6GyEPtMWOky2XPmYty",
   "name": "ClassicEar 1.0",
   "tracks": {
+    "spotify:20ZYjuXxzdfpCnYf6MXPjO": {
+      "piece": "Slawische Tänze, op. 72, B. 145/147: Nr. 2 in e-Moll (Allegretto grazioso; Dumka)",
+      "composer": "Antonín Dvořák",
+      "era": "Romantik",
+      "pieceType": "Orchestertanz",
+      "year": 1886,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Slawische Tanztradition"
+      ],
+      "historicalFact": "Dieses Stück gehört zu acht Tänzen, die der Komponist 1886 zunächst für Klavier zu vier Händen vollendete. Anschließend entstand die Orchesterfassung.",
+      "funFact": null
+    },
+    "spotify:0f8CP1qp31CMruelob5bEM": {
+      "piece": "I puritani, Atto II: „Cinta di fiori“",
+      "composer": "Vincenzo Bellini",
+      "era": "Romantik",
+      "pieceType": "Romanze",
+      "year": 1835,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [
+        "Liebe",
+        "Sehnsucht",
+        "Hoffnung"
+      ],
+      "historicalFact": "Dieses Werk wurde am 24. Januar 1835 am Théâtre-Italien in Paris uraufgeführt. Es entstand für dieses Theater nach einem italienischen Libretto von Carlo Pepoli.",
+      "funFact": "Dieses Stück ist eine Romanze für eine Bassfigur und bildet einen ruhigen, lyrischen Moment in einer Oper, die vor allem für ihre virtuosen Koloraturpartien bekannt ist."
+    },
+    "spotify:3MlODhUsLG6k8sE1uuEjvS": {
+      "piece": "La traviata: „Di Provenza il mar, il suol“ (Akt II)",
+      "composer": "Giuseppe Verdi",
+      "era": "Romantik",
+      "pieceType": "Arie",
+      "year": 1853,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Familie",
+        "Heimat",
+        "Vaterliebe",
+        "Pflicht"
+      ],
+      "historicalFact": "Dieses Werk wurde am 6. März 1853 am Teatro La Fenice in Venedig uraufgeführt. In der Arie erinnert ein Vater seinen Sohn an seine Heimat und Familie.",
+      "funFact": "Bei der Uraufführung 1853 wurde dieses Werk zunächst kühl aufgenommen. Nach Überarbeitungen gelang ihm 1854 in Venedig ein großer Erfolg."
+    },
+    "spotify:2kHQE2SRyBPeAHLcs670AF": {
+      "piece": "Orlando, HWV 31 – III. Akt: „Sorge infausta una procella“",
+      "composer": "Georg Friedrich Händel",
+      "era": "Barock",
+      "pieceType": "Arie",
+      "year": 1732,
+      "source": "foundry",
+      "subEra": "Spätbarock",
+      "themes": [
+        "Schicksal",
+        "Leid",
+        "Trost"
+      ],
+      "historicalFact": "Der Komponist vollendete dieses Werk am 20. November 1732; die Uraufführung fand am 27. Januar 1733 am King’s Theatre in London statt.",
+      "funFact": "Dieses Werk gehört zu den Opern, die auf Stoffen aus einem Epos von Ludovico Ariosto beruhen. Dieselbe literarische Vorlage inspirierte auch zwei weitere Opern des Komponisten."
+    },
+    "spotify:7tA06vpF3Im6oBQgrgJbv3": {
+      "piece": "Le nozze di Figaro, KV 492: „Non più andrai“ (1. Akt)",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Arie",
+      "year": 1786,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [
+        "Abschied",
+        "Militärisches Leben",
+        "Liebe"
+      ],
+      "historicalFact": "Der Komponist schrieb dieses Werk zwischen 1785 und 1786; die Uraufführung fand am 1. Mai 1786 im Wiener Burgtheater statt. In der Arie verspottet ein Diener einen jungen Mann und malt ihm sein künftiges Soldatenleben aus.",
+      "funFact": "Der Komponist übernahm die Melodie dieser Arie später in eine andere Oper. Dort erklingt sie im zweiten Akt als Bläsermusik bei einem Fest."
+    },
+    "spotify:6wRcTF4492foSZMTbqTsAn": {
+      "piece": "Il barbiere di Siviglia / Atto I: Cavatina „Largo al factotum“",
+      "composer": "Gioachino Rossini",
+      "era": "Romantik",
+      "pieceType": "Cavatina",
+      "year": 1816,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [
+        "Selbstbewusstsein",
+        "gesellschaftliches Leben"
+      ],
+      "historicalFact": "Dieses Werk wurde am 20. Februar 1816 im Teatro Argentina in Rom uraufgeführt. Es basiert auf einem gleichnamigen Schauspiel von Beaumarchais.",
+      "funFact": null
+    },
+    "spotify:3eLZsE8bLki3oqbFiuWZ7V": {
+      "piece": "Le nozze di Figaro, K. 492: „Voi che sapete“ (Akt II, Nr. 12)",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Arie",
+      "year": 1786,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [
+        "Liebe",
+        "Sehnsucht",
+        "jugendliche Verliebtheit"
+      ],
+      "historicalFact": "Der Komponist schrieb diese Oper zwischen 1785 und 1786; sie wurde am 1. Mai 1786 im Wiener Burgtheater uraufgeführt.",
+      "funFact": "In dieser 1786 im Wiener Burgtheater uraufgeführten Oper wird eine jugendliche männliche Rolle traditionell von einer Sängerin dargestellt."
+    },
+    "spotify:0PiKaKQ6gtovR4DtVg8aNn": {
+      "piece": "Sinfonie Nr. 7 in A-Dur, op. 92: II. Allegretto",
+      "composer": "Ludwig van Beethoven",
+      "era": "Klassik",
+      "pieceType": "Sinfoniesatz",
+      "year": 1812,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Der Komponist vollendete dieses Werk wahrscheinlich 1812 und widmete es dem Grafen Moritz von Fries. Die Uraufführung fand am 8. Dezember 1813 in Wien statt.",
+      "funFact": "Dieses Allegretto war bei der Uraufführung so beliebt, dass es auf Wunsch des Publikums wiederholt wurde."
+    },
+    "spotify:2hNhsPZVVOr0SOqShooaEJ": {
+      "piece": "Valse sentimentale, Nr. 6 aus Sechs Stücke für Klavier, op. 51",
+      "composer": "Pjotr Iljitsch Tschaikowski",
+      "era": "Romantik",
+      "pieceType": "Walzer",
+      "year": 1882,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Der Komponist schrieb 1882 sechs Klavierstücke, die im November desselben Jahres veröffentlicht wurden. Dieses Werk ist das sechste und letzte Stück der Sammlung.",
+      "funFact": "Jedes Stück der Sammlung ist einer anderen Person gewidmet; dieses Stück widmete der Komponist Emma Genton."
+    },
+    "spotify:0dYaZeUGUgjmRnjyvR1RWg": {
+      "piece": "Sinfonie Nr. 3 in a-Moll, op. 56, MWV N 18 „Schottische“: IV. Allegro vivacissimo – Allegro maestoso assai",
+      "composer": "Felix Mendelssohn Bartholdy",
+      "era": "Romantik",
+      "pieceType": "Sinfonie (Finalsatz)",
+      "year": 1842,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Natur",
+        "Landschaft"
+      ],
+      "historicalFact": "Der Komponist vollendete dieses Werk 1842, angeregt durch eine Reise nach Schottland im Jahr 1829. Die Uraufführung fand am 3. März 1842 in Leipzig unter seiner eigenen Leitung statt.",
+      "funFact": "Dieses Werk entstand über viele Jahre. Der Komponist notierte während seines Aufenthalts in Schottland bereits eine musikalische Idee, stellte es aber erst 1842 fertig."
+    },
+    "spotify:2Pjkku2SZrbCTygKVBxUM3": {
+      "piece": "Abdelazer, Z. 570: Rondeau (Nr. 2)",
+      "composer": "Henry Purcell",
+      "era": "Barock",
+      "pieceType": "Rondeau",
+      "year": 1695,
+      "source": "foundry",
+      "subEra": "Spätbarock",
+      "themes": [],
+      "historicalFact": "Der Komponist schrieb 1695 Bühnenmusik für die Wiederaufnahme einer Tragödie von Aphra Behn. Das hier gemeinte Stück ist der zweite Satz einer daraus zusammengestellten Suite.",
+      "funFact": "Benjamin Britten verwendete das Stück als Thema für ein Werk mit Variationen und Fuge, das als Einführung in das Orchester bekannt wurde."
+    },
+    "spotify:3rBQFU7o7d7ezAVC1aXaVD": {
+      "piece": "Violinkonzert Nr. 2 A-Dur, op. 5 Nr. 2: II. Largo",
+      "composer": "Joseph Bologne, Chevalier de Saint-Georges",
+      "era": "Klassik",
+      "pieceType": "Violinkonzert (langsamer Satz)",
+      "year": 1775,
+      "source": "foundry",
+      "subEra": "Frühklassik",
+      "themes": [],
+      "historicalFact": "Dieses Konzert entstand um 1775 und gehört zu den frühen Konzerten des Komponisten für sein eigenes Instrument, die Violine.",
+      "funFact": "Der Komponist war neben seiner Tätigkeit als Violinvirtuose auch ein gefeierter Fechter."
+    },
+    "spotify:3Yf8ais15iSDj9i0at2fOC": {
+      "piece": "Piano Concerto in One Movement in D minor: II. Adagio cantabile",
+      "composer": "Florence Beatrice Price",
+      "era": "Moderne",
+      "pieceType": "Klavierkonzert",
+      "year": 1934,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Dieses Konzert entstand 1933–34 und wurde am 24. Juni 1934 in der Orchestra Hall in Chicago uraufgeführt; die Komponistin spielte selbst mit. Die später verschollene vollständige Partitur wurde anhand einer erhaltenen Klavierfassung rekonstruiert.",
+      "funFact": "Der Schlussteil greift den Juba-Tanz auf, eine afroamerikanische Tanztradition, die von versklavten Menschen auf Plantagen entwickelt wurde."
+    },
+    "spotify:4dAudDd5aYKHSrVzMSR8HI": {
+      "piece": "Streichquartett Nr. 2 a-Moll: II. Andante cantabile",
+      "composer": "Florence Beatrice Price",
+      "era": "Moderne",
+      "pieceType": "Streichquartett",
+      "year": 1935,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Dieses Quartett wurde 1935 vollendet; überlieferte Manuskripte datieren die Arbeit daran vom 4. September bis 8. Oktober. Das hier gemeinte Stück ist der zweite Satz.",
+      "funFact": "Der zweite Satz wurde später als eigenständiges Werk für Streichorchester arrangiert; eine 2023 veröffentlichte Fassung stammt von Peter Stanley Martin."
+    },
+    "spotify:37DBrreN9VFfbImE7Sj4Pp": {
+      "piece": "Sinfonie Nr. 9 in d-Moll, op. 125: III. Adagio molto e cantabile",
+      "composer": "Ludwig van Beethoven",
+      "era": "Klassik",
+      "pieceType": "Sinfoniesatz",
+      "year": 1824,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Bei der Uraufführung am 7. Mai 1824 im Wiener Kärntnertortheater erklang der dritte Satz als langsamer, variationsreicher Ruhepunkt zwischen einem Scherzo und dem Finale.",
+      "funFact": "Im dritten Satz wechseln sich zwei unterschiedlich gestaltete langsame Themen in Variationen ab. Kurze fanfarenartige Passagen setzen dazu markante Kontraste."
+    },
+    "spotify:57RRXysNvNZl8f5KPwEvuU": {
+      "piece": "Petite Suite de Concert, Op. 77: III. Un sonnet d'amour",
+      "composer": "Samuel Coleridge-Taylor",
+      "era": "Romantik",
+      "pieceType": "Charakterstück",
+      "year": 1911,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Liebe"
+      ],
+      "historicalFact": "Diese um 1911 entstandene Suite vereint vier kurze, kontrastierende Stücke.",
+      "funFact": "Die Suite ist mit einer Erzählung von Hans Christian Andersen über einen Zinnsoldaten verbunden."
+    },
+    "spotify:0IXXzX0EOyBDJGSBhRYhYl": {
+      "piece": "Étude in E major, Op. 10, No. 3 („Tristesse“)",
+      "composer": "Frédéric Chopin",
+      "era": "Romantik",
+      "pieceType": "Etüde",
+      "year": 1832,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [
+        "Sehnsucht",
+        "Melancholie"
+      ],
+      "historicalFact": "Dieses Stück entstand 1832 und wird als nostalgisches Lied beschrieben, das von einem Abschnitt heftiger Erregung unterbrochen wird.",
+      "funFact": null
+    },
+    "spotify:363LVCWmC8oafSBJXsJgB7": {
+      "piece": "Ouvertüre zum Trauerspiel „Coriolan“ von Heinrich Joseph von Collin, Op. 62",
+      "composer": "Ludwig van Beethoven",
+      "era": "Klassik",
+      "pieceType": "Ouvertüre",
+      "year": 1807,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [
+        "Schicksal",
+        "Macht",
+        "innerer Konflikt",
+        "Tod"
+      ],
+      "historicalFact": "Der Komponist schrieb diese Ouvertüre zwischen Januar und März 1807 zu einem Trauerspiel von Heinrich Joseph von Collin und widmete sie dem Dichter.",
+      "funFact": "Am Ende verklingt die Musik allmählich – ein ungewöhnlich zurückgenommenes Schlussbild für eine dramatische Ouvertüre."
+    },
+    "spotify:4ixh2ds0j86ydQvP0RjwIV": {
+      "piece": "Dornröschen (The Sleeping Beauty), op. 66: I. Akt, Nr. 6, Valse „Garland Dance“",
+      "composer": "Pjotr Iljitsch Tschaikowski",
+      "era": "Romantik",
+      "pieceType": "Walzer",
+      "year": 1889,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Märchen",
+        "Tanz",
+        "Hochzeit"
+      ],
+      "historicalFact": "Dieses Ballett wurde 1889 vollendet und am 15. Januar 1890 im Mariinski-Theater in Sankt Petersburg uraufgeführt.",
+      "funFact": null
+    },
+    "spotify:6tafBGmYbMXZUDrBSCTzXy": {
+      "piece": "Sinfonie Nr. 9 d-Moll op. 125: IV. Satz, Rezitativ „O Freunde, nicht diese Töne!“ – Prestissimo",
+      "composer": "Ludwig van Beethoven",
+      "era": "Romantik",
+      "pieceType": "Rezitativ",
+      "year": 1824,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [
+        "Freude",
+        "Brüderlichkeit",
+        "Einheit"
+      ],
+      "historicalFact": "Dieses Werk wurde 1824 vollendet und am 7. Mai desselben Jahres in Wien uraufgeführt. Im Finale treten erstmals in einer Sinfonie des Komponisten Gesangssolisten und Chor hinzu.",
+      "funFact": "Zu Beginn des Finales verwirft ein Bariton die zuvor wiederkehrenden Themen der ersten drei Sätze und leitet zu einem Chorteil über."
+    },
+    "spotify:1lGZmABQXTYGYY5MZb9SJY": {
+      "piece": "Étüde in a-Moll, op. 25 Nr. 11 („Winter Wind“) aus den 12 Études, op. 25",
+      "composer": "Frédéric Chopin",
+      "era": "Romantik",
+      "pieceType": "Etüde",
+      "year": 1836,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [],
+      "historicalFact": "Das Stück entstand 1836 und wurde 1837 veröffentlicht.",
+      "funFact": "Der heute geläufige Beiname ist eine spätere Bezeichnung und stammt nicht vom Komponisten."
+    },
+    "spotify:4WyfQ9OavlPgFqiaV1sy8V": {
+      "piece": "Élégie in C Minor, Op. 24",
+      "composer": "Gabriel Fauré",
+      "era": "Romantik",
+      "pieceType": "Élégie",
+      "year": 1880,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Trauer",
+        "Klage"
+      ],
+      "historicalFact": "Bei der öffentlichen Uraufführung am 15. Dezember 1883 in Paris spielte Jules Loëb das ihm gewidmete Werk; der Komponist begleitete ihn am Klavier.",
+      "funFact": "Das Stück war zunächst als langsamer Satz einer später unvollendeten Cellosonate geplant. Es wurde schließlich zu einem eigenständigen Konzertstück."
+    },
+    "spotify:1OAb3BhCFLohozKSJ2I34R": {
+      "piece": "Sinfonie Nr. 9 in d-Moll, op. 125 „Choral“: I. Allegro ma non troppo, un poco maestoso",
+      "composer": "Ludwig van Beethoven",
+      "era": "Klassik",
+      "pieceType": "Sinfonie",
+      "year": 1824,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Das Werk wurde 1824 vollendet und am 7. Mai desselben Jahres in Wien uraufgeführt.",
+      "funFact": "Der Chor auf einen Text Friedrich Schillers erklingt erst im vierten Satz; die ersten drei Sätze sind rein instrumental."
+    },
+    "spotify:10SzxcRqXfcJIlKKZlg1CP": {
+      "piece": "Berceuse in Des-Dur, Op. 57",
+      "composer": "Frédéric Chopin",
+      "era": "Romantik",
+      "pieceType": "Wiegenlied",
+      "year": 1844,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Wiegenlied",
+        "Zärtlichkeit"
+      ],
+      "historicalFact": "Das Stück entstand 1844, wurde zunächst 1845 veröffentlicht und einer Schülerin gewidmet.",
+      "funFact": "Dieses Stück entfaltet eine Folge von Variationen über einer gleichbleibenden Begleitung."
+    },
+    "spotify:6G1V1TM0TeHfQzIQSEKCsH": {
+      "piece": "Klaviersonate Nr. 17 d-Moll, Op. 31 Nr. 2 „Der Sturm“: III. Allegretto",
+      "composer": "Ludwig van Beethoven",
+      "era": "Klassik",
+      "pieceType": "Sonatensatz",
+      "year": 1802,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Das Werk entstand 1801–1802 und wurde 1803 veröffentlicht.",
+      "funFact": "Der Beiname stammt nicht vom Komponisten. Anton Schindler behauptete später, der Komponist habe zum Verständnis auf ein Schauspiel von Shakespeare verwiesen."
+    },
+    "spotify:4FXl8rYY8TdewKu7ZNeBXP": {
+      "piece": "Sinfonie Nr. 9 in d-Moll, op. 125 „Choral“: IV. Satz, Presto – Allegro assai",
+      "composer": "Ludwig van Beethoven",
+      "era": "Klassik",
+      "pieceType": "Sinfonie",
+      "year": 1824,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [
+        "Freude",
+        "Brüderlichkeit",
+        "Frieden",
+        "Menschheit"
+      ],
+      "historicalFact": "Das Werk wurde 1824 vollendet und am 7. Mai desselben Jahres in Wien uraufgeführt. Im Finalsatz erklingt eine Vertonung von Friedrich Schillers Ode mit Solostimmen und Chor.",
+      "funFact": "Bei der Uraufführung dirigierte der Komponist mit, obwohl er vollständig taub war. Caroline Unger soll ihn nach dem Schluss umgedreht haben, damit er den Applaus des Publikums sehen konnte."
+    },
+    "spotify:62dD6AMgEvZq5OCHAZ7d9a": {
+      "piece": "Klavierkonzert Nr. 1 in b-Moll, op. 23: I. Allegro non troppo e molto maestoso – Allegro con spirito",
+      "composer": "Pjotr Iljitsch Tschaikowski",
+      "era": "Romantik",
+      "pieceType": "Klavierkonzert",
+      "year": 1875,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [],
+      "historicalFact": "Das Konzert entstand 1874–1875. Nikolai Rubinstein kritisierte es scharf, nachdem der Komponist es ihm vorgespielt hatte; Hans von Bülow spielte die erfolgreiche Uraufführung 1875 in Boston.",
+      "funFact": "Zu Beginn tragen Hörner und Streicher die markante Melodie vor, bevor das Klavier mit machtvollen Akkorden einsetzt."
+    },
+    "spotify:28XMNc5If5BmJWYDU42gkw": {
+      "piece": "Violinkonzert in a-Moll, BWV 1041: I. Allegro moderato",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Violinkonzert",
+      "year": 1720,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Das Konzert entstand spätestens um 1730; Köthen gilt als möglicher Entstehungsort. Es blieb kontinuierlich im Repertoire und wurde 1852 erstmals gedruckt.",
+      "funFact": null
+    },
+    "spotify:4RqW6FZXZLUrndtWNaMGAf": {
+      "piece": "Turandot: „Nessun dorma!“ (Arie aus dem 3. Akt)",
+      "composer": "Giacomo Puccini",
+      "era": "Moderne",
+      "pieceType": "Arie",
+      "year": 1924,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Sehnsucht",
+        "Liebe",
+        "Hoffnung",
+        "Schicksal"
+      ],
+      "historicalFact": "Das Werk wurde zwischen 1920 und 1924 komponiert, blieb beim Tod seines Komponisten jedoch unvollendet. Für die Uraufführung an der Mailänder Scala am 25. April 1926 ergänzte Franco Alfano den Schluss.",
+      "funFact": "In der Arie verkündet ein unbekannter Prinz, dass niemand schlafen dürfe, bis sein Name bekannt ist. Sie endet mit seiner triumphierenden Erklärung, dass er siegen werde."
+    },
+    "spotify:419qlOGNXoyICx4jO0hqaj": {
+      "piece": "Rhapsodie über ein Thema von Paganini, Op. 43: Variation XVIII (Andante cantabile)",
+      "composer": "Sergei Rachmaninoff",
+      "era": "Romantik",
+      "pieceType": "Variation",
+      "year": 1934,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Das Werk wurde 1934 vollendet und ist für Klavier und Orchester geschrieben.",
+      "funFact": "In der 18. Variation wird das zugrunde liegende Thema melodisch umgekehrt und zu einer weit ausschwingenden, lyrischen Melodie."
+    },
     "spotify:2oLjhx7w8Hyd3gry9cCXr7": {
-      "piece": "Ungarischer Tanz Nr. 5",
+      "piece": "Ungarische Tänze, WoO 1, Nr. 5 in fis-Moll (Orchesterfassung in g-Moll)",
       "composer": "Johannes Brahms",
       "era": "Romantik",
       "pieceType": "Tanz",
-      "year": 1868,
-      "source": "reviewed"
+      "year": 1869,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Ungarische Tanztradition"
+      ],
+      "historicalFact": null,
+      "funFact": "Die Melodie dieses Stücks ist keine überlieferte ungarische Volksweise, sondern geht auf eine Csárdás-Komposition von Béla Kéler zurück."
+    },
+    "spotify:1ymzdmQYjO3ThdlToYZnTq": {
+      "piece": "Adieux",
+      "composer": "Ludovico Einaudi",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Klavierstück",
+      "year": 2023,
+      "source": "foundry",
+      "subEra": "Postminimalismus",
+      "themes": [],
+      "historicalFact": "Dieses Stück ist für Klavier solo geschrieben. Die Aufnahme wurde 2024 als Single veröffentlicht.",
+      "funFact": null
+    },
+    "spotify:4FycxLfl7H5CQnqw9J6LXZ": {
+      "piece": "Palladio: I. Allegretto",
+      "composer": "Karl Jenkins",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Konzert",
+      "year": 1995,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Harmonie",
+        "Ordnung"
+      ],
+      "historicalFact": "Dieses dreisätzige Concerto grosso wurde 1995 vollendet.",
+      "funFact": "Der erste Satz wurde in einer weltweiten Werbekampagne für De Beers Diamanten verwendet."
+    },
+    "spotify:0zlq0crycqU4s83Uv3x6QP": {
+      "piece": "Suite für Jazzorchester Nr. 1: I. Walzer",
+      "composer": "Dmitri Schostakowitsch",
+      "era": "Moderne",
+      "pieceType": "Walzer",
+      "year": 1934,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Die dreisätzige Suite entstand 1934; ihre Uraufführung fand am 24. März desselben Jahres in Leningrad statt.",
+      "funFact": "Der erste Walzer wurde später auch in einem Ballett verwendet."
+    },
+    "spotify:4ypudCmFDkvLrj5DY6VJzj": {
+      "piece": "The Mission (aus der Filmmusik zu „The Mission“)",
+      "composer": "Ennio Morricone",
+      "era": "Moderne",
+      "pieceType": "Filmmusik",
+      "year": 1986,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Religion",
+        "Glaube",
+        "Missionierung"
+      ],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:5LeCbkjJuhtqQhwXziPgUn": {
+      "piece": "To the Stars (aus dem Film Dragonheart)",
+      "composer": "Randy Edelman",
+      "era": "Moderne",
+      "pieceType": "Filmmusik",
+      "year": 1996,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Aufbruch",
+        "Heldentum"
+      ],
+      "historicalFact": "Der Komponist schrieb und dirigierte die Filmmusik; ein einzelner Cue erschien 1996 als eigener Titel auf dem Soundtrack-Album.",
+      "funFact": "Dieses Stück ist ein Cue aus einer Filmmusik und kein eigenständiges Konzertstück."
+    },
+    "spotify:2mrejQjtvJVGzAQiS1PacU": {
+      "piece": "Les noces de Jeannette: Air du rossignol",
+      "composer": "Victor Massé",
+      "era": "Romantik",
+      "pieceType": "Arie",
+      "year": 1853,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Natur"
+      ],
+      "historicalFact": "Die einaktige Opéra-comique wurde am 4. Februar 1853 an der Opéra-Comique in Paris uraufgeführt.",
+      "funFact": "Die ursprünglich für Gesang geschriebene Arie wurde für diese Aufnahme von Fabrice Pierre für Flöte und Orchester eingerichtet."
+    },
+    "spotify:3V4FF9d8nBWfFR3fJ8uXEp": {
+      "piece": "Requiem in d-Moll, KV 626: I. Introitus – „Requiem aeternam“",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Introitus",
+      "year": 1791,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [
+        "Tod",
+        "Religion",
+        "Ewigkeit"
+      ],
+      "historicalFact": "Dieser Satz entstand 1791 als Teil eines unvollendet hinterlassenen Werks. Er gehört zu dessen vollständig ausgearbeiteten Teilen.",
+      "funFact": "Ein markantes Motiv im Bass wird im Verlauf des Satzes auch von anderen Stimmen aufgegriffen."
+    },
+    "spotify:5lMALEjPNRGPebcjBHFQvN": {
+      "piece": "Ave verum corpus, K. 618",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Motette",
+      "year": 1791,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [
+        "Religion",
+        "Eucharistie",
+        "Passion"
+      ],
+      "historicalFact": "Diese Motette entstand im Juni 1791 in Baden bei Wien für den dortigen Chorleiter Anton Stoll. Sie war für die Fronleichnamszeit bestimmt.",
+      "funFact": "Das Stück umfasst nur 46 Takte und zählt dennoch zu den bekanntesten geistlichen Werken des Komponisten."
+    },
+    "spotify:3GOzfR7NcMpZ7wJov6WJ0P": {
+      "piece": "Orfeo ed Euridice, Wq. 30, 2. Akt: Tanz der seligen Geister (Melodie)",
+      "composer": "Christoph Willibald Gluck",
+      "era": "Klassik",
+      "pieceType": "Ballettsatz",
+      "year": 1762,
+      "source": "foundry",
+      "subEra": "Frühklassik",
+      "themes": [
+        "Mythologie",
+        "Tod",
+        "Jenseits"
+      ],
+      "historicalFact": "Die Oper wurde 1762 in Wien uraufgeführt. Sie gilt als bedeutendes Werk der Opernreform, die dramatische Klarheit und den Ausdruck in den Mittelpunkt stellte.",
+      "funFact": "Ein ausdrucksvolles Flötensolo prägt diesen Tanzsatz."
+    },
+    "spotify:57bwx45CP9kNE58yMUVgQ2": {
+      "piece": "Adagio in sol minore per archi e organo su due spunti tematici e su un basso numerato di Tomaso Albinoni (Mi 26)",
+      "composer": "Remo Giazotto",
+      "era": "Moderne",
+      "pieceType": "Adagio",
+      "year": 1958,
+      "source": "foundry",
+      "subEra": "Neoklassizismus",
+      "themes": [],
+      "historicalFact": "Das Stück wurde 1958 veröffentlicht. Es soll auf einem Fragment eines älteren Komponisten beruhen, das jedoch nicht unabhängig nachgewiesen ist.",
+      "funFact": "Die barock anmutende Klangsprache trug dazu bei, dass das Stück lange einem anderen Komponisten zugeschrieben wurde."
+    },
+    "spotify:1jjySHsBhuPaTK3dqIG7Ri": {
+      "piece": "Requiem in d-Moll, Op. 48: VII. In Paradisum",
+      "composer": "Gabriel Fauré",
+      "era": "Romantik",
+      "pieceType": "Chorsatz",
+      "year": 1890,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Tod",
+        "Religion",
+        "Hoffnung",
+        "Erlösung"
+      ],
+      "historicalFact": "Die frühe Fassung dieses siebensätzigen Werks wurde 1888 in der Pariser Kirche La Madeleine uraufgeführt; seine endgültige Gestalt erhielt es erst später.",
+      "funFact": "Der Komponist verstand das Werk als eine Art Wiegenlied vom Tod. Es stellt Trost und friedliche Ruhe statt der Schrecken des Jüngsten Gerichts in den Vordergrund."
+    },
+    "spotify:5q4OL7OrlBlLJA0xjS80Sd": {
+      "piece": "Adagio for Strings, op. 11 (ursprünglich der zweite Satz „Molto adagio“ aus dem Streichquartett Nr. 1, op. 11)",
+      "composer": "Samuel Barber",
+      "era": "Moderne",
+      "pieceType": "Adagio für Streichorchester",
+      "year": 1936,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Das Stück entstand zunächst als zweiter Satz eines Streichquartetts und wurde später für Streichorchester bearbeitet. Arturo Toscanini dirigierte die Uraufführung der Orchesterfassung am 5. November 1938 in New York.",
+      "funFact": "Toscanini gab dem Komponisten die Partitur zunächst zurück, nachdem er sie durchgesehen und auswendig gelernt hatte. Später nahm er das Stück mit dem NBC Symphony Orchestra auf."
+    },
+    "spotify:3Q6o2IvSohjJkMgGdKqEbE": {
+      "piece": "Klavierkonzert Nr. 2 in c-Moll, Op. 18: II. Adagio sostenuto",
+      "composer": "Sergei Rachmaninoff",
+      "era": "Romantik",
+      "pieceType": "Klavierkonzert",
+      "year": 1901,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Der Komponist vollendete das Konzert 1901 nach einer längeren Schaffenskrise und widmete es dem Arzt Nikolai Dahl, dessen Behandlung ihm geholfen hatte, wieder zu komponieren. Bei der Uraufführung des vollständigen Werks am 9. November 1901 in Moskau spielte er selbst den Solopart.",
+      "funFact": "Die Hauptmelodie des zweiten Satzes wurde später von Eric Carmen und Frank Sinatra in populären Liedern aufgegriffen."
+    },
+    "spotify:57xv63W6DUnXfSqov1X9Oz": {
+      "piece": "Goldberg-Variationen, BWV 988: Aria",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Arie",
+      "year": 1741,
+      "source": "foundry",
+      "subEra": "Spätbarock",
+      "themes": [],
+      "historicalFact": "Diese Arie eröffnet einen 1741 veröffentlichten Variationszyklus, der ursprünglich unter einem anderen Titel erschien.",
+      "funFact": "Der geläufige Name des Variationszyklus geht auf eine Anekdote zurück, die ein Biograf erst 1802 veröffentlichte. Die behauptete Verbindung zu einem Cembalisten gilt als unsicher."
+    },
+    "spotify:2iPJUTYNrGcPTN7lUNTaVB": {
+      "piece": "Konzert für Cembalo und Streicher Nr. 5 in f-Moll, BWV 1056: II. Largo",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Konzertsatz",
+      "year": 1738,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Das Konzert entstand um 1738 für Cembalo, Streicher und Generalbass. Der langsame Satz geht wahrscheinlich auf ein verschollenes Oboenkonzert zurück und steht in Verbindung mit der Sinfonia zu einer Kantate.",
+      "funFact": "Obwohl diese Aufnahme den Solopart auf dem Klavier spielt, wurde das Konzert ursprünglich für Cembalo geschrieben."
+    },
+    "spotify:5r6Zdl6oNt3zQYsoosTuej": {
+      "piece": "Was mir behagt, ist nur die muntre Jagd, BWV 208: IX. Arie „Schafe können sicher weiden“",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Arie",
+      "year": 1713,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [
+        "Natur",
+        "Frieden",
+        "Fürsorge",
+        "Herrschaft"
+      ],
+      "historicalFact": "Die weltliche Kantate entstand 1713 in Weimar als Geburtstagsmusik für Herzog Christian von Sachsen-Weißenfels. Die Arie ist ihr neunter Satz.",
+      "funFact": "Mit ihrer friedlichen pastoralen Bildsprache wurde die Arie zu einem der bekanntesten eigenständigen Sätze der Kantate."
+    },
+    "spotify:1aGs4NK9pGHHIaBbJVgy3G": {
+      "piece": "Klavierkonzert Nr. 21 in C-Dur, KV 467: II. Andante",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Andante (Satz eines Klavierkonzerts)",
+      "year": 1785,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Der Komponist vollendete das Konzert am 9. März 1785 in Wien und spielte es bereits am folgenden Tag im Burgtheater selbst als Solist.",
+      "funFact": "Ein Beiname des Konzerts stammt nicht vom Komponisten, sondern wurde durch einen schwedischen Film von 1967 bekannt, der den langsamen Satz verwendete."
+    },
+    "spotify:32Bj99d0j5gJlr0322UKHL": {
+      "piece": "1. Violinkonzert in g-Moll, op. 26: II. Adagio (Ausschnitt)",
+      "composer": "Max Bruch",
+      "era": "Romantik",
+      "pieceType": "Violinkonzert",
+      "year": 1866,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [],
+      "historicalFact": "Der Komponist überarbeitete das Konzert nach einer ersten Aufführung einer frühen Fassung im Jahr 1866 mehrfach. Die endgültige Fassung wurde 1868 in Bremen von Joseph Joachim uraufgeführt.",
+      "funFact": "Joseph Joachim beriet den Komponisten bei der Überarbeitung und half, den Solopart wirkungsvoller und idiomatischer für die Violine zu gestalten."
+    },
+    "spotify:2gTXbLHRCen8ytPhEWL3t3": {
+      "piece": "Cavalleria rusticana: Intermezzo sinfonico",
+      "composer": "Pietro Mascagni",
+      "era": "Romantik",
+      "pieceType": "Intermezzo",
+      "year": 1889,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Religion",
+        "Liebe",
+        "Sehnsucht"
+      ],
+      "historicalFact": "Der Komponist schrieb die einaktige Oper 1889. Sie wurde am 17. Mai 1890 im Teatro Costanzi in Rom uraufgeführt und gilt als bedeutendes Werk des italienischen Verismus.",
+      "funFact": "Das Stück erklingt während der Osterhandlung und bildet einen Moment der Ruhe vor einem tödlichen Duell."
+    },
+    "spotify:6UPzP0sh7sjnvZys9dbE8a": {
+      "piece": "Orchestersuite Nr. 3 D-Dur, BWV 1068: II. Air",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Air",
+      "year": 1730,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Eine erhaltene Stimmenabschrift dieser Suite entstand um 1730; ihr genaues Kompositionsdatum ist nicht sicher bekannt.",
+      "funFact": "Der verbreitete Beiname für diesen Satz geht auf eine Bearbeitung des Geigers August Wilhelmj aus dem 19. Jahrhundert zurück."
+    },
+    "spotify:19pvee9CFbyqdq1AgAl7KP": {
+      "piece": "Kanon aus Kanon und Gigue in D-Dur für drei Violinen und Basso continuo, P. 37",
+      "composer": "Johann Pachelbel",
+      "era": "Barock",
+      "pieceType": "Kanon",
+      "year": 1680,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Dieses Werk entstand wahrscheinlich um 1680; über seine Entstehungsumstände und den ursprünglichen Anlass ist kaum etwas bekannt.",
+      "funFact": "Dem ersten Teil folgt ein zweiter, heute deutlich seltener aufgeführter Tanzsatz."
+    },
+    "spotify:0PS3WPLvPSexsFTpRCVlxf": {
+      "piece": "Peer Gynt, Op. 23: Akt IV, Nr. 13, Vorspiel „Morgenstimmung“",
+      "composer": "Edvard Grieg",
+      "era": "Romantik",
+      "pieceType": "Vorspiel",
+      "year": 1875,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Natur",
+        "Morgenanbruch"
+      ],
+      "historicalFact": "Die Bühnenmusik zu Henrik Ibsens Drama entstand 1875; das Stück wurde 1876 gemeinsam mit dem Schauspiel uraufgeführt.",
+      "funFact": "Dieses Stück erklingt ursprünglich zu Beginn des vierten Akts und schildert musikalisch den Sonnenaufgang in der nordafrikanischen Wüste."
+    },
+    "spotify:6opPrJUpq4Pl5c84eCwLmo": {
+      "piece": "Gabriel's Oboe (Hauptthema aus dem Film The Mission)",
+      "composer": "Ennio Morricone",
+      "era": "Moderne",
+      "pieceType": "Filmmusik",
+      "year": 1986,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Glaube",
+        "Begegnung der Kulturen"
+      ],
+      "historicalFact": null,
+      "funFact": "Die Melodie dieses 1986 für einen Film komponierten Stücks erhielt später einen italienischen Text und wurde als Lied bekannt."
+    },
+    "spotify:3RBTmDEhShADBcFhpSKPiw": {
+      "piece": "Miserere mei, Deus (Psalm 51; Ausschnitt)",
+      "composer": "Gregorio Allegri",
+      "era": "Barock",
+      "pieceType": "Motette",
+      "year": 1638,
+      "source": "foundry",
+      "subEra": "Frühbarock",
+      "themes": [
+        "Buße",
+        "Reue",
+        "Barmherzigkeit",
+        "Vergebung",
+        "Religion"
+      ],
+      "historicalFact": "Der Komponist schrieb dieses Werk um 1638 für die Gottesdienste der Karwoche in der Sixtinischen Kapelle. Es vertont einen Bußpsalm.",
+      "funFact": "Die berühmte hohe Sopranstimme vieler heutiger Aufnahmen gehört zu einer späteren Aufführungstradition und ist nicht einfach als unveränderte Originalfassung zu verstehen."
+    },
+    "spotify:5s7Wdr9wcPgZWrAXAXThmK": {
+      "piece": "Fantasia on a Theme by Thomas Tallis (Eröffnung)",
+      "composer": "Ralph Vaughan Williams",
+      "era": "Moderne",
+      "pieceType": "Fantasie für Streichorchester",
+      "year": 1910,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Dieses Werk entstand 1910; der Komponist dirigierte seine Uraufführung in der Kathedrale von Gloucester beim Three Choirs Festival selbst.",
+      "funFact": "Die Besetzung umfasst zwei Streichorchester sowie ein zusätzliches Streichquartett."
+    },
+    "spotify:7c8EKQLv5ld1uWm1BdGqds": {
+      "piece": "The Gadfly (film score), Op. 97: Romance; aus der Suite The Gadfly, Op. 97a: VIII. Romance",
+      "composer": "Dmitri Schostakowitsch",
+      "era": "Moderne",
+      "pieceType": "Romanze",
+      "year": 1955,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Freiheit",
+        "Heldentum",
+        "Sehnsucht"
+      ],
+      "historicalFact": "Die Filmmusik entstand 1955 für einen sowjetischen Film nach einem Roman von Ethel Lilian Voynich. Levon Atovmyan stellte daraus anschließend eine Konzertsuite zusammen.",
+      "funFact": "Diese Romanze ist mit einem jungen Revolutionär im Film verbunden und zeichnet sich durch eine gesangliche, beinahe arienhafte Violinenmelodie aus."
+    },
+    "spotify:65qK42gmxqjdCTwi2rB00P": {
+      "piece": "The Lark Ascending",
+      "composer": "Ralph Vaughan Williams",
+      "era": "Moderne",
+      "pieceType": "Romanze für Violine und Orchester",
+      "year": 1914,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Natur",
+        "Vogelsang",
+        "Landschaft"
+      ],
+      "historicalFact": "Dieses Werk entstand 1914, inspiriert von einem Gedicht von George Meredith. Die Orchesterfassung wurde 1921 mit der Geigerin Marie Hall als Solistin uraufgeführt.",
+      "funFact": "Die volksliedhaft wirkenden Melodien sind eigene Erfindungen des Komponisten und zitieren kein englisches Volkslied."
+    },
+    "spotify:4GXk1pAPmMRSyctqtgRdBc": {
+      "piece": "The Armed Man: A Mass for Peace – X. Agnus Dei",
+      "composer": "Karl Jenkins",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Messe",
+      "year": 1999,
+      "source": "foundry",
+      "subEra": "Postmoderne",
+      "themes": [
+        "Frieden",
+        "Religion",
+        "Krieg"
+      ],
+      "historicalFact": "Dieses Werk entstand 1999 im Auftrag des britischen Royal Armouries für das Jahrtausend und ist den Opfern der Kosovo-Krise gewidmet. Die Uraufführung fand am 25. April 2000 in der Royal Albert Hall in London statt.",
+      "funFact": "Dieses Werk verbindet einen lateinischen Messetext mit Texten aus verschiedenen religiösen und kulturellen Traditionen. Als musikalische Grundlage dient außerdem ein französisches Soldatenlied aus dem 15. Jahrhundert."
+    },
+    "spotify:1sTlRQmceHgGpaR013sQeF": {
+      "piece": "Klarinettenkonzert in A-Dur, KV 622: II. Adagio",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Satz eines Klarinettenkonzerts",
+      "year": 1791,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Dieses Konzert wurde im Oktober 1791 für den Klarinettisten Anton Stadler vollendet. Es war das letzte vollendete Instrumentalwerk seines Komponisten.",
+      "funFact": "Das Konzert war ursprünglich für Stadlers tiefer reichende Bassettklarinette gedacht. Da die Originalpartitur verloren ist, wurden die tiefsten Töne in frühen Druckausgaben für die gewöhnliche Klarinette angepasst."
     },
     "spotify:23ryVoyGTrfO3F0GblIfnz": {
-      "piece": "Enigma-Variationen, op. 36 · IX. Nimrod",
+      "piece": "Variations on an Original Theme („Enigma“), op. 36: IX. Nimrod",
       "composer": "Edward Elgar",
-      "era": "Spätromantik",
-      "pieceType": "Variationen",
+      "era": "Romantik",
+      "pieceType": "Orchestervariation",
       "year": 1899,
-      "source": "reviewed"
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Freundschaft",
+        "Dankbarkeit",
+        "Ermutigung"
+      ],
+      "historicalFact": "Die Variationen wurden 1899 vollendet und am 19. Juni desselben Jahres in London unter Hans Richter uraufgeführt. Ein Satz porträtiert einen Freund und Verleger des Komponisten.",
+      "funFact": null
+    },
+    "spotify:5PnAT6ex4Sqi326ownycQM": {
+      "piece": "Violinkonzert Nr. 2 h-Moll, Op. 7, MS 48: III. Rondo à la clochette „La campanella“",
+      "composer": "Niccolò Paganini",
+      "era": "Romantik",
+      "pieceType": "Rondo",
+      "year": 1826,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:6eSFx8koqBbNTU8ws7BX0s": {
+      "piece": "Sinfonie Nr. 9 in e-Moll, Op. 95, B. 178 „Aus der Neuen Welt“: IV. Finale – Allegro con fuoco",
+      "composer": "Antonín Dvořák",
+      "era": "Romantik",
+      "pieceType": "Sinfonie",
+      "year": 1893,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Die Sinfonie entstand zwischen Januar und Mai 1893 während des Aufenthalts des Komponisten in den Vereinigten Staaten. Bei der Uraufführung am 16. Dezember desselben Jahres spielte die New York Philharmonic in der Carnegie Hall unter Anton Seidl.",
+      "funFact": "Im Finale kehren Themen aus den vorherigen Sätzen wieder und verbinden so die vier Teile der Sinfonie musikalisch miteinander."
+    },
+    "spotify:0EKPj41uhOc0r0UjkKbjsm": {
+      "piece": "Cellosonate Nr. 4 in C-Dur, Op. 102 Nr. 1: I. Andante",
+      "composer": "Ludwig van Beethoven",
+      "era": "Klassik",
+      "pieceType": "Sonatensatz",
+      "year": 1815,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Der Komponist schrieb das Werk 1815 und widmete es seiner Förderin, Gräfin Anna Maria von Erdődy. Es wurde 1817 veröffentlicht.",
+      "funFact": "Das Werk besteht aus zwei Sätzen, die beide mit einem Andante-Abschnitt beginnen."
+    },
+    "spotify:1ENPQH8FrGFzAnSHaCrQNI": {
+      "piece": "Amazing Grace (ursprünglicher Titel: „Faith’s Review and Expectation“)",
+      "composer": "John Newton",
+      "era": "Klassik",
+      "pieceType": "Kirchenlied",
+      "year": 1779,
+      "source": "foundry",
+      "subEra": "Frühklassik",
+      "themes": [
+        "Glaube",
+        "Gnade",
+        "Erlösung",
+        "Hoffnung"
+      ],
+      "historicalFact": "Die Hymne erschien 1779 als Nummer XLI in einer gemeinsam mit William Cowper herausgegebenen Sammlung.",
+      "funFact": "Die heute besonders bekannte Melodie wurde erst später mit dem Text verbunden und war nicht die ursprüngliche Melodie der Hymne."
+    },
+    "spotify:193juCoEumDz5qgYYBKcTX": {
+      "piece": "Vocalise, Op. 34 Nr. 14 (aus 14 Romanzen, Op. 34)",
+      "composer": "Sergei Wassiljewitsch Rachmaninow",
+      "era": "Moderne",
+      "pieceType": "Vokalisе",
+      "year": 1915,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": null,
+      "funFact": "Das Stück hat keinen Text: Die Stimme singt die Melodie auf einem einzigen Vokal ihrer Wahl. Es gibt auch eine Fassung für Gesang und Orchester."
+    },
+    "spotify:4TN0Mb4c3YN1lBVIVpRZvN": {
+      "piece": "Die Walküre, WWV 86B: III. Aufzug – „Der Walkürenritt“ (Vorspiel zum ersten Bild)",
+      "composer": "Richard Wagner",
+      "era": "Romantik",
+      "pieceType": "Orchester-Vorspiel",
+      "year": 1856,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Mythologie",
+        "Heldentum"
+      ],
+      "historicalFact": "Dieses Werk ist der zweite Teil eines Opernzyklus. Die Oper wurde 1870 in München uraufgeführt; der gesamte Zyklus erklang 1876 erstmals in Bayreuth.",
+      "funFact": null
+    },
+    "spotify:5i7bLnNE0R3m1MNUY7UsqT": {
+      "piece": "Sonate in D-Dur für zwei Klaviere, K. 448 (375a): I. Allegro con spirito",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Sonate",
+      "year": 1781,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Der Komponist vollendete das Werk 1781 in Wien. Es wurde am 23. November desselben Jahres im Haus der Familie Auernhammer erstmals aufgeführt.",
+      "funFact": "Das Stück ist für zwei Klaviere geschrieben, nicht für ein Klavier zu vier Händen. Bei der Uraufführung spielte der Komponist gemeinsam mit seiner Schülerin Josepha Auernhammer."
+    },
+    "spotify:3ZD3lxTMseU8hnnKuPfH6r": {
+      "piece": "Lieder ohne Worte, op. 62: Nr. 6 in A-Dur, „Frühlingslied“, MWV U 161",
+      "composer": "Felix Mendelssohn Bartholdy",
+      "era": "Romantik",
+      "pieceType": "Lied ohne Worte für Klavier",
+      "year": 1842,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Natur",
+        "Frühling"
+      ],
+      "historicalFact": "Das Stück entstand 1842 und erschien 1844 als sechstes Stück einer Sammlung instrumentaler Klavierstücke.",
+      "funFact": "Obwohl es wie ein Gesangsstück wirkt, ist es ein rein instrumentales Klavierstück."
+    },
+    "spotify:5l9zpNtHuVPonMb6OX6pBs": {
+      "piece": "Le quattro stagioni: Concerto in E-Dur, Op. 8 Nr. 1, RV 269 „La primavera“ (Der Frühling), I. Allegro",
+      "composer": "Antonio Vivaldi",
+      "era": "Barock",
+      "pieceType": "Violinkonzert",
+      "year": 1723,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [
+        "Frühling",
+        "Natur",
+        "Vogelgesang"
+      ],
+      "historicalFact": "Dieses Konzert ist das erste von vier Violinkonzerten, die 1725 in Amsterdam als Teil einer Sammlung veröffentlicht wurden. Mit der Sammlung sind Sonette verbunden, die musikalische Naturbilder beschreiben.",
+      "funFact": "Im ersten Satz imitiert die Solovioline den Gesang von Vögeln. Wiederkehrende Tutti-Passagen des Orchesters bilden dazu einen fröhlichen Refrain."
+    },
+    "spotify:1jhL9kKJyxVl4u2ofotlA6": {
+      "piece": "8 Humoresques, Op. 101, B. 187: Nr. 7 „Poco lento e grazioso“",
+      "composer": "Antonín Dvořák",
+      "era": "Romantik",
+      "pieceType": "Humoreske",
+      "year": 1894,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Das Stück entstand zwischen dem 7. und 27. August 1894 und zählt zu den bekanntesten des Zyklus.",
+      "funFact": "Das Stück wurde ursprünglich für Klavier geschrieben; die Fassung für Violine und Orchester ist ein Arrangement von Franz Waxman."
+    },
+    "spotify:0mI3PZvjFXSilvRQksdQ9U": {
+      "piece": "Violinkonzert Nr. 2 h-Moll, op. 7, MS 48: III. Rondo alla campanella („La campanella“)",
+      "composer": "Niccolò Paganini",
+      "era": "Romantik",
+      "pieceType": "Rondo",
+      "year": 1826,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:4GHKPtJ2v73YjK4LnOYVy8": {
+      "piece": "Serenade Nr. 13 in G-Dur, KV 525 „Eine kleine Nachtmusik“: 1. Satz, Allegro (Ausschnitt)",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Serenade",
+      "year": 1787,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Das Werk wurde am 10. August 1787 in Wien vollendet und ist für Streicher besetzt.",
+      "funFact": "Ursprünglich war das Werk als Serenade in fünf Sätzen angelegt; ein Satz ist verschollen."
+    },
+    "spotify:30uVDcBWB38xxsMcAmHc5w": {
+      "piece": "Scheherazade, op. 35: I. Das Meer und Sindbads Schiff",
+      "composer": "Nikolai Rimski-Korsakow",
+      "era": "Romantik",
+      "pieceType": "Sinfonische Suite",
+      "year": 1888,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Abenteuer",
+        "Meer",
+        "Seefahrt",
+        "Erzählkunst"
+      ],
+      "historicalFact": "Das Werk wurde 1888 vollendet; die Uraufführung fand am 28. Oktober desselben Jahres in Sankt Petersburg statt.",
+      "funFact": "Eine Solovioline verkörpert die Erzählerin und kehrt in allen vier Sätzen als Erzählmotiv wieder."
+    },
+    "spotify:0Nm62vTgTj1AphflgM9f0W": {
+      "piece": "Romeo und Julia, Suite Nr. 2 aus dem Ballett, Op. 64a: IV. Tanz",
+      "composer": "Sergei Prokofjew",
+      "era": "Moderne",
+      "pieceType": "Orchesterstück (Tanz)",
+      "year": 1935,
+      "source": "foundry",
+      "subEra": "Neoklassizismus",
+      "themes": [
+        "Liebe",
+        "Konflikt",
+        "Tanz"
+      ],
+      "historicalFact": "Die Ballettpartitur wurde 1935 vollendet, und 1936 entstanden zwei Orchestersuiten aus der Musik. Die Uraufführung des vollständigen Balletts fand am 30. Dezember 1938 in Brünn statt.",
+      "funFact": "Für eine frühe Fassung änderten die Beteiligten das tragische Ende der Vorlage: Der männliche Protagonist sollte die weibliche noch lebend finden, weil Tote auf der Bühne nicht tanzen konnten."
+    },
+    "spotify:6S4vzzyK4wxQP3RU41vvQr": {
+      "piece": "Sonate Nr. 2 für Klarinette und Klavier in Es-Dur, Op. 120 Nr. 2: II. Appassionato, ma non troppo allegro",
+      "composer": "Johannes Brahms",
+      "era": "Romantik",
+      "pieceType": "Sonatensatz",
+      "year": 1894,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Die Sonate entstand 1894 für den Klarinettisten Richard Mühlfeld, dessen Spiel den Komponisten zur Rückkehr zur Komposition inspiriert hatte.",
+      "funFact": "Die Sonate ist auch für Viola und Klavier spielbar. Es wurde eine entsprechende alternative Fassung veröffentlicht."
+    },
+    "spotify:75d9RyiCCH3LLF9Ko85pVI": {
+      "piece": "Symphonie fantastique, op. 14, H 48: IV. Marche au supplice",
+      "composer": "Hector Berlioz",
+      "era": "Romantik",
+      "pieceType": "Marsch",
+      "year": 1830,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [
+        "Liebe",
+        "Eifersucht",
+        "Tod",
+        "Schicksal",
+        "Halluzination"
+      ],
+      "historicalFact": "Das Werk wurde 1830 fertiggestellt und am 5. Dezember desselben Jahres im Pariser Conservatoire uraufgeführt. Im Programm des vierten Satzes träumt der Künstler, er habe die geliebte Frau ermordet und werde zum Schafott geführt.",
+      "funFact": "Laut seinen Memoiren schrieb der Komponist diesen Satz in einer einzigen Nacht. Am Ende erklingt das musikalische Sinnbild der Geliebten nur kurz, bevor ein Orchesterschlag ihren Gedanken jäh abbricht."
+    },
+    "spotify:2bHJg1K8DLJ5X6G9mPoWma": {
+      "piece": "Humoresque Nr. 1 in d-Moll, Op. 87 Nr. 1",
+      "composer": "Jean Sibelius",
+      "era": "Romantik",
+      "pieceType": "Humoreske für Violine und Orchester",
+      "year": 1940,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Die erste Fassung entstand 1917 und wurde am 24. November 1919 in Helsinki mit dem Geiger Paul Cherkassky und dem Komponisten am Dirigentenpult uraufgeführt.",
+      "funFact": "Das Stück wurde 1940 überarbeitet, mehr als zwanzig Jahre nach seiner ersten Aufführung. Die endgültige Fassung erklang noch im selben Jahr erstmals öffentlich."
+    },
+    "spotify:4PcpDvIriatnikQrVxnZ5G": {
+      "piece": "Galop infernal (Can-can) aus Orphée aux enfers",
+      "composer": "Jacques Offenbach",
+      "era": "Romantik",
+      "pieceType": "Galopp",
+      "year": 1858,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Mythologie",
+        "Satire"
+      ],
+      "historicalFact": "Dieses Stück stammt aus einer 1858 in Paris uraufgeführten Opéra-bouffe.",
+      "funFact": null
+    },
+    "spotify:5NH902I2c0KcQFBVpB9gB7": {
+      "piece": "Die vier Jahreszeiten, Konzert Nr. 4 in f-Moll, op. 8 Nr. 4, RV 297 „Der Winter“: II. Largo",
+      "composer": "Antonio Vivaldi",
+      "era": "Barock",
+      "pieceType": "Konzertsatz",
+      "year": 1723,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [
+        "Winter",
+        "Schutz und Geborgenheit",
+        "Regen"
+      ],
+      "historicalFact": "Dieses Werk gehört zu einer 1725 in Amsterdam veröffentlichten Sammlung von vier Konzerten. Jedem Konzert ist ein Sonett zugeordnet, das die musikalischen Szenen erläutert.",
+      "funFact": "In diesem Satz sitzt man laut dem zugeordneten Sonett am warmen Kamin, während draußen der Regen fällt. Das wiederholte Pizzicato der Streicher imitiert Regentropfen."
+    },
+    "spotify:1qWDuP6okQMjp6J60GpcNJ": {
+      "piece": "Vltava (Die Moldau), JB 1:112/2, aus dem Zyklus Má vlast (Mein Vaterland)",
+      "composer": "Bedřich Smetana",
+      "era": "Romantik",
+      "pieceType": "Sinfonische Dichtung",
+      "year": 1874,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Natur",
+        "Heimat",
+        "Volkstradition"
+      ],
+      "historicalFact": "Diese Komposition entstand zwischen dem 20. November und dem 8. Dezember 1874 und wurde am 4. April 1875 in Prag uraufgeführt.",
+      "funFact": "Zwei Flöten stellen zunächst kleine Quellbäche dar, die sich allmählich zu einem breiten Strom vereinigen."
+    },
+    "spotify:7LRKOtqeHyaXkb0hQi0ayt": {
+      "piece": "Sonate für Violine und Basso continuo in g-Moll, B.g5 „Il trillo del diavolo“: III. Andante–Allegro",
+      "composer": "Giuseppe Tartini",
+      "era": "Barock",
+      "pieceType": "Sonatensatz",
+      "year": 1714,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Diese Sonate wird auf etwa 1714 datiert und erschien erst 1799, nach dem Tod des Komponisten, in einer Sammlung von Jean-Baptiste Cartier.",
+      "funFact": "Einer Legende zufolge hörte der Komponist im Traum ein außergewöhnliches Trillermotiv und versuchte, es nachzuahmen."
+    },
+    "spotify:21IHr98evMr3bGSGwR6tiO": {
+      "piece": "Porgy and Bess: „Summertime“",
+      "composer": "George Gershwin",
+      "era": "Moderne",
+      "pieceType": "Arie",
+      "year": 1934,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Geborgenheit",
+        "Hoffnung",
+        "Fürsorge"
+      ],
+      "historicalFact": "Dieses Lied entstand 1934 für eine Oper, die 1935 in New York uraufgeführt wurde.",
+      "funFact": "Dieses Lied zählt zu den meistinterpretierten Songs der Oper; eine Operngesellschaft nennt mehr als 25.000 verschiedene Versionen."
+    },
+    "spotify:5AAks8Lo0rMY9OI8JCC8Bv": {
+      "piece": "Trompetenkonzert in Es-Dur, Hob. VIIe:1, III. Allegro",
+      "composer": "Joseph Haydn",
+      "era": "Klassik",
+      "pieceType": "Konzert",
+      "year": 1796,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Der Komponist schrieb dieses Konzert 1796 für einen Wiener Hoftrompeter. Die Uraufführung mit diesem Musiker fand 1800 im Wiener Burgtheater statt.",
+      "funFact": "Dieses Konzert machte eine damals neuartige Klappentrompete hörbar, die anders als die Naturtrompete auch chromatische Töne in tieferen Lagen spielen konnte."
+    },
+    "spotify:2nwLrAWfr9jLcKCiklJMjN": {
+      "piece": "Die Zauberflöte, KV 620: II. Akt, Nr. 9, Marsch der Priester",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Marsch",
+      "year": 1791,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [
+        "Religion",
+        "Weisheit",
+        "Initiation"
+      ],
+      "historicalFact": "Der Komponist datierte die Fertigstellung dieser Oper auf den 28. September 1791; die Uraufführung fand zwei Tage später in einem Wiener Theater statt.",
+      "funFact": "Dieser Marsch steht in Es-Dur, derselben Tonart wie die gesamte Oper."
+    },
+    "spotify:7qU1ohewqcMmkkq3p8WuFW": {
+      "piece": "Six Romances, Op. 6, TH 93: Nr. 6 „None but the Lonely Heart“",
+      "composer": "Pjotr Iljitsch Tschaikowski",
+      "era": "Romantik",
+      "pieceType": "Romanze",
+      "year": 1869,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Sehnsucht",
+        "Einsamkeit",
+        "Liebe"
+      ],
+      "historicalFact": "Der Komponist schrieb die sechs Romanzen dieser Sammlung im November 1869 in Moskau. Dieses Lied ist das letzte der Sammlung.",
+      "funFact": "Der Liedtext geht auf ein Gedicht von Goethe zurück; der Komponist vertonte eine russische Übertragung von Lew Mei."
+    },
+    "spotify:3SjPbxnqF2uzGUHwY2S45R": {
+      "piece": "West Side Story: „Maria“",
+      "composer": "Leonard Bernstein",
+      "era": "Moderne",
+      "pieceType": "Lied",
+      "year": 1957,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Liebe",
+        "Sehnsucht"
+      ],
+      "historicalFact": "Dieses Lied stammt aus einem Musical, das am 26. September 1957 im Winter Garden Theatre in New York am Broadway uraufgeführt wurde.",
+      "funFact": "In der Handlung singt der Protagonist dieses Lied, nachdem er den Namen der Frau erfahren hat, in die er sich bei einem Tanzabend verliebt hat."
+    },
+    "spotify:0DefmqHMWLchBf3VyLTYKq": {
+      "piece": "The Mission: „On Earth as It Is in Heaven“",
+      "composer": "Ennio Morricone",
+      "era": "Moderne",
+      "pieceType": "Filmmusik",
+      "year": 1986,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Religion",
+        "Glaube",
+        "Missionierung"
+      ],
+      "historicalFact": "Diese Filmmusik entstand für einen Film von 1986 über Jesuitenmissionen im Südamerika des 18. Jahrhunderts. Sie verbindet europäische Chormusik mit Klängen, die auf die indigene Kultur der Guaraní verweisen.",
+      "funFact": "Der Soundtrack wurde 1987 für den Oscar für die beste Originalmusik nominiert, gewann den Preis jedoch nicht."
+    },
+    "spotify:29QheqlwaGfzHYyqGECXmc": {
+      "piece": "Le tombeau de Couperin, M. 68a: I. Prélude",
+      "composer": "Maurice Ravel",
+      "era": "Moderne",
+      "pieceType": "Präludium",
+      "year": 1919,
+      "source": "foundry",
+      "subEra": "Neoklassizismus",
+      "themes": [
+        "Erinnerung",
+        "Ehrung François Couperins"
+      ],
+      "historicalFact": "Das Werk verbindet die Erinnerung an einen früheren Komponisten mit dem Gedenken an im Ersten Weltkrieg gefallene Freunde. 1919 orchestrierte der Komponist vier Sätze aus der ursprünglich für Klavier geschriebenen Suite.",
+      "funFact": "Die Klaviersuite umfasst sechs Sätze, von denen vier orchestriert wurden. Dieses Stück eröffnet sowohl die Klavierfassung als auch die Orchestersuite."
+    },
+    "spotify:1GdKq4NjiUoqGlz0m1vkh9": {
+      "piece": "Messa da Requiem: Dies irae",
+      "composer": "Giuseppe Verdi",
+      "era": "Romantik",
+      "pieceType": "Chorsatz",
+      "year": 1874,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Tod",
+        "Jüngstes Gericht",
+        "Göttlicher Zorn",
+        "Erlösung"
+      ],
+      "historicalFact": "Das Werk entstand zum Gedenken an den italienischen Schriftsteller Alessandro Manzoni. Bei der Uraufführung am 22. Mai 1874 in Mailand dirigierte der Komponist selbst.",
+      "funFact": "Ein Abschnitt des Werks setzt mit einem abrupten, donnernden Orchestereinsatz ein und lässt den Schrecken des Jüngsten Gerichts musikalisch unmittelbar hörbar werden."
+    },
+    "spotify:1JKtvWIGJb0POMGEvWtQ8V": {
+      "piece": "Kanon und Gigue in D-Dur, P. 37: I. Kanon",
+      "composer": "Johann Pachelbel",
+      "era": "Barock",
+      "pieceType": "Kanon",
+      "year": 1680,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Das Werk ist für drei Violinen und Basso continuo komponiert und dürfte aus den 1680er-Jahren stammen. Über Anlass und ursprüngliche Bestimmung ist kaum etwas bekannt.",
+      "funFact": "Die drei Violinen setzen nacheinander mit derselben Melodie ein, während der Bass eine wiederkehrende Grundlage bildet."
+    },
+    "spotify:5id9TLN9B3D16ZRssmfRhQ": {
+      "piece": "Streichquintett in E-Dur, Op. 11 Nr. 5, G. 275: Menuett und Trio (3. Satz)",
+      "composer": "Luigi Boccherini",
+      "era": "Klassik",
+      "pieceType": "Menuett",
+      "year": 1771,
+      "source": "foundry",
+      "subEra": "Frühklassik",
+      "themes": [],
+      "historicalFact": "Das Streichquintett entstand 1771 und wurde 1775 veröffentlicht. Der dritte Satz ist einer von vier Sätzen des Quintetts.",
+      "funFact": "Das Quintett ist für zwei Violinen, eine Viola und zwei Violoncelli besetzt. Der Komponist verwendete diese Besetzung besonders häufig für seine Streichquintette."
+    },
+    "spotify:37d3dL4v3e9Tqwwx30VYkm": {
+      "piece": "Madama Butterfly: „Un bel dì, vedremo“ (Akt II)",
+      "composer": "Giacomo Puccini",
+      "era": "Moderne",
+      "pieceType": "Arie",
+      "year": 1904,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Liebe",
+        "Hoffnung",
+        "Sehnsucht"
+      ],
+      "historicalFact": "Dieses Stück gehört zu einer Oper, die am 17. Februar 1904 an der Mailänder Scala uraufgeführt wurde. Nach der ungünstigen Aufnahme des Premierenabends zog der Komponist das Werk zurück und überarbeitete es; die revidierte Fassung wurde im Mai 1904 in Brescia erfolgreich aufgeführt.",
+      "funFact": "Für die japanische Klangwelt der Oper studierte der Komponist japanische Musik und ließ sich unter anderem von der Frau des japanischen Botschafters in Italien japanische Volkslieder vorsingen."
+    },
+    "spotify:5wDBBKEIiDYwPQj4SpbBPI": {
+      "piece": "24 Préludes, Op. 28: Nr. 15 in Des-Dur („Regentropfen-Prélude“)",
+      "composer": "Frédéric Chopin",
+      "era": "Romantik",
+      "pieceType": "Präludium",
+      "year": 1839,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [],
+      "historicalFact": "Dieses Präludium gehört zu einem Zyklus von 24 Stücken, der 1839 veröffentlicht wurde. Der Komponist schrieb den Zyklus während seiner Zeit auf Mallorca.",
+      "funFact": "Ein wiederkehrendes As bildet über den Verlauf hinweg ein prägendes Klangmotiv."
+    },
+    "spotify:77RAYvHuq4Agn26vXRBt2R": {
+      "piece": "Sinfonie Nr. 3 in a-Moll, Op. 56, MWV N 18 „Schottische“: II. Vivace non troppo",
+      "composer": "Felix Mendelssohn Bartholdy",
+      "era": "Romantik",
+      "pieceType": "Sinfoniesatz",
+      "year": 1842,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [],
+      "historicalFact": "Der Komponist vollendete das Werk 1842; die Uraufführung fand am 3. März desselben Jahres in Leipzig unter seiner Leitung statt.",
+      "funFact": "Obwohl der Satz mit lebhaften, tänzerischen Rhythmen volksliedhaft wirkt, zitiert er keine konkrete Volksmelodie."
+    },
+    "spotify:1opln0FV3xQdUJxt9bWhgB": {
+      "piece": "Sinfonie Nr. 25 in g-Moll, KV 183: I. Allegro con brio",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Sinfonie",
+      "year": 1773,
+      "source": "foundry",
+      "subEra": "Frühklassik",
+      "themes": [],
+      "historicalFact": "Der Komponist schrieb das Werk im Oktober 1773 in Salzburg, als er 17 Jahre alt war.",
+      "funFact": "Auch eine spätere Sinfonie desselben Komponisten steht in g-Moll; die beiden Werke mussten daher voneinander unterschieden werden."
+    },
+    "spotify:5qGZQ9Q5qLlZhl5Ez6tsbY": {
+      "piece": "Schwanengesang, D. 957: VII. Ständchen (Liszt-Transkription, S. 560)",
+      "composer": "Franz Schubert",
+      "era": "Romantik",
+      "pieceType": "Klaviertranskription",
+      "year": 1828,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [
+        "Liebe",
+        "Sehnsucht"
+      ],
+      "historicalFact": "Das Lied entstand 1828 nach einem Gedicht von Ludwig Rellstab. Die Sammlung, zu der es später gezählt wurde, erschien erst nach dem Tod des Komponisten.",
+      "funFact": null
+    },
+    "spotify:7eITzwuOcf14wfeg0mP1HX": {
+      "piece": "Ein Sommernachtstraum, op. 61: Nr. 9, Hochzeitsmarsch (Wedding March)",
+      "composer": "Felix Mendelssohn Bartholdy",
+      "era": "Romantik",
+      "pieceType": "Marsch",
+      "year": 1842,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Hochzeit",
+        "Liebe",
+        "Feier"
+      ],
+      "historicalFact": "Der Komponist schrieb diesen Marsch 1842 als Teil seiner Schauspielmusik zu einem Stück von Shakespeare. Die gesamte Schauspielmusik wurde 1843 bei einer Aufführung in Potsdam erstmals gespielt.",
+      "funFact": "Der Marsch war ursprünglich für eine Theateraufführung bestimmt und begleitet in Shakespeares Stück die Feier am Ende."
+    },
+    "spotify:6uILUw1lRfF6k3jLzEvSE0": {
+      "piece": "Klavierkonzert in G-Dur, M. 83: II. Adagio assai",
+      "composer": "Maurice Ravel",
+      "era": "Moderne",
+      "pieceType": "Satz eines Klavierkonzerts",
+      "year": 1931,
+      "source": "foundry",
+      "subEra": "Neoklassizismus",
+      "themes": [],
+      "historicalFact": "Das Konzert wurde am 14. Januar 1932 in Paris mit der Pianistin Marguerite Long uraufgeführt.",
+      "funFact": "Die ausgedehnte ruhige Melodie wird in kleinen Abschnitten schrittweise ausgearbeitet."
+    },
+    "spotify:51qKI1MUdnwK5czYDLtUvt": {
+      "piece": "Also sprach Zarathustra, Op. 30",
+      "composer": "Richard Strauss",
+      "era": "Romantik",
+      "pieceType": "Sinfonische Dichtung",
+      "year": 1896,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Philosophie",
+        "Menschheit",
+        "Natur",
+        "Religion"
+      ],
+      "historicalFact": "Der Komponist schuf diese sinfonische Dichtung 1895–1896 frei nach einem Werk Friedrich Nietzsches. Bei der Uraufführung in Frankfurt am Main am 27. November 1896 dirigierte er selbst.",
+      "funFact": "Der berühmte orchestrale Beginn mit aufsteigendem Trompetensignal wurde durch einen Science-Fiction-Film von Stanley Kubrick weltweit bekannt."
+    },
+    "spotify:1TR2YzbmK96cbIRHjXs9ul": {
+      "piece": "Suite bergamasque, CD 82 (L. 75): III. Clair de lune",
+      "composer": "Claude Debussy",
+      "era": "Moderne",
+      "pieceType": "Klavierstück",
+      "year": 1905,
+      "source": "foundry",
+      "subEra": "Impressionismus",
+      "themes": [],
+      "historicalFact": "Die um 1890 begonnene und vor 1905 überarbeitete Suite enthält als dritten Satz eine ruhige Nummer, deren musikalischer Bezug auf ein französisches Volkslied verweist, das traditionell Szenen mit dem liebeskranken Pierrot in der Pantomime begleitete.",
+      "funFact": "Der Titel des ruhigen Satzes verweist auf ein französisches Volkslied, das traditionell Szenen mit dem liebeskranken Pierrot in der Pantomime begleitete."
+    },
+    "spotify:5XBWQDLsTWj9uoVeKG2uuo": {
+      "piece": "Grandes Études de Paganini, S. 141: Nr. 3 in gis-Moll „La Campanella“",
+      "composer": "Franz Liszt",
+      "era": "Romantik",
+      "pieceType": "Klavieretüde",
+      "year": 1851,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Glockenklang"
+      ],
+      "historicalFact": "Der Komponist überarbeitete diese Etüde 1851 aus einer früheren Fassung von 1838. Ihr Thema stammt aus dem Finale des zweiten Violinkonzerts eines anderen Komponisten.",
+      "funFact": "Ein Glockenmotiv aus Paganinis Musik wird hier auf das Klavier übertragen und mit weiten Sprüngen der rechten Hand verbunden."
+    },
+    "spotify:223rUKwaZJbNqAAjsOtThI": {
+      "piece": "The Way of Water (aus Avatar: The Way of Water)",
+      "composer": "Simon Franglen",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik",
+      "year": 2022,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Natur",
+        "Familie",
+        "Zugehörigkeit",
+        "Überleben"
+      ],
+      "historicalFact": "Der Komponist schrieb die Filmmusik für einen Film von James Cameron und führte dabei die musikalische Welt des ersten Films fort, die ursprünglich von James Horner geprägt worden war. Der Soundtrack verbindet Orchester und Chor mit Instrumenten und musikalischen Einflüssen aus verschiedenen Regionen der Welt.",
+      "funFact": null
+    },
+    "spotify:6IOSF3p9byD5l3R9fZUcH9": {
+      "piece": "Le Carnaval des animaux, R. 125: XIII. Le Cygne",
+      "composer": "Camille Saint-Saëns",
+      "era": "Romantik",
+      "pieceType": "Charakterstück",
+      "year": 1886,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Natur",
+        "Tiere"
+      ],
+      "historicalFact": "Diese Suite entstand 1886 zunächst für eine private Aufführung. Zu Lebzeiten des Komponisten wurde nur der Cellosatz separat veröffentlicht; die vollständige Suite erschien erst nach seinem Tod.",
+      "funFact": "Der Satz für Violoncello und Klavier wurde zur musikalischen Grundlage eines Balletts von Michel Fokine, das Anna Pawlowa ab 1905 bekannt machte."
+    },
+    "spotify:07xafomqQcYmFJbr4jpfHa": {
+      "piece": "Fra Holbergs tid (Holberg-Suite), Op. 40: I. Praeludium",
+      "composer": "Edvard Grieg",
+      "era": "Romantik",
+      "pieceType": "Präludium",
+      "year": 1884,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Würdigung Ludvig Holbergs",
+        "Historische Tanzformen"
+      ],
+      "historicalFact": "Die Suite entstand 1884 zum 200. Geburtstag eines dänisch-norwegischen Schriftstellers und greift Formen barocker Tanzmusik auf.",
+      "funFact": "Die Suite entstand zunächst für Klavier und wurde anschließend für Streichorchester bearbeitet. In der Orchesterfassung wurden bewegte Klavierfiguren zu markanten, raschen Tonwiederholungen."
+    },
+    "spotify:5d6FOGCa0EDqCJSpccEh8s": {
+      "piece": "Ungarischer Tanz Nr. 5 in fis-Moll, WoO 1 Nr. 5",
+      "composer": "Johannes Brahms",
+      "era": "Romantik",
+      "pieceType": "Tanz",
+      "year": 1869,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Ungarische Tanztradition",
+        "Volksmusik"
+      ],
+      "historicalFact": "Diese Tänze erschienen 1869 zunächst für Klavier zu vier Händen. Der Komponist orchestrierte nicht alle Tänze selbst; der fünfte wurde später von anderen bearbeitet.",
+      "funFact": "Die in der Aufnahme angegebene Tonart g-Moll weicht von der ursprünglichen Klavierfassung in fis-Moll ab."
+    },
+    "spotify:2iU5PG4qrbS0jBL4a7kCpB": {
+      "piece": "Radetzky-Marsch, op. 228",
+      "composer": "Johann Strauss I",
+      "era": "Romantik",
+      "pieceType": "Marsch",
+      "year": 1848,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [
+        "Militär",
+        "Sieg",
+        "Heldentum"
+      ],
+      "historicalFact": "Das Stück wurde am 31. August 1848 bei einem Siegesfest am Wiener Wasserglacis erstmals aufgeführt. Es war einem Feldmarschall und der kaiserlichen Armee gewidmet.",
+      "funFact": "Das prägnante Kopfmotiv stammt aus der kroatischen Militärmusik und wurde zuvor bereits in zwei Werken des Komponisten verwendet."
+    },
+    "spotify:1ald8DqzpfzDTKo8tvYfkN": {
+      "piece": "Seven Wonders Suite für Orchester: The Mausoleum at Halicarnassus",
+      "composer": "Stuart Mitchell",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Orchestersuite",
+      "year": 2001,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Antike",
+        "Architektur",
+        "Grabmal"
+      ],
+      "historicalFact": "Der Komponist schrieb diese Orchestersuite 2001. Ihre sieben Sätze stellen jeweils eines von sieben antiken Weltwundern musikalisch dar.",
+      "funFact": "Diese Suite wurde in die Classic FM Hall of Fame aufgenommen."
+    },
+    "spotify:2d7C38EFmRjhBoDVQlkBwq": {
+      "piece": "Requiem in d-Moll, KV 626: Sequenz, IIIa. Dies irae",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Chorsatz",
+      "year": 1791,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [
+        "Tod",
+        "Jüngstes Gericht",
+        "Religion"
+      ],
+      "historicalFact": "Das Requiem wurde 1791 anonym in Auftrag gegeben. Es blieb bei seinem Tod unvollendet und wurde später von anderen Komponisten ergänzt.",
+      "funFact": null
+    },
+    "spotify:3uLsZpdHrJsR9AjrrxMI66": {
+      "piece": "1. Violinkonzert in g-Moll, op. 26: I. Vorspiel (Allegro moderato)",
+      "composer": "Max Bruch",
+      "era": "Romantik",
+      "pieceType": "Violinkonzert",
+      "year": 1868,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [],
+      "historicalFact": "Die endgültige Fassung wurde 1868 in Bremen mit Joseph Joachim als Solisten uraufgeführt. Joachim hatte zuvor Anregungen zur Überarbeitung beigetragen.",
+      "funFact": "Der erste Satz geht ohne Unterbrechung in den folgenden langsamen Satz über."
+    },
+    "spotify:7vJhOBgOkXyEJvw1vsU6HB": {
+      "piece": "Symphonie Nr. 3 F-Dur op. 90: I. Allegro con brio – Un poco sostenuto – Tempo I",
+      "composer": "Johannes Brahms",
+      "era": "Romantik",
+      "pieceType": "Sinfonie",
+      "year": 1883,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [],
+      "historicalFact": "Die Sinfonie entstand im Sommer 1883 in Wiesbaden und wurde am 2. Dezember desselben Jahres im Wiener Musikverein uraufgeführt.",
+      "funFact": null
+    },
+    "spotify:6iSPRXGvT2VGHb1Duf9PAw": {
+      "piece": "L'Orfeo, SV 318 – Prologo: Toccata",
+      "composer": "Claudio Monteverdi",
+      "era": "Barock",
+      "pieceType": "Toccata",
+      "year": 1607,
+      "source": "foundry",
+      "subEra": "Frühbarock",
+      "themes": [],
+      "historicalFact": "Diese Oper wurde 1607 in Mantua uraufgeführt und gehört zu den frühesten Opern, die bis heute regelmäßig aufgeführt werden.",
+      "funFact": "Zu Beginn der Oper erklingt dreimal eine festliche Fanfare, bevor eine allegorische Figur den Prolog eröffnet."
+    },
+    "spotify:7hOLwSaTSkrqxSMzj4bXI1": {
+      "piece": "Violinkonzert D-Dur op. 35: III. Finale. Allegro assai vivace",
+      "composer": "Erich Wolfgang Korngold",
+      "era": "Moderne",
+      "pieceType": "Violinkonzert",
+      "year": 1945,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Das Konzert wurde 1945 vollendet. Bei der Uraufführung am 15. Februar 1947 in St. Louis spielte Jascha Heifetz mit dem St. Louis Symphony Orchestra unter Vladimir Golschmann.",
+      "funFact": "Im Konzert werden Themen aus mehreren Filmmusiken aufgegriffen, auch im Finale."
+    },
+    "spotify:1hqhfsPSftPIaXjtcGYF1N": {
+      "piece": "Klavierkonzert Nr. 21 in C-Dur, KV 467: II. Andante",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Klavierkonzertsatz",
+      "year": 1785,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Das Werk wurde am 9. März 1785 vollendet und bereits am folgenden Tag im Wiener Burgtheater uraufgeführt.",
+      "funFact": "Das lyrische Andante ist in einem schwedischen Film von 1967 zu hören."
+    },
+    "spotify:7Bo69gevkHlJO6qBO8vv7g": {
+      "piece": "Il barbiere di Siviglia – „Largo al factotum“ (Figaros Cavatine)",
+      "composer": "Gioachino Rossini",
+      "era": "Klassik",
+      "pieceType": "Cavatine",
+      "year": 1816,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [
+        "Selbstdarstellung",
+        "Arbeit",
+        "gesellschaftliches Leben"
+      ],
+      "historicalFact": "Die komische Oper, aus der diese Arie stammt, wurde am 20. Februar 1816 im Teatro Argentina in Rom uraufgeführt. Darin stellt sich eine Figur als gefragter Barbier und vielseitiger Helfer der Stadt vor.",
+      "funFact": "Die Oper wurde am 20. Februar 1816 im Teatro Argentina in Rom uraufgeführt; die daraus stammende Arie ist für ihren schnellen, wortreichen Gesang berühmt."
+    },
+    "spotify:7H1qlREWSW4MgamNSrgZbw": {
+      "piece": "„Wish I Could Spend The Day With You“ aus dem Soundtrack zu *Onward*",
+      "composer": "Mychael Danna und Jeff Danna",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik",
+      "year": 2020,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Familie",
+        "Brüderlichkeit",
+        "Sehnsucht"
+      ],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:7lCqzDWT6GPECGp0TzMnR7": {
+      "piece": "Die Forelle, D. 550 (Op. 32)",
+      "composer": "Franz Schubert",
+      "era": "Romantik",
+      "pieceType": "Kunstlied",
+      "year": 1817,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [
+        "Natur",
+        "List",
+        "Unschuld"
+      ],
+      "historicalFact": "Das Lied vertont ein Gedicht von Christian Friedrich Daniel Schubart. Es entstand in mehreren Fassungen zwischen 1816 und 1821; seine bekannte Melodie wurde später auch im vierten Satz eines Klavierquintetts in A-Dur verwendet.",
+      "funFact": "Die letzte Strophe des Gedichts, die junge Frauen ausdrücklich vor Verführern warnt, wurde weggelassen. Dadurch konzentriert sich das Lied auf die Geschichte vom Fisch und dem Fischer."
+    },
+    "spotify:1sByLWxv4e3u3MntFKpdOr": {
+      "piece": "Friday Afternoons, Op. 7: „Cuckoo!“",
+      "composer": "Benjamin Britten",
+      "era": "Moderne",
+      "pieceType": "Chorlied",
+      "year": 1933,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Natur",
+        "Jahreszeiten"
+      ],
+      "historicalFact": "Das Stück ist das dritte Lied einer Sammlung, die zwischen 1933 und 1935 entstand. Es vertont einen Text von Jane Taylor.",
+      "funFact": "Ein fallendes Durterz-Motiv ahmt den Ruf eines Vogels nach."
+    },
+    "spotify:0URENFI2Nk9oVMdhz4SQKM": {
+      "piece": "Variations on an Original Theme („Enigma“), Op. 36: Variation IX „Nimrod“ (Vokalbearbeitung „Lux Aeterna“)",
+      "composer": "Edward Elgar",
+      "era": "Romantik",
+      "pieceType": "Variation",
+      "year": 1899,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Freundschaft"
+      ],
+      "historicalFact": "Dieses Stück entstand 1898–1899 als musikalisches Porträt eines Freundes. Das Gesamtwerk wurde am 19. Juni 1899 in London uraufgeführt.",
+      "funFact": null
+    },
+    "spotify:3gEyQ5y2NvIaqfTG4VU98n": {
+      "piece": "Rhapsodie orientale, Op. 29: I. Andante",
+      "composer": "Alexander Konstantinowitsch Glasunow",
+      "era": "Romantik",
+      "pieceType": "Rhapsodie",
+      "year": 1889,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Nacht",
+        "städtisches Leben",
+        "improvisierte Musik"
+      ],
+      "historicalFact": "Diese Orchesterkomposition entstand 1889 und besteht aus fünf Abschnitten.",
+      "funFact": "Der erste Abschnitt entwirft ein Szenario, in dem eine Stadt einschläft, Nachtwächter rufen und ein junger Improvisator singt."
+    },
+    "spotify:58Q96yWnuBqlKEGd2vGyAg": {
+      "piece": "Matthäus-Passion, BWV 244: „Erbarme dich, mein Gott“",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Arie",
+      "year": 1727,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [
+        "Reue",
+        "Barmherzigkeit",
+        "Schuld",
+        "Vergebung",
+        "Passion Christi"
+      ],
+      "historicalFact": "Diese Arie erklingt nach der Verleugnung Jesu durch Petrus und dessen bitterem Weinen. Die Passion wurde vermutlich erstmals am Karfreitag, dem 11. April 1727, in Leipzig aufgeführt.",
+      "funFact": "Eine obligate Solovioline begleitet die Altstimme und tritt mit ihr in einem ausdrucksvollen Wechselspiel auf."
+    },
+    "spotify:4qpwS8uQuFJpdyO9ZUAgqK": {
+      "piece": "Allegro in D-Dur für Klavier, K. 626b/16 (K. Anh. A 66)",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Klavierstück",
+      "year": 1773,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Das Stück wurde am 27. Januar 2021 erstmals öffentlich vorgestellt, nachdem die Stiftung Mozarteum das Autograf erworben und Fachleute seine Echtheit geprüft hatten. Es entstand vermutlich Anfang 1773 und könnte eine Klavierbearbeitung eines heute unbekannten Orchesterwerks sein.",
+      "funFact": "Das Autograf blieb seit den späten 1920er-Jahren fast 90 Jahre in Familienbesitz und wurde 2018 wiederentdeckt."
+    },
+    "spotify:52GmHO5DikTIKc3yBmTTT1": {
+      "piece": "Sinfonie Nr. 8 h-Moll D 759 „Die Unvollendete“: I. Allegro moderato",
+      "composer": "Franz Schubert",
+      "era": "Romantik",
+      "pieceType": "Sinfonie",
+      "year": 1822,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [],
+      "historicalFact": "Das Werk entstand 1822, doch wurden nur zwei Sätze vollendet. Die Uraufführung fand am 17. Dezember 1865 in Wien statt.",
+      "funFact": "Der erste Satz beginnt ungewöhnlich leise: Celli und Kontrabässe stellen das Hauptmotiv zunächst im Pianissimo vor."
+    },
+    "spotify:1chTrqszWQEOP4RsNuOZf7": {
+      "piece": "Il barbiere di Siviglia: Ouvertüre (Sinfonia)",
+      "composer": "Gioachino Rossini",
+      "era": "Romantik",
+      "pieceType": "Ouvertüre",
+      "year": 1813,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [],
+      "historicalFact": "Die Oper wurde am 20. Februar 1816 im Teatro Argentina in Rom uraufgeführt. Ihre Ouvertüre war zuvor bereits in anderen Opern desselben Komponisten verwendet worden.",
+      "funFact": "Die Ouvertürenmusik wurde ursprünglich für eine Oper aus dem Jahr 1813 komponiert und später auch für eine weitere Oper verwendet."
+    },
+    "spotify:6Z34YgqCJkdrliDmbcaJgy": {
+      "piece": "Carmen-Suite Nr. 1: Les Toréadors (nach Georges Bizets Oper Carmen)",
+      "composer": "Georges Bizet",
+      "era": "Romantik",
+      "pieceType": "Orchesterpräludium",
+      "year": 1875,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Stierkampf",
+        "Festlichkeit"
+      ],
+      "historicalFact": "Diese Orchestersuite wurde nach dem Tod des Komponisten von einem Freund aus Opernmusik zusammengestellt; die erste Suite erschien 1885. Die verwendete Musik stammt aus einer Oper, die der Komponist 1875 vollendete.",
+      "funFact": "Die markante Musik erklingt im Vorspiel zum ersten Akt und erneut im vierten Akt, während die Menge eine zentrale Figur begrüßt."
+    },
+    "spotify:18ZnvEB9bxLnvSogWRek79": {
+      "piece": "Suite für Varieté-Orchester: IV. Walzer I",
+      "composer": "Dmitri Schostakowitsch",
+      "era": "Moderne",
+      "pieceType": "Walzer",
+      "year": 1956,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Dieses Stück gehört zu einer achtteiligen Suite, die lange irrtümlich mit einem anderen Werk des Komponisten verwechselt wurde. Die später wiederentdeckte ursprüngliche Suite ist ein eigenständiges Werk.",
+      "funFact": "Die Verwechslung wurde dadurch begünstigt, dass dieses Werk auf Schallplatten und bei Aufführungen unter einer falschen Bezeichnung verbreitet wurde."
+    },
+    "spotify:3U34uG4BRoMb0lrlrOhtxC": {
+      "piece": "Trois Chansons, M. 69: No. 2, «Trois beaux oiseaux du Paradis»",
+      "composer": "Maurice Ravel",
+      "era": "Moderne",
+      "pieceType": "Chorlied",
+      "year": 1914,
+      "source": "foundry",
+      "subEra": "Impressionismus",
+      "themes": [
+        "Krieg",
+        "Sehnsucht",
+        "Liebe",
+        "Verlust"
+      ],
+      "historicalFact": "Dieses Stück entstand im Winter 1914–1915 als zweiter Teil eines Zyklus für gemischten Chor a cappella. Die Uraufführung des Zyklus fand am 11. Oktober 1917 statt.",
+      "funFact": "Der Komponist verfasste die Texte aller drei Lieder selbst. Dieses Lied widmete er einem Mathematiker, der später französischer Ministerpräsident wurde."
+    },
+    "spotify:1hRZQAJMSsab0Nl3ZLWcEc": {
+      "piece": "Der Nussknacker, Ballett op. 71: „Tanz der Zuckerfee“; daraus: Nussknacker-Suite op. 71a, Nr. 3",
+      "composer": "Pjotr Iljitsch Tschaikowski",
+      "era": "Romantik",
+      "pieceType": "Tanz",
+      "year": 1892,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Märchen",
+        "Tanz"
+      ],
+      "historicalFact": "Die Suite wurde 1892 aus acht Nummern eines Balletts zusammengestellt. Sie wurde noch vor der Bühnenpremiere des Balletts erstmals konzertant aufgeführt.",
+      "funFact": "In diesem Tanz erklingt ein heller, glockenartiger Klang, der zur damaligen Zeit neu und ungewöhnlich war."
+    },
+    "spotify:0oIQl9tFpCiKBRavEIIGzo": {
+      "piece": "Pelléas et Mélisande, Op. 80: III. Sicilienne",
+      "composer": "Gabriel Fauré",
+      "era": "Romantik",
+      "pieceType": "Sicilienne",
+      "year": 1898,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Liebe",
+        "Tod",
+        "Schicksal"
+      ],
+      "historicalFact": "Die Bühnenmusik zu einem Drama von Maurice Maeterlinck wurde für eine Londoner Inszenierung geschrieben und am 21. Juni 1898 im Prince of Wales Theatre uraufgeführt. Später entstand daraus eine viersätzige Orchestersuite.",
+      "funFact": "Diese Bühnenmusik war die erste öffentlich aufgeführte Vertonung von Maeterlincks Drama, noch vor den bekannteren Werken von Debussy, Schönberg und Sibelius."
+    },
+    "spotify:0XSRBlP49MgzBCYtGK2NYE": {
+      "piece": "Symphonie Nr. 3 c-Moll op. 78 „Orgelsinfonie“: IIb. Maestoso – Allegro",
+      "composer": "Camille Saint-Saëns",
+      "era": "Romantik",
+      "pieceType": "Sinfonie",
+      "year": 1886,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Diese Komposition entstand 1885–1886 im Auftrag der Royal Philharmonic Society in London und ist dem Andenken an Franz Liszt gewidmet. Bei der Uraufführung in London am 19. Mai 1886 dirigierte der Komponist selbst.",
+      "funFact": "In diesem viersätzigen Werk tritt ein Tasteninstrument nur in zwei Abschnitten hinzu und sorgt im Finale für einen gewaltigen Klangeffekt."
+    },
+    "spotify:1ybtJbR4ARqmjl6dD2VtYU": {
+      "piece": "Road to Perdition (Filmmusikstück)",
+      "composer": "Thomas Newman",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusikstück",
+      "year": 2002,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Familie",
+        "Vater-Sohn-Beziehung",
+        "Kriminalität",
+        "Rache",
+        "Schicksal"
+      ],
+      "historicalFact": "Die Filmmusik entstand für einen Film von Sam Mendes aus dem Jahr 2002. Der Soundtrack enthält neben der Originalmusik auch ältere Jazzaufnahmen.",
+      "funFact": "Die Filmmusik wurde 2003 für einen Oscar nominiert. Der Film erhielt insgesamt Nominierungen in sechs Kategorien."
+    },
+    "spotify:4c59x6LiWdt08IvvWQJhGc": {
+      "piece": "Le Carnaval des animaux, R. 125: XIII. Le Cygne (Der Schwan)",
+      "composer": "Camille Saint-Saëns",
+      "era": "Romantik",
+      "pieceType": "Satz einer Suite",
+      "year": 1886,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Natur",
+        "Tiere"
+      ],
+      "historicalFact": "Dieses Stück entstand im Februar 1886 als dreizehnter Satz einer Suite und wurde für Violoncello und zwei Klaviere geschrieben.",
+      "funFact": "Der Komponist erlaubte zu Lebzeiten nur diesen Satz zur Veröffentlichung; die vollständige Suite erschien erst nach seinem Tod."
+    },
+    "spotify:3Ln29AURFmOMDyu0AdAduu": {
+      "piece": "Après un rêve, Op. 7 Nr. 1 (aus Trois mélodies, Op. 7)",
+      "composer": "Gabriel Fauré",
+      "era": "Romantik",
+      "pieceType": "Kunstlied",
+      "year": 1877,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Liebe",
+        "Sehnsucht",
+        "Traum",
+        "Verlust"
+      ],
+      "historicalFact": "Dieses Lied entstand 1877. Sein französischer Text stammt von Romain Bussine und geht auf ein anonymes italienisches Gedicht zurück.",
+      "funFact": "Obwohl diese Aufnahme für Cello und Gitarre arrangiert ist, entstand das Stück ursprünglich für Singstimme und Klavier."
+    },
+    "spotify:4BTPwdNcGQK2GQxwvKkiZI": {
+      "piece": "In a Time Lapse: Experience",
+      "composer": "Ludovico Einaudi",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Instrumentalstück für Klavier und Streicher",
+      "year": 2013,
+      "source": "foundry",
+      "subEra": "Postminimalismus",
+      "themes": [],
+      "historicalFact": "Das Stück erschien 2013 auf einem Album. Neben einer Klavierfassung gibt es auch eine Version für Klavier und Streicher, wie sie auf dieser Aufnahme zu hören ist.",
+      "funFact": "Das Stück wurde später in einem Film von Xavier Dolan aus dem Jahr 2014 verwendet."
+    },
+    "spotify:7d7Dlq3fIdTdWiSNCszfDl": {
+      "piece": "Capriccio, Op. 85 (TrV 279): Mondscheinmusik",
+      "composer": "Richard Strauss",
+      "era": "Moderne",
+      "pieceType": "Orchesterzwischenspiel",
+      "year": 1941,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Kunst und Ästhetik",
+        "Liebe"
+      ],
+      "historicalFact": "Dieses Orchesterzwischenspiel stammt aus einer Oper, die 1940–1941 entstand. Die Oper kreist um die Frage, ob in der Oper die Musik oder der Text wichtiger ist.",
+      "funFact": "Das Orchesterzwischenspiel erklingt im letzten Teil der Oper und führt zur Schlussszene. Die Oper kreist um die Frage, ob in ihr die Musik oder der Text wichtiger ist."
+    },
+    "spotify:1xRCmlU2GyzGem2vw4glxK": {
+      "piece": "Arrival of the Birds",
+      "composer": "Jason Swinscoe und Dominic Peter Smith",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik",
+      "year": 2008,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Natur",
+        "Tierwelt"
+      ],
+      "historicalFact": "Dieses Stück entstand als Teil der Filmmusik zu einem Disney-Naturdokumentarfilm über Flamingos und wurde 2008 veröffentlicht.",
+      "funFact": null
+    },
+    "spotify:2wbN4OiwGcUXXpR6xKkugA": {
+      "piece": "„One Day“ aus dem Filmscore zu *Pirates of the Caribbean: At World's End*",
+      "composer": "Hans Zimmer",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik",
+      "year": 2007,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Liebe",
+        "Abschied",
+        "Hoffnung"
+      ],
+      "historicalFact": "Die Filmmusik entstand für den dritten Film einer Reihe; das Stück wurde 2007 auf dem zugehörigen Soundtrack-Album veröffentlicht.",
+      "funFact": "Das Stück verbindet musikalische Themen, die bereits in der Filmreihe zu hören waren."
+    },
+    "spotify:0Ks6BG3vMWyaAaoKu1UcxY": {
+      "piece": "Má vlast, JB 1:112/2: 2. Vltava (Die Moldau) – Ausschnitt",
+      "composer": "Bedřich Smetana",
+      "era": "Romantik",
+      "pieceType": "Sinfonische Dichtung",
+      "year": 1874,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Natur",
+        "Heimat",
+        "böhmische Landschaft"
+      ],
+      "historicalFact": "Diese sinfonische Dichtung entstand zwischen dem 20. November und dem 8. Dezember 1874, als ihr Komponist bereits vollständig taub war.",
+      "funFact": "Die Musik zeichnet den Lauf eines Flusses von seinen Quellen bis nach Prag nach."
+    },
+    "spotify:5dkVk9L9SWKtfm5c5DNVsa": {
+      "piece": "Lyrische Stücke, Heft V, Op. 54: Nr. 4 Notturno",
+      "composer": "Edvard Grieg",
+      "era": "Romantik",
+      "pieceType": "Nocturne",
+      "year": 1891,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "1891 veröffentlichte der Komponist sein fünftes Heft mit Klavierstücken. Vier davon bearbeitete er später für Orchester und stellte sie zu einer Suite zusammen; dieses Stück gehört dazu.",
+      "funFact": "Eine hohe, verzierte Melodielinie ahmt in diesem Klavierstück den Gesang einer Nachtigall nach."
+    },
+    "spotify:3zxUMqdL9MiP2n1SGkWWjA": {
+      "piece": "Violinkonzert in d-Moll, op. 47: III. Allegro, ma non tanto",
+      "composer": "Jean Sibelius",
+      "era": "Moderne",
+      "pieceType": "Konzertsatz",
+      "year": 1905,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Nach der Uraufführung 1904 überarbeitete der Komponist dieses Konzert grundlegend. Die heute übliche Fassung erklang 1905 erstmals in Berlin, mit Karl Halíř als Solisten und Richard Strauss als Dirigent.",
+      "funFact": null
+    },
+    "spotify:5bnmDFfynGryS21N4YRjdP": {
+      "piece": "Messiah, HWV 56: Teil II, Nr. 44, „Hallelujah“-Chor",
+      "composer": "Georg Friedrich Händel",
+      "era": "Barock",
+      "pieceType": "Chor",
+      "year": 1741,
+      "source": "foundry",
+      "subEra": "Spätbarock",
+      "themes": [
+        "Religion",
+        "Auferstehung",
+        "Göttliche Herrschaft"
+      ],
+      "historicalFact": "Der Komponist schrieb dieses Oratorium 1741. Bei der Uraufführung am 13. April 1742 in Dublin erklang der Chor am Ende des zweiten Teils.",
+      "funFact": "Eine verbreitete Erzählung besagt, ein König sei bei diesem Chor aufgestanden und habe so eine Publikumstradition begründet. Historisch ist diese Geschichte nicht gesichert."
+    },
+    "spotify:1bGbSRIpa6v1Z97H9dduvZ": {
+      "piece": "Vltava (Die Moldau), JB 1:112/2, aus Má vlast (Mein Vaterland), JB 1:112",
+      "composer": "Bedřich Smetana",
+      "era": "Romantik",
+      "pieceType": "Sinfonische Dichtung",
+      "year": 1874,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Natur",
+        "Heimat",
+        "tschechische Nationalidentität"
+      ],
+      "historicalFact": "Dieses Stück entstand vom 20. November bis zum 8. Dezember 1874. Bei der Uraufführung am 4. April 1875 in Prag dirigierte Adolf Čech.",
+      "funFact": "Die Musik schildert den Lauf eines Flusses von zwei Quellen über einen nächtlichen Tanz und eine Bauernhochzeit bis nach Prag und zu den Stromschnellen von St. Johann."
+    },
+    "spotify:0ftAOThcYwpSDapJhDOy7o": {
+      "piece": "Klaviersonate Nr. 12 in F-Dur, K. 332 (300k): II. Adagio",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Sonatensatz",
+      "year": 1783,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Der Komponist schrieb diese Sonate vermutlich 1783. Sie erschien 1784 gemeinsam mit zwei weiteren Klaviersonaten bei einem Wiener Verlag.",
+      "funFact": "Von diesem Satz sind unterschiedliche frühe Fassungen überliefert: Das Autograph und die Erstausgabe weichen in einer längeren Passage voneinander ab."
+    },
+    "spotify:3vGVO2uCQehkSGvhZufSGr": {
+      "piece": "Präludium in C-Dur aus Das Wohltemperierte Klavier I, BWV 846",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Präludium",
+      "year": 1722,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Dieses Präludium eröffnet den ersten Teil einer 1722 zusammengestellten Sammlung mit 24 Präludien und Fugen in allen Dur- und Molltonarten.",
+      "funFact": "Die Akkordbrechungen dieses Präludiums dienten 1859 einem französischen Komponisten als Grundlage für eine Melodie."
+    },
+    "spotify:11Er3qlX9yXQjhvHkmvcBD": {
+      "piece": "Lakmé: „Sous le dôme épais“ (Blumenduett), 1. Akt",
+      "composer": "Léo Delibes",
+      "era": "Romantik",
+      "pieceType": "Duett",
+      "year": 1882,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Natur",
+        "Freundschaft"
+      ],
+      "historicalFact": "Dieses Duett gehört zum ersten Akt einer Oper und wurde 1882 komponiert. Die Oper wurde 1883 an der Opéra-Comique in Paris uraufgeführt.",
+      "funFact": "Durch seine Verwendung in Werbekampagnen von British Airways wurde dieses Duett auch außerhalb der Opernhäuser bekannt."
+    },
+    "spotify:4sTSfR2cq7gUxUbiU1w60F": {
+      "piece": "The Wheat (aus der Filmmusik zu Gladiator)",
+      "composer": "Lisa Gerrard",
+      "era": "Moderne",
+      "pieceType": "Filmmusik",
+      "year": 2000,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Familie",
+        "Sehnsucht",
+        "Tod"
+      ],
+      "historicalFact": "Der 2000 veröffentlichte Filmsoundtrack wurde von zwei Personen komponiert; dieser Track wird einer von ihnen als Komponistin zugeschrieben.",
+      "funFact": "Im Film sind die Erinnerungen des Protagonisten an Heimat und Familie mit einer Szene auf offenem Feld verbunden."
+    },
+    "spotify:1FnwtxPuEyJ0j1ruMyKKiA": {
+      "piece": "Peer Gynt, Op. 23: «Morgenstemning» (Morgenstimmung)",
+      "composer": "Edvard Grieg",
+      "era": "Romantik",
+      "pieceType": "Orchestervorspiel",
+      "year": 1875,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Natur"
+      ],
+      "historicalFact": "Der Komponist schrieb diese Bühnenmusik 1875. Das Schauspiel mit seiner Musik wurde am 24. Februar 1876 in Christiania, dem heutigen Oslo, uraufgeführt.",
+      "funFact": "Im Schauspiel erklingt das Stück, als ein Reisender in der marokkanischen Wüste erwacht."
+    },
+    "spotify:1c8hvumVgWyfoLiUsTrtPn": {
+      "piece": "An der schönen blauen Donau, op. 314 (Donauwalzer)",
+      "composer": "Johann Strauss II",
+      "era": "Romantik",
+      "pieceType": "Walzer",
+      "year": 1866,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Natur"
+      ],
+      "historicalFact": "Das Werk entstand 1866 für einen Wiener Männergesang-Verein. Bei der Uraufführung 1867 erklangen Chor und Orchester.",
+      "funFact": "Der Komponist schrieb das Stück zunächst mit Chor und Text. Später wurde vor allem die rein orchestrale Fassung weltberühmt."
+    },
+    "spotify:4odlTAKrvaQ4UUJqatxAHt": {
+      "piece": "Le Sacre du printemps (Das Frühlingsopfer), K015: Teil I „Die Anbetung der Erde“ – „Die Vorboten des Frühlings (Tanz der jungen Mädchen)“",
+      "composer": "Igor Strawinsky",
+      "era": "Moderne",
+      "pieceType": "Ballettmusik",
+      "year": 1913,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Frühlingsritual",
+        "Mythologie",
+        "Opfer"
+      ],
+      "historicalFact": "Das Werk entstand 1911–1913 für ein Ballettensemble und wurde am 29. Mai 1913 in Paris uraufgeführt.",
+      "funFact": "Ein scharf dissonanter Akkord kehrt in kurzen, wechselnden Akzenten wieder."
+    },
+    "spotify:5IlwoNhsF1QC4HoDke1rjO": {
+      "piece": "Tristan und Isolde, WWV 90: III. Aufzug, Isoldes Schlussgesang „Mild und leise wie er lächelt“ (Isoldes Liebestod)",
+      "composer": "Richard Wagner",
+      "era": "Romantik",
+      "pieceType": "Arie",
+      "year": 1859,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Liebe",
+        "Tod",
+        "Sehnsucht",
+        "Verklärung"
+      ],
+      "historicalFact": "Die Oper wurde 1859 vollendet und am 10. Juni 1865 am Münchner Hoftheater uraufgeführt.",
+      "funFact": "Die Musik zu diesem Schlussgesang wird häufig losgelöst von der Oper als Orchesterstück aufgeführt."
+    },
+    "spotify:1nd0AX0VYGQb2pF442YqGj": {
+      "piece": "Liz on Top of the World aus der Filmmusik zu „Pride & Prejudice“",
+      "composer": "Dario Marianelli",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik-Miniatur für Klavier",
+      "year": 2005,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Liebe",
+        "Natur",
+        "Selbstfindung"
+      ],
+      "historicalFact": "Die Filmmusik, zu der dieses Stück gehört, wurde 2006 für einen Oscar nominiert. Auf dem Soundtrack spielt Jean-Yves Thibaudet den Klavierpart.",
+      "funFact": null
+    },
+    "spotify:46gXUGTq7XDWuGSp97psfb": {
+      "piece": "Gianni Schicchi: „O mio babbino caro“",
+      "composer": "Giacomo Puccini",
+      "era": "Romantik",
+      "pieceType": "Arie",
+      "year": 1918,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Liebe",
+        "Familie",
+        "Ehe"
+      ],
+      "historicalFact": "Diese Arie gehört zu einer einaktigen Oper, dem dritten Teil eines Operntriptychons. Die Oper wurde am 14. Dezember 1918 an der Metropolitan Opera in New York uraufgeführt.",
+      "funFact": "Eine junge Frau singt die Arie, um ihren Vater zur Zustimmung zu ihrer Heirat zu bewegen. Sie droht, sich in einen Fluss zu stürzen, falls sie ihren Geliebten nicht heiraten darf."
+    },
+    "spotify:0xvOabVC385TT2NQCNjYVz": {
+      "piece": "Love Theme from The Godfather",
+      "composer": "Nino Rota",
+      "era": "Moderne",
+      "pieceType": "Filmmusik",
+      "year": 1972,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Liebe"
+      ],
+      "historicalFact": "Dieses Liebesthema entstand für einen Film von Francis Ford Coppola aus dem Jahr 1972. Später wurden englische Liedtexte dazu geschrieben; die Gesangsfassung wurde unter einem eigenen Titel bekannt.",
+      "funFact": "Die Melodie dieses Stücks ist eng verwandt mit einem Thema aus dem italienischen Film Fortunella von 1958."
+    },
+    "spotify:5VZlnBc4CTL3YXcVhjPncj": {
+      "piece": "Kanon in D-Dur aus Kanon und Gigue in D-Dur, P. 37",
+      "composer": "Johann Pachelbel",
+      "era": "Barock",
+      "pieceType": "Kanon",
+      "year": 1680,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Das Stück ist für drei Violinen über einem wiederholten Bass komponiert. Seine genaue Entstehungszeit und sein ursprünglicher Anlass sind unbekannt; wahrscheinlich entstand es im letzten Drittel des 17. Jahrhunderts.",
+      "funFact": "Der Bass spielt ein kurzes zweitaktiges Muster, das sich 28-mal wiederholt, während sich drei Violinstimmen miteinander verschränken. Der ursprünglich zum Werk gehörende zweite Teil wird heute deutlich seltener aufgeführt."
+    },
+    "spotify:2xarTOXVEY6peD9kaFvDI0": {
+      "piece": "Thaïs: Méditation (Act II)",
+      "composer": "Jules Massenet",
+      "era": "Romantik",
+      "pieceType": "Sinfonisches Intermezzo",
+      "year": 1892,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Religion",
+        "Innere Einkehr",
+        "Wandlung"
+      ],
+      "historicalFact": "Dieses sinfonische Zwischenspiel stammt aus dem zweiten Akt einer Oper, die am 16. März 1894 an der Pariser Opéra Garnier uraufgeführt wurde.",
+      "funFact": "Obwohl diese Musik ursprünglich als Teil einer Oper entstand, wird sie häufig auch eigenständig als Konzertstück für Solovioline und Orchester aufgeführt."
+    },
+    "spotify:4KrBQ8fp7EiIsCcdnnXf2A": {
+      "piece": "Klaviersonate Nr. 14 in cis-Moll, Op. 27 Nr. 2, „Sonata quasi una fantasia“: I. Adagio sostenuto",
+      "composer": "Ludwig van Beethoven",
+      "era": "Klassik",
+      "pieceType": "Sonate",
+      "year": 1801,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Der Komponist schrieb diese Sonate 1801 und widmete sie seiner Schülerin Julie Guicciardi. Mit ihrer ungewöhnlichen Satzfolge wich er von der traditionellen Sonatenform ab.",
+      "funFact": "Heinrich Rellstab verglich den ersten Satz später mit einer nächtlichen Bootsfahrt auf dem Vierwaldstättersee."
+    },
+    "spotify:4AD2dterIUjNt1LFNI9Bvi": {
+      "piece": "„He's a Pirate“ aus Pirates of the Caribbean: The Curse of the Black Pearl",
+      "composer": "Klaus Badelt und Hans Zimmer",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik",
+      "year": 2003,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Piraterie",
+        "Abenteuer",
+        "Verfolgung"
+      ],
+      "historicalFact": "Dieses Stück entstand für einen Film und erschien 2003 auf dessen Soundtrack. Ein Komponist wird als Urheber des Soundtracks geführt; ein weiterer war ebenfalls an der Komposition beteiligt.",
+      "funFact": "Das rund anderthalbminütige Stück steht als letzter Titel auf dem Original-Soundtrack-Album, obwohl es im Film den Abspann eröffnet."
+    },
+    "spotify:1s8QldGAhEcobxBdtjUhPf": {
+      "piece": "light moving",
+      "composer": "David Lang",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Duett für Violine und Klavier",
+      "year": 2012,
+      "source": "foundry",
+      "subEra": "Postminimalismus",
+      "themes": [
+        "Minimalismus",
+        "New York"
+      ],
+      "historicalFact": "Das Stück entstand 2012 für ein Projekt der Geigerin Hilary Hahn, in dem 27 Komponisten neue Zugaben für Violine und Klavier schrieben.",
+      "funFact": "Der Titel spielt auf ein Möbeltransportunternehmen an, das Philip Glass und Steve Reich in den späten 1960er-Jahren gemeinsam betrieben."
+    },
+    "spotify:1QM9jOyHPD5EoSKXwIulEr": {
+      "piece": "Ellens Gesang III („Hymne an die Jungfrau“), D 839, op. 52 Nr. 6 („Ave Maria“)",
+      "composer": "Franz Schubert",
+      "era": "Romantik",
+      "pieceType": "Kunstlied",
+      "year": 1825,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [
+        "Religion",
+        "Gebet",
+        "Schutz"
+      ],
+      "historicalFact": "Das Lied entstand 1825 nach Adam Storcks deutscher Übersetzung eines Gedichts von Walter Scott.",
+      "funFact": null
+    },
+    "spotify:41ujv4mhxlqR8nlnieDpDp": {
+      "piece": "La traviata: „Libiamo ne’ lieti calici“ (Brindisi), Akt I",
+      "composer": "Giuseppe Verdi",
+      "era": "Romantik",
+      "pieceType": "Trinklied (Duett mit Chor)",
+      "year": 1853,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Lebensfreude",
+        "Liebe",
+        "Genuss"
+      ],
+      "historicalFact": "Die Oper wurde für das Teatro La Fenice in Venedig geschrieben und dort am 6. März 1853 uraufgeführt.",
+      "funFact": "Das beschwingte Trinklied im ersten Akt ist als Walzer gestaltet und wird von den beiden Hauptfiguren gemeinsam mit dem Chor angestimmt."
+    },
+    "spotify:4ia12bEZiu5Z8yjFLeJJSK": {
+      "piece": "Les Indes galantes, RCT 44: IV. „Danse des Sauvages“ (Les Sauvages)",
+      "composer": "Jean-Philippe Rameau",
+      "era": "Barock",
+      "pieceType": "Tanz",
+      "year": 1736,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [
+        "Liebe",
+        "Natur"
+      ],
+      "historicalFact": "Diese Szene wurde 1736 als vierte Entrée in ein Opéra-ballet aufgenommen. Die erweiterte Fassung kam am 10. März desselben Jahres in Paris auf die Bühne.",
+      "funFact": "Das musikalische Thema entstand bereits 1725 als Cembalostück und wurde später für die Bühnenszene neu verwendet."
+    },
+    "spotify:3ydoPJsdbNmd6SgpAbDNyL": {
+      "piece": "Klaviersonate Nr. 11 in A-Dur, K. 331 (K. 300i): III. Rondo alla turca (Alla turca)",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Rondo",
+      "year": 1783,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Die Sonate wurde vermutlich 1783 komponiert und 1784 gemeinsam mit zwei weiteren Klaviersonaten in Wien veröffentlicht. Ihr Finale ahmt mit dem Klavier perkussive Klänge von Janitscharenkapellen nach.",
+      "funFact": "Wiener Fortepianos des späten 18. Jahrhunderts konnten mitunter einen Mechanismus für zusätzliche glockenartige und perkussive Klangeffekte besitzen. Dieser Satz verlangt ihn zwar nicht."
+    },
+    "spotify:2gnId4X22X5n0CTazrpKXb": {
+      "piece": "Echorus",
+      "composer": "Philip Glass",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Doppelviolinkonzert",
+      "year": 1995,
+      "source": "foundry",
+      "subEra": "Minimal Music",
+      "themes": [
+        "Mitgefühl"
+      ],
+      "historicalFact": "Die Komposition entstand im Winter 1994–95 für zwei Violinisten. Ihre Uraufführung fand 1996 mit einer der Widmungsträgerinnen, einem weiteren Geiger und dem Orchestra of St. Luke’s unter Lukas Foss statt.",
+      "funFact": "Das etwa siebenminütige Stück ist in ABA-Form angelegt und hat laut der Werknotiz des Komponisten den Charakter einer Chaconne."
+    },
+    "spotify:0VLascXUZ2Ze2u5kUD5J1f": {
+      "piece": "I Giorni",
+      "composer": "Ludovico Einaudi",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Klavierstück",
+      "year": 2001,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:3qVI0glCZscaCREU4YRev2": {
+      "piece": "God - Senna Theme",
+      "composer": "Antonio Pinto",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik",
+      "year": 2010,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Ayrton Senna",
+        "Motorsport"
+      ],
+      "historicalFact": "Die Filmmusik entstand für einen Dokumentarfilm von Asif Kapadia über einen brasilianischen Formel-1-Fahrer. Das Stück eröffnet das 2011 veröffentlichte Soundtrackalbum.",
+      "funFact": null
+    },
+    "spotify:6Q4NUKJOnIvbbqse9LByCF": {
+      "piece": "Trois mouvements de Pétrouchka (K012): I. Danse russe (aus dem Ballett Pétrouchka)",
+      "composer": "Igor Stravinsky",
+      "era": "Moderne",
+      "pieceType": "Tanz",
+      "year": 1921,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": null,
+      "funFact": "Die zugrunde liegende Ballettmusik begleitet Jahrmarkts-Puppen, die zum Leben erwachen. In der Klavierfassung wird die Orchestermusik auf ein einziges Instrument übertragen."
+    },
+    "spotify:51v7yO07BdGgP6hv0OaDe2": {
+      "piece": "„Romantic Flight“ aus der Filmmusik zu *How to Train Your Dragon*",
+      "composer": "John Powell",
+      "era": "Moderne",
+      "pieceType": "Orchesterstück (Filmmusik)",
+      "year": 2010,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Freundschaft",
+        "Freiheit"
+      ],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:4Lpe7VxL34rcMnpfOwoqOI": {
+      "piece": "Requiem in d-Moll, KV 626: Sequenz – Lacrimosa",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Satz eines Requiems",
+      "year": 1791,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [
+        "Tod",
+        "Jüngstes Gericht",
+        "Erlösung",
+        "Gnade"
+      ],
+      "historicalFact": "Der Komponist starb 1791, bevor er das Werk vollenden konnte. Seine eigenhändigen Notizen zu diesem Satz reichen bis zum achten Takt; Franz Xaver Süßmayr ergänzte ihn.",
+      "funFact": "Ein Graf bestellte das Werk zunächst anonym und wollte es bei einer Aufführung als eigene Komposition ausgeben."
+    },
+    "spotify:2VdAdaYeFhWVVPobqYYZat": {
+      "piece": "Six Pieces, Op. 51, TH 143: Nr. 6, Valse sentimentale",
+      "composer": "Pjotr Iljitsch Tschaikowski",
+      "era": "Romantik",
+      "pieceType": "Walzer",
+      "year": 1882,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Der Komponist schrieb die Klaviersammlung im August und September 1882; sie erschien im November desselben Jahres. Das sechste Stück ist Emma Genton gewidmet.",
+      "funFact": "Ein Verleger hatte ursprünglich sechs Klavierstücke für eine Zeitschrift erbeten. Wegen einer Vereinbarung mit einem anderen Verleger entstand die Sammlung schließlich für dessen Verlag."
+    },
+    "spotify:6y4bXUNSEMOjbbD3kjIgm1": {
+      "piece": "Liebesträume, S. 541: No. 3, „O lieb, so lang du lieben kannst!“",
+      "composer": "Franz Liszt",
+      "era": "Romantik",
+      "pieceType": "Nocturne",
+      "year": 1850,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Liebe",
+        "Vergänglichkeit",
+        "Tod"
+      ],
+      "historicalFact": "Der Komponist veröffentlichte die drei Stücke 1850 sowohl für Klavier als auch in Fassungen für Gesang und Klavier. Das dritte basiert auf einem Gedicht von Ferdinand Freiligrath.",
+      "funFact": "Dieses Klavierstück ist eine Bearbeitung eines eigenen Liedes des Komponisten."
+    },
+    "spotify:4qhnqJ2vEmD7m5xGoVmmOa": {
+      "piece": "Boléro, M. 81",
+      "composer": "Maurice Ravel",
+      "era": "Moderne",
+      "pieceType": "Ballett",
+      "year": 1928,
+      "source": "foundry",
+      "subEra": "Impressionismus",
+      "themes": [],
+      "historicalFact": "Der Komponist schrieb das Stück 1928 im Auftrag der Tänzerin Ida Rubinstein. Die Ballettfassung wurde am 22. November 1928 an der Pariser Opéra uraufgeführt.",
+      "funFact": "Die Musik wurde durch einen Film aus dem Jahr 1979 einem großen Kinopublikum bekannt und spielt darin eine zentrale Rolle."
+    },
+    "spotify:76wXMaJVSr0nSsKsSdwAiu": {
+      "piece": "5. Klavierkonzert in Es-Dur op. 73 „Emperor“: II. Adagio un poco mosso",
+      "composer": "Ludwig van Beethoven",
+      "era": "Klassik",
+      "pieceType": "Konzertsatz",
+      "year": 1809,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Der Komponist schrieb das Konzert 1808–1809 und widmete es seinem Schüler und Gönner Erzherzog Rudolf von Österreich. Die Uraufführung fand am 28. November 1811 in Leipzig statt.",
+      "funFact": "Die Bezeichnung, unter der das Konzert oft bekannt ist, wurde nicht vom Komponisten überliefert, sondern erst später vergeben."
+    },
+    "spotify:2XAiFOsFqrlruXQXTI6gpe": {
+      "piece": "Walzer Nr. 15 in As-Dur aus den 16 Walzern, Op. 39",
+      "composer": "Johannes Brahms",
+      "era": "Romantik",
+      "pieceType": "Walzer",
+      "year": 1865,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [],
+      "historicalFact": "Der Komponist schrieb die Walzersammlung 1865 und widmete sie dem Wiener Musikkritiker Eduard Hanslick. Der Zyklus erschien 1866 in Fassungen für Klavier zu vier Händen und für Klavier solo.",
+      "funFact": "Der Komponist veröffentlichte seine Klavier-Solo-Fassung in zwei Schwierigkeitsgraden: einer anspruchsvolleren und einer vereinfachten Version."
+    },
+    "spotify:6mmbWSbU5FElQOocyktyUZ": {
+      "piece": "La Gioconda, Op. 9: III. Akt, „Danza delle ore“ (Tanz der Stunden)",
+      "composer": "Amilcare Ponchielli",
+      "era": "Romantik",
+      "pieceType": "Ballett",
+      "year": 1876,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Dieses Ballett gehört zum dritten Akt einer Oper, die 1876 an der Mailänder Scala uraufgeführt wurde.",
+      "funFact": "Das Ballett zeigt den Tagesverlauf mit einer Folge von Tänzen und wurde später auch unabhängig von der Oper aufgeführt."
+    },
+    "spotify:1bTXAKwE2Hztv13xTAhMQB": {
+      "piece": "Solomon, HWV 67: „The Arrival of the Queen of Sheba“ (Sinfonia zu Beginn des III. Akts)",
+      "composer": "George Frideric Handel",
+      "era": "Barock",
+      "pieceType": "Sinfonia",
+      "year": 1748,
+      "source": "foundry",
+      "subEra": "Spätbarock",
+      "themes": [
+        "Biblische Geschichte",
+        "Königtum",
+        "Besuch der Königin von Saba"
+      ],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:0Mxjje4qZ8z0n72KAxMyWB": {
+      "piece": "Suite Nr. 4 in d-Moll, HWV 437: III. Sarabande",
+      "composer": "Georg Friedrich Händel",
+      "era": "Barock",
+      "pieceType": "Sarabande",
+      "year": 1706,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Diese Sarabande ist der dritte Satz einer viersätzigen Suite in d-Moll. Die Suite wurde 1733 in London als Teil einer Sammlung für Cembalo veröffentlicht.",
+      "funFact": "Die Sarabande wurde durch einen Film aus dem Jahr 1975 einem breiten Publikum bekannt; dafür wurde sie in einer Orchesterfassung verwendet."
+    },
+    "spotify:0OmFvEb5a3iJPwW2h0tTO0": {
+      "piece": "Feast of Starlight (aus The Hobbit: The Desolation of Smaug)",
+      "composer": "Howard Shore",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik",
+      "year": 2013,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Liebe",
+        "Sehnsucht"
+      ],
+      "historicalFact": "Die Filmmusik zu einem 2013 erschienenen Film von Peter Jackson enthält diesen eigenen Titel auf dem Soundtrack-Album.",
+      "funFact": null
+    },
+    "spotify:4KEiSfnnR70F0Iz5Y9Hh3Y": {
+      "piece": "13 Pieces for Piano, Op. 76: Nr. 2, Etude in a-Moll",
+      "composer": "Jean Sibelius",
+      "era": "Romantik",
+      "pieceType": "Etüde",
+      "year": 1911,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Die Klavierstücke, zu denen dieses Stück gehört, wurden 1911 veröffentlicht.",
+      "funFact": "Das Stück ist ein kurzes Charakterstück für Klavier. Die Aufnahme arrangiert es ungewöhnlich für Violoncello und Gitarre."
+    },
+    "spotify:0mTUTkFQ2MxmUHFL8EdfeR": {
+      "piece": "L’Oiseau de feu (Der Feuervogel), Suite von 1919: VI. Finale",
+      "composer": "Igor Strawinsky",
+      "era": "Moderne",
+      "pieceType": "Ballettsuite",
+      "year": 1910,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Mythologie",
+        "Triumph",
+        "Erlösung",
+        "Erneuerung"
+      ],
+      "historicalFact": "Die Ballettmusik entstand 1909–1910 für Sergei Djagilews Tanzensemble und wurde am 25. Juni 1910 an der Pariser Opéra uraufgeführt. Die 1919 veröffentlichte Suite ist eine spätere Auswahl und Bearbeitung aus der ursprünglichen Musik.",
+      "funFact": "Im Finale kehrt zuvor geheimnisvoll klingendes musikalisches Material in einem strahlenden, breit ausgesungenen Schluss zurück. Die Musik zeichnet den Sieg über eine zerstörerische Gestalt und die Befreiung der Verzauberten nach."
+    },
+    "spotify:6ZFbXIJkuI1dVNWvzJzown": {
+      "piece": "„Time“ aus der Filmmusik zu Inception",
+      "composer": "Hans Zimmer",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik",
+      "year": 2010,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Zeit",
+        "Traum und Wirklichkeit",
+        "Erinnerung",
+        "Sehnsucht"
+      ],
+      "historicalFact": "Die Filmmusik zu einem Film von Christopher Nolan enthält dieses Stück, das den Abschluss des Films begleitet.",
+      "funFact": "Ein Motiv aus einem Lied von Édith Piaf inspirierte den verlangsamten, tiefen Klang. Im Film dient dieser als Signal zwischen Traumebenen."
+    },
+    "spotify:0RkTav8Prdx201zFgBKI1K": {
+      "piece": "Carmen’s Walk (für Akkordeon und Orchester), nach der Oper Carmen",
+      "composer": "Georges Bizet",
+      "era": "Romantik",
+      "pieceType": "Instrumentalstück",
+      "year": 1874,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Leidenschaft",
+        "Freiheit",
+        "Schicksal"
+      ],
+      "historicalFact": "Die zugrunde liegende Oper wurde 1875 in Paris uraufgeführt. Zunächst wurde sie ablehnend aufgenommen und erst nach dem Tod ihres Komponisten international erfolgreich.",
+      "funFact": null
+    },
+    "spotify:1elGwF4VwkwglV4nCBPJtv": {
+      "piece": "„Now We Are Free“ aus dem Soundtrack zu *Gladiator*",
+      "composer": "Hans Zimmer und Lisa Gerrard",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmlied",
+      "year": 2000,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Freiheit",
+        "Tod",
+        "Wiedervereinigung"
+      ],
+      "historicalFact": "Dieses Stück entstand für einen Film von Ridley Scott aus dem Jahr 2000 und bildet dessen musikalischen Abschluss. Klaus Badelt war ebenfalls am Filmsoundtrack beteiligt.",
+      "funFact": "Der Gesang verwendet eine von einer Mitwirkenden erfundene persönliche Lautsprache, keine allgemein verständlichen Worte."
+    },
+    "spotify:1JGFZ4pWKzs82KuKCt3yxx": {
+      "piece": "Gnossiennes: Nr. 1 – Lent",
+      "composer": "Erik Satie",
+      "era": "Moderne",
+      "pieceType": "Klavierstück",
+      "year": 1890,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Die Klavierkomposition wurde 1893 erstmals veröffentlicht. Später ergänzte der Komponist einen italienischen Tempohinweis; die Partitur enthält weder Taktstriche noch Taktangaben.",
+      "funFact": "Die Partitur verzichtet auf Taktstriche und Taktangaben. Das ist bei diesem Stück ein ungewöhnlicher Zug."
+    },
+    "spotify:1EGFCxKCQ3isMnlPzEW8G1": {
+      "piece": "Nocturne Nr. 1 in b-Moll, Op. 9 Nr. 1",
+      "composer": "Frédéric Chopin",
+      "era": "Romantik",
+      "pieceType": "Nocturne",
+      "year": 1831,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [
+        "Sehnsucht",
+        "Träumerei",
+        "Besinnung"
+      ],
+      "historicalFact": "Dieses Stück entstand 1830–1831 und gehörte zu einer ersten veröffentlichten Sammlung dieser Art, die Maria Pleyel gewidmet war.",
+      "funFact": "Im Mittelteil erscheint eine ruhige Melodie in Des-Dur, deren wiederholte Phrasen Anklänge an den Rhythmus einer Mazurka und an ein altes Lied aufweisen. Das Stück endet überraschend in B-Dur statt in der Grundtonart b-Moll."
+    },
+    "spotify:2k2MprlqkmDMKKOOWGREzW": {
+      "piece": "Dawn (aus der Filmmusik zu Pride & Prejudice)",
+      "composer": "Dario Marianelli",
+      "era": "Moderne",
+      "pieceType": "Klavierstück",
+      "year": 2005,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Die Filmmusik, zu der dieses Stück gehört, wurde 2006 für einen Oscar nominiert. Auf dem Soundtrack spielt Jean-Yves Thibaudet den Klavierpart.",
+      "funFact": null
+    },
+    "spotify:0FbqljLmUWc7L6IKQvklbT": {
+      "piece": "The Four Seasons: Autumn 3 (Vivaldi Recomposed)",
+      "composer": "Max Richter",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Violinkonzert",
+      "year": 2012,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Eine Neubearbeitung eines älteren Musikzyklus wurde 2012 erstmals veröffentlicht. Sie verbindet neu komponierte Musik mit ausgewähltem Material aus dem Original.",
+      "funFact": "Diese Neubearbeitung modernisiert nicht einfach die Orchestrierung: Vieles aus der ursprünglichen Musik wurde entfernt oder umgearbeitet, sodass erkennbare Fragmente neben neuem Material stehen."
+    },
+    "spotify:2ffwBvpsQhgXyU7zBUOhwP": {
+      "piece": "Written on the Sky",
+      "composer": "Max Richter",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Klavierstück",
+      "year": 2004,
+      "source": "foundry",
+      "subEra": "Postminimalismus",
+      "themes": [],
+      "historicalFact": "Das Stück erschien 2004 auf einem Album, dessen Konzept vor dem Hintergrund des Irakkriegs entstand und auf Gewalt und politische Unruhe reagierte.",
+      "funFact": null
+    },
+    "spotify:3QqPgzOcv9titKufFR0gsQ": {
+      "piece": "Klavierkonzert Nr. 3 in C-Dur, op. 26: I. Andante – Allegro",
+      "composer": "Sergei Prokofjew",
+      "era": "Moderne",
+      "pieceType": "Klavierkonzert",
+      "year": 1921,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Der Komponist vollendete das Konzert 1921 und spielte bei der Uraufführung am 16. Dezember desselben Jahres in Chicago selbst den Klavierpart.",
+      "funFact": "Der erste Satz greift ein Thema auf, das der Komponist bereits 1911 skizziert hatte. Das Konzert vereint somit musikalische Einfälle aus verschiedenen Jahren."
+    },
+    "spotify:294IzNQIRp4soeVaQhows7": {
+      "piece": "Fanfare for the Common Man",
+      "composer": "Aaron Copland",
+      "era": "Moderne",
+      "pieceType": "Fanfare",
+      "year": 1942,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Gemeinschaft",
+        "Würde des einfachen Menschen",
+        "Patriotismus"
+      ],
+      "historicalFact": "Der Komponist schrieb das Stück 1942 auf Einladung des Dirigenten Eugene Goossens für eine Reihe von Fanfaren während des Zweiten Weltkriegs. Bei der Uraufführung am 12. März 1943 spielte das Cincinnati Symphony Orchestra.",
+      "funFact": null
+    },
+    "spotify:503fwzlbWHx5g0CqlU9Giu": {
+      "piece": "Nocturne in Es-Dur, Op. 9 Nr. 2",
+      "composer": "Frédéric Chopin",
+      "era": "Romantik",
+      "pieceType": "Nocturne",
+      "year": 1832,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [],
+      "historicalFact": "Das Klavierstück gehört zu einer Sammlung aus drei Stücken dieser Gattung, die 1832 veröffentlicht und Madame Marie Pleyel gewidmet wurde.",
+      "funFact": "Die gesangliche Melodie wird im Verlauf des Stücks mehrfach mit immer reicheren Verzierungen wiederholt."
+    },
+    "spotify:4wudbbceOZKjRlhTtbHvAs": {
+      "piece": "Spiegel im Spiegel",
+      "composer": "Arvo Pärt",
+      "era": "Moderne",
+      "pieceType": "Kammermusikstück für Violine und Klavier",
+      "year": 1978,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Der Geiger Vladimir Spivakov gab das Stück 1978 beim Komponisten in Auftrag. Im Dezember desselben Jahres brachte Spivakov es am Moskauer Konservatorium mit dem Pianisten Boris Bekhterev zur Uraufführung.",
+      "funFact": null
+    },
+    "spotify:4loOsV33IUaWPXppfuacEs": {
+      "piece": "The English Patient: Main Title Theme",
+      "composer": "Gabriel Yared",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik",
+      "year": 1996,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Die Filmmusik stammt aus einem 1996 erschienenen Film von Anthony Minghella; dieses Hauptthema gehört zu dessen Score.",
+      "funFact": null
+    },
+    "spotify:4sikZiG7dYZLcIiMlZlc32": {
+      "piece": "Honor Him (aus der Filmmusik zu Gladiator)",
+      "composer": "Hans Zimmer",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik",
+      "year": 2000,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Ehre",
+        "Tod",
+        "Trauer",
+        "Heldentum"
+      ],
+      "historicalFact": "Der Komponist schrieb das Stück für Ridley Scotts Film aus dem Jahr 2000. Es ist Teil des Original-Soundtrackalbums.",
+      "funFact": "Das Stück ist ein kurzer Cue auf dem Original-Soundtrackalbum und dauert rund eine Minute und 20 Sekunden."
+    },
+    "spotify:2OHnoGjn6X6kDwzO7Rw0Y9": {
+      "piece": "L’Apprenti sorcier (Der Zauberlehrling), Scherzo nach einer Ballade von Goethe",
+      "composer": "Paul Abraham Dukas",
+      "era": "Romantik",
+      "pieceType": "Sinfonische Dichtung",
+      "year": 1897,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Magie",
+        "Übermut",
+        "Chaos"
+      ],
+      "historicalFact": "Der Komponist vollendete die sinfonische Dichtung 1897, genau hundert Jahre nach der Goethe-Ballade, auf der sie beruht. Die Uraufführung fand am 18. Mai 1897 in Paris unter seiner eigenen Leitung statt.",
+      "funFact": "Das Stück wurde durch einen Film aus dem Jahr 1940 weltberühmt: Darin verliert eine Zeichentrickfigur die Kontrolle über verzauberte Besen."
+    },
+    "spotify:0LT1AhcewOnBZZNqReeZTc": {
+      "piece": "Carmina Burana: Fortuna imperatrix mundi – I. „O Fortuna“",
+      "composer": "Carl Orff",
+      "era": "Moderne",
+      "pieceType": "Chorstück",
+      "year": 1936,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Schicksal",
+        "Vergänglichkeit",
+        "Macht des Glücks"
+      ],
+      "historicalFact": "Die Komposition entstand 1935–1936 nach mittelalterlichen Gedichten aus einer Handschrift. Uraufgeführt wurde sie am 8. Juni 1937 in Frankfurt am Main.",
+      "funFact": "Der Chorsatz steht am Anfang der Kantate und kehrt auch am Ende wieder, wodurch sich der musikalische Bogen schließt."
+    },
+    "spotify:5lXqYQk5ifBTpZ5StqNK5N": {
+      "piece": "Walzer in a-Moll, KK IVb/11 (B. 150)",
+      "composer": "Frédéric Chopin",
+      "era": "Romantik",
+      "pieceType": "Walzer",
+      "year": 1847,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [],
+      "historicalFact": "Das Stück entstand 1847 und wurde erst 1955 veröffentlicht.",
+      "funFact": "Die Walzer dieses Komponisten waren trotz ihres Tanzrhythmus meist anspruchsvolle Konzertstücke und nicht für Gesellschaftstänze gedacht."
+    },
+    "spotify:6Kb3DtCpp7A3gz9yAturmC": {
+      "piece": "Oktett Es-Dur, Op. 20, MWV R 20: III. Scherzo (Orchesterfassung)",
+      "composer": "Felix Mendelssohn",
+      "era": "Romantik",
+      "pieceType": "Scherzo",
+      "year": 1825,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [
+        "Geisterwelt",
+        "Natur"
+      ],
+      "historicalFact": "Das Oktett entstand 1825, als sein Komponist sechzehn Jahre alt war. Vier Violinen, zwei Bratschen und zwei Violoncelli erzeugen eine für Kammermusik ungewöhnlich sinfonische Klangfülle.",
+      "funFact": "Der Komponist arrangierte diesen Satz um 1829 selbst für großes Orchester. Seine Schwester beschrieb seine Vorstellung dabei als flüchtige, geisterhafte Luftprozession."
+    },
+    "spotify:4EcOBeGY1r0j26Z8FJ1nVZ": {
+      "piece": "Sinfonie Nr. 7 in A-Dur, op. 92: II. Allegretto",
+      "composer": "Ludwig van Beethoven",
+      "era": "Klassik",
+      "pieceType": "Sinfonie",
+      "year": 1812,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Diese Sinfonie entstand 1811–1812 und wurde am 8. Dezember 1813 in Wien unter der Leitung ihres Komponisten uraufgeführt.",
+      "funFact": "Bei der Uraufführung wurde der zweite Satz so begeistert aufgenommen, dass das Publikum eine Wiederholung verlangte."
+    },
+    "spotify:2QTDuJIGKUjR7E2Q6KupIh": {
+      "piece": "Test Drive (aus der Filmmusik zu How to Train Your Dragon)",
+      "composer": "John Powell",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik",
+      "year": 2010,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Abenteuer",
+        "Entdeckung",
+        "Freundschaft",
+        "Freiheit"
+      ],
+      "historicalFact": null,
+      "funFact": "Das Stück begleitet den ersten Flug der Hauptfigur und verbindet musikalische Motive, die zuvor im Score eingeführt wurden."
+    },
+    "spotify:11csdKDmHErM25A4yOUzkR": {
+      "piece": "Rigoletto: „La donna è mobile“ (3. Akt)",
+      "composer": "Giuseppe Verdi",
+      "era": "Romantik",
+      "pieceType": "Arie",
+      "year": 1851,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Untreue",
+        "Verführung",
+        "Zynismus"
+      ],
+      "historicalFact": "Diese Oper wurde am 11. März 1851 im Teatro La Fenice in Venedig uraufgeführt. Ihr Komponist und der Librettist Francesco Maria Piave mussten das Werk vor der Premiere mehrfach ändern, um den Zensurbehörden entgegenzukommen.",
+      "funFact": "Der Komponist hielt die Melodie dieser Arie bis kurz vor der Uraufführung geheim und soll den Tenor Raffaele Mirate gebeten haben, sie außerhalb des Theaters nicht zu summen."
+    },
+    "spotify:6Gifhuvyk4uPDGSRrtw8Y6": {
+      "piece": "Schwanengesang, D 957: Nr. 4 „Ständchen“",
+      "composer": "Franz Schubert",
+      "era": "Romantik",
+      "pieceType": "Kunstlied",
+      "year": 1828,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [
+        "Liebe",
+        "Sehnsucht"
+      ],
+      "historicalFact": "Der Komponist schrieb dieses Lied 1828 auf ein Gedicht von Ludwig Rellstab. Es gehört zu den Rellstab-Vertonungen eines Liederzyklus, der 1829, nach dem Tod des Komponisten, veröffentlicht wurde.",
+      "funFact": "Diese Aufnahme präsentiert das Lied in einer Bearbeitung für Violoncello und Klavier. Das Cello übernimmt dabei die ursprünglich für Gesang gedachte Melodie."
+    },
+    "spotify:4QpYKPdZI5xJQGB4W4yLsO": {
+      "piece": "A New Mia (aus dem Film The Princess Diaries)",
+      "composer": "John Cardon Debney",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik",
+      "year": 2001,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Verwandlung",
+        "Selbstfindung"
+      ],
+      "historicalFact": "Der instrumentale Ausschnitt stammt aus dem Score eines Films von 2001. Dieser erschien als Album mit 25 kurzen Stücken, darunter ein rund einminütiger Track.",
+      "funFact": "Der Score erschien als eigenes Album mit 25 kurzen Stücken. Dieses Stück dauert rund eine Minute."
+    },
+    "spotify:4GnVpbnWjHFrpXjAcPHvqM": {
+      "piece": "Ellens Gesang III („Hymne an die Jungfrau“), D. 839, Op. 52 Nr. 6 („Ave Maria“)",
+      "composer": "Franz Schubert",
+      "era": "Romantik",
+      "pieceType": "Kunstlied",
+      "year": 1825,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [
+        "Religion",
+        "Bitte um Schutz"
+      ],
+      "historicalFact": "Der Komponist schrieb dieses Lied 1825 nach einem Text aus einem erzählenden Gedicht von Walter Scott, in der deutschen Übersetzung von Adam Storck. Es ist das sechste Lied eines Liederzyklus.",
+      "funFact": "Der heute geläufige Gebetsbezug im Titel beruht auf dem Liedtext. In Scotts Erzählung singt eine Figur das Lied."
+    },
+    "spotify:4UPPQcwiQJpmXYirbgicT9": {
+      "piece": "Nabucco: „Va, pensiero, sull'ali dorate“ (Gefangenenchor)",
+      "composer": "Giuseppe Verdi",
+      "era": "Romantik",
+      "pieceType": "Chor",
+      "year": 1841,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [
+        "Exil",
+        "Sehnsucht",
+        "verlorene Heimat",
+        "Gefangenschaft",
+        "Hoffnung"
+      ],
+      "historicalFact": "Dieser Chor steht im dritten Teil einer Oper und schildert die Sehnsucht der ins babylonische Exil verschleppten Hebräer nach ihrer Heimat. Die Oper wurde am 9. März 1842 an der Mailänder Scala uraufgeführt.",
+      "funFact": "Der Text des Chors erinnert an Psalm 137, in dem die Verbannten an den Flüssen Babylons ihrer Heimat gedenken."
+    },
+    "spotify:2q6fxAvSpqXR4jx9Ne7RGz": {
+      "piece": "Game of Thrones — Main Title",
+      "composer": "Ramin Djawadi",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Titelmusik",
+      "year": 2011,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:7h6GoPvGHC9uzZJ8bNvfIq": {
+      "piece": "Orchestersuite Nr. 3 D-Dur, BWV 1068: II. Air",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Air",
+      "year": 1731,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Der zweite Satz stammt aus einer 1731 verzeichneten Suite für Orchester, deren Tonart D-Dur ist.",
+      "funFact": "Eine bekannte Verbindung dieses Satzes mit einer einzelnen Saite geht nicht auf den Komponisten zurück. Sie wurde durch eine spätere Bearbeitung von August Wilhelmj bekannt."
+    },
+    "spotify:1uvymuDAr8WNCRQO3E4h5L": {
+      "piece": "Les Contes d’Hoffmann: „Belle nuit, ô nuit d’amour“ (Barcarolle)",
+      "composer": "Jacques Offenbach",
+      "era": "Romantik",
+      "pieceType": "Barcarole",
+      "year": 1864,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Liebe",
+        "Nacht",
+        "Natur"
+      ],
+      "historicalFact": null,
+      "funFact": "Das Duett ist für zwei Frauenstimmen angelegt, die gemeinsam singen; ihre Stimmen bilden dabei ein musikalisches Gegenüber."
+    },
+    "spotify:7guOIHeFJYxZyw6x53mURS": {
+      "piece": "Triosonate Nr. 1 Es-Dur, BWV 525: I. Allegro moderato",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Sonate",
+      "year": 1732,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Der Komponist stellte einen Zyklus aus sechs Sonaten zusammen, um die musikalische Ausbildung seines Sohnes Wilhelm Friedemann zu fördern.",
+      "funFact": "Drei selbstständige Stimmen sind auf der Orgel für zwei Manuale und Pedal gedacht. So entsteht der Eindruck eines Trios mit nur einem Instrument."
+    },
+    "spotify:7jSQaXLzpLHjSQTev2krvT": {
+      "piece": "Finding Nemo (Filmmusik): „Nemo Egg (Main Title)“",
+      "composer": "Thomas Newman",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik",
+      "year": 2003,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Familie",
+        "Liebe",
+        "Verlust"
+      ],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:6fbrVMFBaZW8XtW9NFOYwP": {
+      "piece": "Rinaldo, HWV 7: „Lascia ch'io pianga“",
+      "composer": "George Frideric Handel",
+      "era": "Barock",
+      "pieceType": "Arie",
+      "year": 1711,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [
+        "Gefangenschaft",
+        "Freiheit",
+        "Leid",
+        "Sehnsucht"
+      ],
+      "historicalFact": "Die Arie erklingt im zweiten Akt einer Oper, die 1711 in London uraufgeführt wurde. Darin beklagt eine Gefangene ihre Lage und bittet um Freiheit.",
+      "funFact": "Die Melodie dieses Stücks erschien bereits 1707 als Sarabande in einer Oper und wurde später mit einem anderen Text in einem weiteren Bühnenwerk verwendet."
+    },
+    "spotify:7kTVe6XhIveidvkt8nb7jK": {
+      "piece": "Trois Gymnopédies, Nr. 1: Gymnopédie No. 1. Lent et douloureux",
+      "composer": "Erik Satie",
+      "era": "Moderne",
+      "pieceType": "Klavierstück",
+      "year": 1888,
+      "source": "foundry",
+      "subEra": "Impressionismus",
+      "themes": [],
+      "historicalFact": "Drei Klavierstücke wurden 1888 vollendet. Zwei erschienen noch im selben Jahr, das dritte erst 1895.",
+      "funFact": null
+    },
+    "spotify:53ann6bENp7BF8uklrzQAp": {
+      "piece": "The Promise (aus der Filmmusik zu The Piano)",
+      "composer": "Michael Nyman",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Klavierstück",
+      "year": 1993,
+      "source": "foundry",
+      "subEra": "Postminimalismus",
+      "themes": [],
+      "historicalFact": "Das Stück gehört zum Soundtrack eines 1993 erschienenen Films von Jane Campion.",
+      "funFact": null
+    },
+    "spotify:5Zf5prtvv7KRQ1J6kNn4C6": {
+      "piece": "Serenade Nr. 10 in B-Dur „Gran Partita“, K. 361 (370a): III. Adagio",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Satz einer Serenade",
+      "year": 1783,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Die Serenade wurde erstmals am 23. März 1784 in Wien dokumentiert, bei einem Konzert des Klarinettisten Anton Stadler. Das Autograph deutet auf eine Entstehung um 1783 hin, doch Entstehungsjahr und ursprünglicher Anlass sind unbekannt.",
+      "funFact": "Der langsame Satz wurde durch einen 1984 erschienenen Film weithin bekannt."
+    },
+    "spotify:0yzhOPf0iw2qWwcXRRta5L": {
+      "piece": "Rhapsody in Blue",
+      "composer": "George Gershwin",
+      "era": "Moderne",
+      "pieceType": "Rhapsodie",
+      "year": 1924,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Jazz",
+        "Blues",
+        "amerikanische Musikidentität"
+      ],
+      "historicalFact": "Das Werk entstand für ein Konzert in New York und wurde am 12. Februar 1924 in der Aeolian Hall uraufgeführt. Der Komponist spielte selbst den Klavierpart.",
+      "funFact": "Der markante Eröffnungsklang der Klarinette entstand durch einen Glissando-Effekt, den Ross Gorman bei der Uraufführung spontan ausführte."
+    },
+    "spotify:5Pl2CXDkaP6WEnJ0bpKGOm": {
+      "piece": "Orgelsonate Nr. 4 e-Moll, BWV 528: II. Andante (Adagio)",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Sonate",
+      "year": 1730,
+      "source": "foundry",
+      "subEra": "Spätbarock",
+      "themes": [],
+      "historicalFact": "Das Werk gehört zu einem Zyklus aus sechs Orgelsonaten, der häufig mit dem Unterricht für Wilhelm Friedemann in Verbindung gebracht wird. Es besteht aus drei Sätzen.",
+      "funFact": "Ein einzelner Organist spielt die drei selbstständigen Stimmen gleichzeitig mit beiden Händen und den Füßen."
+    },
+    "spotify:5xbuJuQsTVheVZvX2AJVIv": {
+      "piece": "The Four Seasons Recomposed: Spring 1 (nach „La primavera“, RV 269, aus „Le quattro stagioni“ op. 8)",
+      "composer": "Max Richter",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Violinkonzertsatz",
+      "year": 2012,
+      "source": "foundry",
+      "subEra": "Postminimalismus",
+      "themes": [
+        "Frühling",
+        "Natur"
+      ],
+      "historicalFact": "Die eigenständige Neukomposition erschien 2012 und verarbeitet Material aus einer älteren Komposition in einer neuen Partitur.",
+      "funFact": "Der Komponist ließ Teile der älteren Musik bewusst stehen und setzte sie neben neu komponiertes Material."
+    },
+    "spotify:4ZP3UMVksKg07IeeAjHkEy": {
+      "piece": "Konzert für zwei Mandolinen, Streicher und Basso continuo in G-Dur, RV 532: III. Allegro",
+      "composer": "Antonio Vivaldi",
+      "era": "Barock",
+      "pieceType": "Konzertsatz",
+      "year": 1724,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:7loSMl6RzRl2FzAXNDEX6o": {
+      "piece": "Theme from Jurassic Park",
+      "composer": "John Williams",
+      "era": "Moderne",
+      "pieceType": "Filmmusik-Thema",
+      "year": 1993,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Staunen",
+        "Natur",
+        "Wunder"
+      ],
+      "historicalFact": "Das Thema entstand 1993 für einen Film von Steven Spielberg. Die Los Angeles Philharmonic führte es im August desselben Jahres erstmals in Los Angeles auf, dirigiert vom Komponisten.",
+      "funFact": "Das Thema ist für ein großes Orchester gesetzt, darunter Englischhorn, Bassklarinette, Kontrafagott, Harfe und Klavier."
+    },
+    "spotify:7HSGfRL1OekFKGkyZcouy0": {
+      "piece": "March of the Resistance (aus „Star Wars: The Force Awakens“)",
+      "composer": "John Williams",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Marsch",
+      "year": 2015,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Widerstand",
+        "Freiheit",
+        "Krieg",
+        "Heldentum"
+      ],
+      "historicalFact": "Das Thema wurde für einen 2015 erschienenen Film komponiert und später als Gegenfigur zu einer Fanfare in einem weiteren Film derselben Reihe aufgegriffen.",
+      "funFact": "Der Marsch ist als entschlossene, markante Gegenfigur zu einer Fanfare gestaltet und wurde später auch in einem weiteren Film derselben Reihe aufgegriffen."
+    },
+    "spotify:3LOi1V051Obp9hHRgAC0JU": {
+      "piece": "Suite für Varieté-Orchester in acht Sätzen: VII. Walzer II (bekannt als „Walzer Nr. 2“; häufig fälschlich der Jazz-Suite Nr. 2 zugeordnet)",
+      "composer": "Dmitri Dmitrijewitsch Schostakowitsch",
+      "era": "Moderne",
+      "pieceType": "Walzer",
+      "year": 1956,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Das Werk besteht aus acht Sätzen und wurde aus Musik für Film und Bühne zusammengestellt. Die genaue Entstehung der Zusammenstellung ist nicht vollständig geklärt.",
+      "funFact": "Die bekannte Melodie wird oft einer anderen Suite zugerechnet. Diese Zuordnung ist irreführend: Jene Suite ist ein eigenständiges Werk aus dem Jahr 1938."
+    },
+    "spotify:318jLr9oY0UrxYqyUHCfBA": {
+      "piece": "Les Boréades, RCT 31: «Les Arts et les Heures»",
+      "composer": "Jean-Philippe Rameau",
+      "era": "Barock",
+      "pieceType": "Tanzsatz",
+      "year": 1763,
+      "source": "foundry",
+      "subEra": "Spätbarock",
+      "themes": [],
+      "historicalFact": "Dieses Stück stammt aus der letzten Oper des Komponisten, die er 1763 komponierte.",
+      "funFact": "Die Oper wurde zu Lebzeiten des Komponisten nicht öffentlich aufgeführt. Ihre erste szenische Aufführung fand erst 1982 statt."
+    },
+    "spotify:3RQwonPUYh6w0Nf7MWgsG2": {
+      "piece": "12 Romanzen, Op. 21: Nr. 7 „Zdes’ khorosho“ (How Fair This Spot)",
+      "composer": "Sergei Rachmaninoff",
+      "era": "Romantik",
+      "pieceType": "Romanze",
+      "year": 1902,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Natur",
+        "Schönheit"
+      ],
+      "historicalFact": "Der Komponist schrieb diese Romanze 1902 nach einem Gedicht von Galina Galina.",
+      "funFact": "Arcadi Volodos bearbeitete das ursprünglich für Singstimme und Klavier geschriebene Lied für Klavier solo. Nobuyuki Tsujii spielt diese Transkription."
+    },
+    "spotify:1cmigB9I6IRpFqjIbzvSQB": {
+      "piece": "Suite bergamasque, L. 75: III. Clair de lune",
+      "composer": "Claude Debussy",
+      "era": "Moderne",
+      "pieceType": "Klavierstück",
+      "year": 1905,
+      "source": "foundry",
+      "subEra": "Impressionismus",
+      "themes": [],
+      "historicalFact": "Der dritte Satz der um 1890 begonnenen und vor der Veröffentlichung 1905 überarbeiteten Suite bildet einen ruhigen Kontrast zu den lebhafteren übrigen Sätzen.",
+      "funFact": null
+    },
+    "spotify:56oReVXIfUO9xkX7pHmEU0": {
+      "piece": "On the Nature of Daylight",
+      "composer": "Max Richter",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Stück für Streichorchester",
+      "year": 2003,
+      "source": "foundry",
+      "subEra": "Postminimalismus",
+      "themes": [
+        "Krieg",
+        "Gewalt"
+      ],
+      "historicalFact": "Das Stück entstand 2003 und erschien 2004 auf einem Album, das als Reaktion auf politische und persönliche Gewalt entstand.",
+      "funFact": null
+    },
+    "spotify:3NbAsIxDL0fVgNuCLD152P": {
+      "piece": "Dolly, Op. 56: I. Berceuse",
+      "composer": "Gabriel Fauré",
+      "era": "Romantik",
+      "pieceType": "Wiegenlied",
+      "year": 1893,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Kindheit",
+        "Zärtlichkeit"
+      ],
+      "historicalFact": "Der Komponist schrieb die sechsteilige Suite für Klavier zu vier Händen zwischen 1893 und 1896 und widmete sie Hélène Bardac. Die Suite wurde 1898 in Paris uraufgeführt.",
+      "funFact": "Die Stücke entstanden als Geburtstags- und Gelegenheitsgrüße für Hélène Bardac; die sechsteilige Folge wurde 1898 in Paris uraufgeführt."
+    },
+    "spotify:6MzbO6YS0M6tjwT93hjAl0": {
+      "piece": "Ave María (Arrangement für Klavier von Víkingur Ólafsson)",
+      "composer": "Sigvaldi Kaldalóns",
+      "era": "Romantik",
+      "pieceType": "Geistliches Lied",
+      "year": 1925,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Religion",
+        "Gebet",
+        "Schutz",
+        "Tod"
+      ],
+      "historicalFact": "Dieses Lied entstand 1925 zu einem isländischen Text von Indriði Einarsson. Sein Komponist war neben seiner musikalischen Tätigkeit auch Arzt.",
+      "funFact": "Ein Pianist arrangierte das Lied für Klavier und spielte diese Fassung auf einem Klavier mit aufrechtem Rahmen, einem sogenannten Upright Piano."
+    },
+    "spotify:7MAwfQbtrSfghXimQ2OG5l": {
+      "piece": "Positano",
+      "composer": "Stephan Moccio",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Klavierstück",
+      "year": 2026,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:4pfkZUqRCYG5If39QHFpbQ": {
+      "piece": "Kinderszenen, Op. 15: I. Von fremden Ländern und Menschen",
+      "composer": "Robert Schumann",
+      "era": "Romantik",
+      "pieceType": "Klavierstück",
+      "year": 1838,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Kindheit",
+        "Fantasie",
+        "Erinnerung"
+      ],
+      "historicalFact": "Der Komponist entwarf den Zyklus wahrscheinlich im Februar und März 1838; veröffentlicht wurde er 1839. Er beschrieb die Stücke als Rückspiegelungen eines Älteren für Ältere und dachte sie somit nicht als Musik für Kinder.",
+      "funFact": "Der Komponist schrieb im März 1838 an Clara Wieck, er habe rund 30 kurze Stücke komponiert und daraus zunächst zwölf für den Zyklus ausgewählt."
+    },
+    "spotify:0vmsddNToA3Q7m5BQF6DVX": {
+      "piece": "The Last of Us (The Last of Us)",
+      "composer": "Gustavo Santaolalla",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Thema für Videospiel",
+      "year": 2013,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Überleben",
+        "Verlust"
+      ],
+      "historicalFact": "Der Soundtrack zu einem Videospiel erschien 2013; 2026 veröffentlichte Daniil Trifonov eine eigene Klaviertranskription des Themas als digitale Single.",
+      "funFact": "Daniil Trifonov schuf eine eigene Klaviertranskription des Themas, die 2026 als digitale Single veröffentlicht wurde."
+    },
+    "spotify:6cm2PgbPHG437c64AIt9cR": {
+      "piece": "360",
+      "composer": "Charlotte Aitchison (Charli XCX), Alexander Guy Cook, Blake Slatkin, Finn Keane, Henry Russell Walter und Omer Fedi",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Poplied",
+      "year": 2023,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Selbstbewusstsein",
+        "Selbstinszenierung",
+        "Ruhm"
+      ],
+      "historicalFact": null,
+      "funFact": "Das Musikvideo zeigt, wie die Interpretin und eine Gruppe prominenter Frauen nach einer neuen angesagten Internet-Persönlichkeit suchen."
+    },
+    "spotify:0At4AalfZgPoB5RttSXs2g": {
+      "piece": "Now We Can Sing",
+      "composer": "Max Richter",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Chorwerk",
+      "year": 2026,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "menschliche Verbundenheit",
+        "Stimme",
+        "ökologische Krise"
+      ],
+      "historicalFact": "Das Stück entstand im Zusammenhang mit der Arbeit eines Choreografen an einem von Margaret Atwoods Trilogie inspirierten Ballett. Das dazugehörige Album war als eigenständiges Begleitwerk und nicht als direkte Ballettmusik gestaltet.",
+      "funFact": "Das Stück eröffnet ein Album als erste Single und bildet zugleich dessen Schlussstück. Es entwickelt sich aus einem wiederkehrenden Klaviermotiv zu einer chorisch geprägten Reflexion über Stimme und Verbundenheit."
+    },
+    "spotify:1Huc6uos51ICN5FYPDPiEh": {
+      "piece": "Nocturne Nr. 9 in e-Moll, H. 46",
+      "composer": "John Field",
+      "era": "Romantik",
+      "pieceType": "Nocturne",
+      "year": 1822,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:6t5hIcvL9y1YmpT5Svpg37": {
+      "piece": "Vague",
+      "composer": "Anouar Brahem",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Instrumentalstück",
+      "year": 1994,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Das Stück wurde erstmals für ein 1995 erschienenes Album aufgenommen und später auch auf einem weiteren Album veröffentlicht. Es zählt zu den älteren Melodien des Komponisten, obwohl die übrigen Kompositionen des späteren Albums erst im Sommer 2023 fertiggestellt wurden.",
+      "funFact": "Das Stück wurde erstmals für ein 1995 erschienenes Album aufgenommen und bildet den Abschluss eines späteren Albums. Laut der offiziellen Website des Komponisten gehörte es bereits zu dessen beliebtesten Melodien."
+    },
+    "spotify:1L4NadMj3Jj7YgGaikyhfr": {
+      "piece": "Consolations, S. 172: Nr. 3 in Des-Dur, Lento, placido",
+      "composer": "Franz Liszt",
+      "era": "Romantik",
+      "pieceType": "Klavierstück",
+      "year": 1850,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Trost",
+        "Besinnlichkeit"
+      ],
+      "historicalFact": "Der Komponist schrieb die sechs Klavierstücke um 1849–1850; sie erschienen 1850 im Druck. Sie sind für Klavier solo gesetzt.",
+      "funFact": "Das dritte der sechs Klavierstücke erinnert mit seiner gesanglichen Melodie und der sanft fließenden Begleitung an ein nächtliches Charakterstück."
+    },
+    "spotify:5MVNpHuWdgyVj91MUzR0q0": {
+      "piece": "Be Over (aus der Filmmusik zu The Shadow Play)",
+      "composer": "Jóhann Jóhannsson und Jonas Colstrup",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusik",
+      "year": 2018,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": null,
+      "funFact": "Alice Sara Ott nahm das Stück für Klavier neu auf; ihre Interpretation erschien auf einem Album mit Klavierwerken des Komponisten."
+    },
+    "spotify:4VM9kBQzXLVKucW6cgEVDp": {
+      "piece": "Walzer in a-Moll, KK IVb/11 (B. 150, WN 63)",
+      "composer": "Frédéric Chopin",
+      "era": "Romantik",
+      "pieceType": "Walzer",
+      "year": 1847,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Der Komponist schrieb das Stück 1847; zu seinen Lebzeiten wurde es nicht veröffentlicht. Der Druck erschien erst 1955, nach seinem Tod.",
+      "funFact": "Die häufig verwendete Nummerierung des Stücks stammt aus späteren Ausgaben und ist keine vom Komponisten festgelegte Opusnummer."
+    },
+    "spotify:7M9j0Jkh0YQEavwWqrmi41": {
+      "piece": "Violinkonzert d-Moll, Op. 4 Nr. 8, RV 249: 2. Satz (Presto)",
+      "composer": "Antonio Vivaldi",
+      "era": "Barock",
+      "pieceType": "Violinkonzert",
+      "year": 1713,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Das Konzert erschien 1716 in Amsterdam als Teil einer Sammlung, die einem venezianischen Adeligen gewidmet war. Der Widmungsträger hatte beim Komponisten Violine gelernt.",
+      "funFact": null
+    },
+    "spotify:170u0CiUZOZzt8nBhNtdFg": {
+      "piece": "Moments musicaux, D. 780 (Op. 94): Nr. 4 in cis-Moll, Moderato",
+      "composer": "Franz Schubert",
+      "era": "Romantik",
+      "pieceType": "Charakterstück für Klavier",
+      "year": 1827,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [],
+      "historicalFact": "Die sechs Klavierstücke erschienen 1828 bei Tobias Haslinger. Der Verleger prägte die französische Bezeichnung der Sammlung; auf dem Manuskript stand zunächst eine fehlerhafte Schreibweise.",
+      "funFact": null
+    },
+    "spotify:3Ym3Y8In2PvT2b4jEspPPO": {
+      "piece": "Sinfonie Nr. 1 c-Moll op. 68: III. Un poco allegretto e grazioso",
+      "composer": "Johannes Brahms",
+      "era": "Romantik",
+      "pieceType": "Sinfonie",
+      "year": 1876,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [],
+      "historicalFact": "Das Werk wurde am 4. November 1876 in Karlsruhe unter der Leitung von Otto Dessoff uraufgeführt. Der Komponist arbeitete über viele Jahre daran; es entstand zwischen 1862 und 1876.",
+      "funFact": "Der dritte Satz ist kein gewöhnliches Scherzo oder Menuett. Eine musikwissenschaftliche Analyse hebt hervor, dass er sich keiner dieser traditionellen Formen eindeutig zuordnen lässt."
+    },
+    "spotify:57KhrRvwNqwXNDdxfU3nqG": {
+      "piece": "Walzer Nr. 2 aus der Suite für Varietéorchester",
+      "composer": "Dmitri Schostakowitsch",
+      "era": "Moderne",
+      "pieceType": "Walzer",
+      "year": 1956,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Die 1955–1956 entstandene Filmmusik wurde später in eine Suite für Varietéorchester aufgenommen, deren Besetzung auch Saxophone, Gitarre und Akkordeon umfasst.",
+      "funFact": "Die ungewöhnliche Besetzung umfasst neben dem Orchester auch Saxophone, Gitarre und Akkordeon."
+    },
+    "spotify:1ENZ1YHuOp5MMFJlWBQ6V7": {
+      "piece": "Goldberg-Variationen, BWV 988: Variatio 7 a 1 ovvero 2 Clav. Al tempo di Giga",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Variation",
+      "year": 1741,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Das Werk besteht aus einer Arie und 30 Variationen und wurde 1741 als vierter Teil der Clavier-Übung veröffentlicht.",
+      "funFact": "Bei einer Variation steht der Hinweis, dass sie auf einem oder zwei Manualen gespielt werden kann."
+    },
+    "spotify:54CAG8n70kKVbFV6l1zF4G": {
+      "piece": "Adiemus",
+      "composer": "Karl Jenkins",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Vokales Orchesterstück",
+      "year": 1994,
+      "source": "foundry",
+      "subEra": "Postmoderne",
+      "themes": [],
+      "historicalFact": "Für einen Werbespot von Delta Air Lines entstand 1994 zunächst eine kurze Fassung. Auf vielfachen Wunsch wurde daraus ein etwa vierminütiges Stück, das 1995 als Single erschien.",
+      "funFact": "Der Gesang besteht aus erfundenen Silben und Wörtern ohne festgelegte Bedeutung. Die Stimme ist als klangliches Instrument gedacht."
+    },
+    "spotify:1e15iKuVlLHPlSoVmpLTHQ": {
+      "piece": "Cellosonate Nr. 3 A-Dur, op. 69: III. Adagio cantabile – Allegro vivace",
+      "composer": "Ludwig van Beethoven",
+      "era": "Klassik",
+      "pieceType": "Cellosonatensatz",
+      "year": 1808,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Die Sonate wurde vor September 1808 vollendet und Ignaz Freiherr von Gleichenstein gewidmet.",
+      "funFact": "Der langsame Abschnitt leitet ohne Unterbrechung in das Finale über und ist kein eigenständiger Satz."
+    },
+    "spotify:17mTPR6CmBQu8AsgBRPsw4": {
+      "piece": "Le Carnaval des animaux, R. 125: XIII. Le Cygne (Der Schwan)",
+      "composer": "Camille Saint-Saëns",
+      "era": "Romantik",
+      "pieceType": "Charakterstück",
+      "year": 1886,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Natur",
+        "Tiere"
+      ],
+      "historicalFact": "Die Suite entstand im Februar 1886 und wurde am 9. März desselben Jahres in Paris erstmals privat aufgeführt.",
+      "funFact": "Einer der Sätze wurde noch zu Lebzeiten des Komponisten separat veröffentlicht und dadurch zum bekanntesten Teil der Suite."
+    },
+    "spotify:6GDuB7BvASYD9JePYvOEX1": {
+      "piece": "Orfeo ed Euridice, Wq. 30: „Tanz der seligen Geister“ (II. Akt)",
+      "composer": "Christoph Willibald Gluck",
+      "era": "Klassik",
+      "pieceType": "Ballettmusik",
+      "year": 1762,
+      "source": "foundry",
+      "subEra": "Frühklassik",
+      "themes": [
+        "Mythologie",
+        "Jenseits"
+      ],
+      "historicalFact": "Die Oper wurde 1762 in Wien uraufgeführt und gilt als Schlüsselwerk einer Reform, die den dramatischen Ausdruck stärker in den Mittelpunkt stellte.",
+      "funFact": "Ein Satz aus dem zweiten Akt wurde auch unabhängig von der Oper berühmt und wird häufig als eigenständiges Konzertstück aufgeführt."
+    },
+    "spotify:6cUCckpdlqHJ5Ascf2uH2A": {
+      "piece": "Sinfonie Nr. 5 in c-Moll, op. 67: I. Allegro con brio",
+      "composer": "Ludwig van Beethoven",
+      "era": "Klassik",
+      "pieceType": "Sinfonie",
+      "year": 1808,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Die Sinfonie wurde im März 1808 vollendet und am 22. Dezember desselben Jahres im Theater an der Wien uraufgeführt.",
+      "funFact": "Die oft wiederholte Erklärung, der Komponist habe das markante Anfangsmotiv selbst auf diese Weise gedeutet, ist historisch nicht gesichert."
+    },
+    "spotify:4XNa6o7SscAePOk8SR2nmB": {
+      "piece": "The Nutcracker Suite, Op. 71a: III. Waltz of the Flowers",
+      "composer": "Pyotr Ilyich Tchaikovsky",
+      "era": "Romantik",
+      "pieceType": "Walzer",
+      "year": 1892,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Natur"
+      ],
+      "historicalFact": "Die Orchestersuite wurde im Januar und Februar 1892 aus einem Ballett zusammengestellt; der betreffende Satz steht an dritter Stelle.",
+      "funFact": "Die Suite wurde am 19. März 1892 in Sankt Petersburg uraufgeführt, noch bevor das Ballett im Dezember desselben Jahres erstmals auf die Bühne kam."
+    },
+    "spotify:43bSKCMWHIuBsUVmQcDX1J": {
+      "piece": "Rêverie, L. 68 (CD 76)",
+      "composer": "Claude Debussy",
+      "era": "Moderne",
+      "pieceType": "Klavierstück",
+      "year": 1890,
+      "source": "foundry",
+      "subEra": "Impressionismus",
+      "themes": [
+        "Träumerei",
+        "Sehnsucht"
+      ],
+      "historicalFact": "Das Klavierstück entstand 1890 und erschien 1891 im Druck. In einem Brief von 1905 äußerte sich der Komponist abfällig darüber und sagte, er habe es rasch geschrieben.",
+      "funFact": "Obwohl der Komponist das Klavierstück später gering schätzte, wurde es zu einem seiner bekanntesten."
+    },
+    "spotify:2B3o5ddgGObs1M0CGkdTr9": {
+      "piece": "The New Four Seasons – Vivaldi Recomposed: Spring 1",
+      "composer": "Max Richter",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Violinkonzert",
+      "year": 2022,
+      "source": "foundry",
+      "subEra": "Postmoderne",
+      "themes": [
+        "Frühling",
+        "Natur"
+      ],
+      "historicalFact": "Die neue Fassung wurde 2022 mit der Geigerin Elena Urioste und dem Chineke! Orchestra aufgenommen.",
+      "funFact": null
+    },
+    "spotify:0Sf19i8LponArFzkeugZXJ": {
+      "piece": "Der Nussknacker, Suite aus dem Ballett, Op. 71a: Danse russe (Trepak)",
+      "composer": "Pjotr Iljitsch Tschaikowski",
+      "era": "Romantik",
+      "pieceType": "Tanz",
+      "year": 1892,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Die Suite wurde im Januar und Februar 1892 zusammengestellt und am 19. März desselben Jahres in Sankt Petersburg unter der Leitung des Komponisten uraufgeführt.",
+      "funFact": "Die Suite entstand als Ersatz für eine zuvor vernichtete sinfonische Ballade. Der hier zu hörende Satz ist der vierte von acht Sätzen der Suite."
+    },
+    "spotify:56kQfKBwM1PnNxB7AqkTQZ": {
+      "piece": "Ungarische Tänze, WoO 1: Nr. 5 in g-Moll, Allegro (Orchesterfassung von Martin Schmeling)",
+      "composer": "Johannes Brahms",
+      "era": "Romantik",
+      "pieceType": "Tanz",
+      "year": 1869,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Tanz",
+        "ungarische Musiktradition"
+      ],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:4rrrn8OLrttq7r9RgNXalU": {
+      "piece": "Klavierkonzert Nr. 2 in c-Moll, op. 18: 2. Satz, Adagio sostenuto",
+      "composer": "Sergei Rachmaninoff",
+      "era": "Romantik",
+      "pieceType": "Klavierkonzert",
+      "year": 1901,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Das Konzert wurde 1901 vollendet; der langsame Satz erklang bereits am 2. Dezember 1900 gemeinsam mit dem dritten Satz erstmals öffentlich.",
+      "funFact": "Das Konzert entstand nach dem Misserfolg einer früheren Sinfonie und einer schweren schöpferischen Krise. Die Widmung an einen Arzt würdigte dessen Hilfe in dieser Zeit."
+    },
+    "spotify:3Sy6wgTNEp6vSgLs4EyXAf": {
+      "piece": "Flight from the City",
+      "composer": "Jóhann Jóhannsson",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Klavierquintett",
+      "year": 2016,
+      "source": "foundry",
+      "subEra": "Postminimalismus",
+      "themes": [],
+      "historicalFact": "Dieses Stück eröffnet ein 2016 erschienenes Album und ist für Klavier und Streichquartett besetzt.",
+      "funFact": null
+    },
+    "spotify:4hDUJm09kv4tWu6cHKickD": {
+      "piece": "Theme from Schindler's List",
+      "composer": "John Williams",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Filmmusikthema",
+      "year": 1993,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Holocaust",
+        "Erinnerung",
+        "Leid",
+        "Hoffnung"
+      ],
+      "historicalFact": "Die Filmmusik zu einem Film von Steven Spielberg gewann 1994 den Oscar für die beste Filmmusik.",
+      "funFact": "Bei der Originalaufnahme spielte Itzhak Perlman das Violinsolo."
+    },
+    "spotify:6xdhAIbohZbctt3rstAsnH": {
+      "piece": "The Four Seasons Recomposed: Summer 1",
+      "composer": "Max Richter",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Konzert für Violine und Streichorchester",
+      "year": 2012,
+      "source": "foundry",
+      "subEra": "Postminimalismus",
+      "themes": [
+        "Natur",
+        "Sommer"
+      ],
+      "historicalFact": "Diese Komposition interpretiert Antonio Vivaldis Violinkonzerte neu und wurde 2012 uraufgeführt.",
+      "funFact": "Große Teile der Vorlage blieben unangetastet; ihnen wurden eigene, repetitive Klangschichten gegenübergestellt."
+    },
+    "spotify:2gMCNoPiMjuVMmzQRlOXMV": {
+      "piece": "Suite Nr. 1 für Violoncello solo in G-Dur, BWV 1007: I. Prélude",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Präludium",
+      "year": 1720,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Diese Suite entstand während der Köthener Zeit des Komponisten und gehört zu einer Sammlung von sechs Suiten für Violoncello solo. Die früheste erhaltene Abschrift der Sammlung stammt von etwa 1727–1731.",
+      "funFact": "Das Stück besteht größtenteils aus fließenden gebrochenen Akkorden, die auf einem einzelnen Cello den Eindruck vielstimmiger, harmonisch bewegter Musik erzeugen."
+    },
+    "spotify:4SFBV7SRNG2e2kyL1F6kjU": {
+      "piece": "Das Wohltemperierte Klavier I, Präludium Nr. 1 in C-Dur, BWV 846",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Präludium",
+      "year": 1722,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Der erste Teil einer Sammlung mit 24 Präludien und Fugen wurde 1722 zusammengestellt; die Stücke stehen jeweils in einer anderen Dur- oder Molltonart.",
+      "funFact": "Dieses Präludium inspirierte Charles Gounod zu einer Komposition, die später als Grundlage für eine bekannte Vertonung eines Gebets diente."
+    },
+    "spotify:3weNRklVDqb4Rr5MhKBR3D": {
+      "piece": "Nuvole Bianche",
+      "composer": "Ludovico Einaudi",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Klavierstück",
+      "year": 2004,
+      "source": "foundry",
+      "subEra": "Postminimalismus",
+      "themes": [],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:0H2VhGUC3P3hvwz8rdGIpC": {
+      "piece": "Bagatelle in a-Moll, WoO 59 („Für Elise“)",
+      "composer": "Ludwig van Beethoven",
+      "era": "Klassik",
+      "pieceType": "Bagatelle",
+      "year": 1810,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Dieses Stück entstand im April 1810 und wurde erst 1867, Jahrzehnte nach dem Tod des Komponisten, veröffentlicht.",
+      "funFact": "Das Autograf, auf dem die Widmung beruhte, ist verschollen. Bis heute ist daher nicht sicher geklärt, wer damit gemeint war."
+    },
+    "spotify:40cHwc449hRmhHLpJBALBq": {
+      "piece": "Orchestersuite Nr. 3 in D-Dur, BWV 1068: II. Air",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Air",
+      "year": 1730,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Die Suite entstand vermutlich um 1730; ihr zweiter Satz ist für Streicher und Basso continuo gesetzt. Eine Bearbeitung von August Wilhelmj aus dem Jahr 1871 machte diesen Satz weithin bekannt.",
+      "funFact": "Eine Bearbeitung für Violine und Klavier aus dem Jahr 1871 machte diesen Satz bekannt. Im Original erklingt er in D-Dur mit Streichern und Basso continuo."
+    },
+    "spotify:0Dkibk70FDp6t7eOZNemNQ": {
+      "piece": "Una Mattina",
+      "composer": "Ludovico Einaudi",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Klavierstück",
+      "year": 2004,
+      "source": "foundry",
+      "subEra": "Postminimalismus",
+      "themes": [],
+      "historicalFact": "Dieses Stück erschien 2004 als Titelstück eines Albums. Der Komponist schrieb es und spielte es selbst am Klavier.",
+      "funFact": null
+    },
+    "spotify:6BywXdPigCH0sgHlJ98kuQ": {
+      "piece": "Finlandia, Op. 26",
+      "composer": "Jean Sibelius",
+      "era": "Romantik",
+      "pieceType": "Sinfonische Dichtung",
+      "year": 1899,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Finnischer Nationalismus",
+        "Freiheit",
+        "Vaterland"
+      ],
+      "historicalFact": "Dieses Werk entstand 1899 zunächst als Schlussstück einer Bühnenmusik zu den Pressetagen in Helsinki. Es fiel in eine Zeit, in der die finnische Autonomie unter russischer Herrschaft eingeschränkt wurde.",
+      "funFact": "Die hymnische Melodie des ruhigen Mittelteils wurde später als eigenständiges Lied mit Texten in mehreren Sprachen bekannt. Sie wird oft mit der finnischen Nationalhymne verwechselt, ist aber nicht diese Hymne."
+    },
+    "spotify:1VqjEgnHBTHogQrQhZ8dwe": {
+      "piece": "Karelia-Suite, Op. 11: III. Alla marcia",
+      "composer": "Jean Sibelius",
+      "era": "Romantik",
+      "pieceType": "Marsch",
+      "year": 1893,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Karelische Geschichte",
+        "Finnische Kultur"
+      ],
+      "historicalFact": "Die Musik entstand 1893 für eine Benefizveranstaltung einer Studentenverbindung. Die später zusammengestellte Suite enthält eine Auswahl aus der ursprünglich umfangreicheren Bühnenmusik.",
+      "funFact": "Das Finale gehört zu den drei Sätzen der Suite. Die ursprüngliche Bühnenmusik umfasste acht Tableaus und weitere Nummern."
+    },
+    "spotify:3icDAkAImzq03VBb6j5wE5": {
+      "piece": "Klavierkonzert Nr. 21 in C-Dur, KV 467: II. Andante",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Satz eines Klavierkonzerts",
+      "year": 1785,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Der Komponist vollendete dieses Konzert am 9. März 1785 in Wien. Bereits am folgenden Tag wurde es im Wiener Burgtheater aufgeführt, wobei er selbst den Solopart übernahm.",
+      "funFact": "Der langsame Satz wurde durch einen schwedischen Film aus dem Jahr 1967 so eng mit diesem Film verbunden, dass das Konzert gelegentlich nach ihm benannt wird."
+    },
+    "spotify:6pt8oGfiwgidz03nGw1zTb": {
+      "piece": "Orchestersuite Nr. 3 D-Dur, BWV 1068: II. Air",
+      "composer": "Johann Sebastian Bach",
+      "era": "Barock",
+      "pieceType": "Air",
+      "year": 1730,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [],
+      "historicalFact": "Die Suite entstand um 1730 und ist für Streicher und Basso continuo gesetzt. Eine spätere Bearbeitung von August Wilhelmj machte ihren zweiten Satz weithin bekannt.",
+      "funFact": null
+    },
+    "spotify:2bAhKEE4IGbnMQ7CjejvAa": {
+      "piece": "O magnum mysterium, Ch. 3",
+      "composer": "Giovanni Gabrieli",
+      "era": "Renaissance",
+      "pieceType": "Motette",
+      "year": 1587,
+      "source": "foundry",
+      "subEra": "Spätrenaissance",
+      "themes": [
+        "Weihnachten",
+        "Geburt Christi",
+        "Religion",
+        "Staunen"
+      ],
+      "historicalFact": "Diese achtstimmige Motette erschien 1587 in einer veröffentlichten Sammlung. Ihr Text besingt das Weihnachtswunder und die Tiere, die das neugeborene Christuskind sehen.",
+      "funFact": "Die acht Stimmen sind auf zwei vierstimmige Chöre verteilt, die einander musikalisch gegenübergestellt werden können. Das ist ein Beispiel venezianischer Mehrchörigkeit."
+    },
+    "spotify:7Jh43f14PiFEvWSTGu5bfR": {
+      "piece": "Sinfonie Nr. 9 in Es-Dur, op. 70: V. Allegretto",
+      "composer": "Dmitri Schostakowitsch",
+      "era": "Moderne",
+      "pieceType": "Sinfonie",
+      "year": 1945,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Diese Sinfonie entstand 1945 und wurde am 3. November desselben Jahres in Leningrad unter der Leitung von Jewgeni Mrawinski uraufgeführt. Statt der erwarteten monumentalen Siegesmusik entstand ein vergleichsweise leichtes, ironisches Werk.",
+      "funFact": "Der fünfte Satz beginnt mit einem Largo-Solo des Fagotts, bevor das Allegretto einsetzt. Die Sinfonie endet mit einem virtuosen Fagott-Solo."
+    },
+    "spotify:2LR6lZHhpdzlTQsEfiJQaP": {
+      "piece": "Sinfonie Nr. 5 in d-Moll, Op. 47: IV. Allegro non troppo",
+      "composer": "Dmitri Schostakowitsch",
+      "era": "Moderne",
+      "pieceType": "Sinfonie",
+      "year": 1937,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": "Diese Sinfonie entstand 1937 unter dem Druck offizieller Kritik an der Musik des Komponisten. Sie wurde am 21. November desselben Jahres in Leningrad unter der Leitung von Jewgeni Mrawinski uraufgeführt.",
+      "funFact": "Das triumphal klingende Finale wurde unterschiedlich gedeutet: Manche hörten darin sozialistischen Siegesjubel, andere einen erzwungenen und bedrohlichen Triumph."
+    },
+    "spotify:2xizRhme7pYeITbH1NLLGt": {
+      "piece": "Schwanensee, op. 20: II. Akt, Nr. 10: Szene (Moderato)",
+      "composer": "Pjotr Iljitsch Tschaikowski",
+      "era": "Romantik",
+      "pieceType": "Ballettszene",
+      "year": 1875,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Liebe",
+        "Verzauberung",
+        "Sehnsucht"
+      ],
+      "historicalFact": "Dieses Ballett entstand zwischen 1875 und 1877. Die Uraufführung fand 1877 im Bolschoi-Theater in Moskau statt.",
+      "funFact": "Die Szene im zweiten Akt führt ein Thema ein, das zu den berühmtesten musikalischen Motiven des Balletts zählt."
+    },
+    "spotify:1mi8PRlOY7VSAwkhdX4qLt": {
+      "piece": "Die vier Jahreszeiten, Op. 8 – Violinkonzert Nr. 2 g-Moll, „Der Sommer“ (L’estate), RV 315: III. Presto",
+      "composer": "Antonio Vivaldi",
+      "era": "Barock",
+      "pieceType": "Violinkonzert",
+      "year": 1723,
+      "source": "foundry",
+      "subEra": "Hochbarock",
+      "themes": [
+        "Natur",
+        "Gewitter"
+      ],
+      "historicalFact": "Die Sammlung mit vier Violinkonzerten wurde 1725 in Amsterdam veröffentlicht. Jedem Konzert ist ein Sonett zugeordnet, das die dargestellten Szenen beschreibt.",
+      "funFact": "Im Finale zeichnen rasende Läufe und heftige Tutti-Passagen den im Sonett beschriebenen Sturm mit Wind, Donner und Hagel nach."
+    },
+    "spotify:1e2QVQsoNAwAFROq8kN7M8": {
+      "piece": "Sinfonie Nr. 40 g-Moll, KV 550: I. Molto allegro",
+      "composer": "Wolfgang Amadeus Mozart",
+      "era": "Klassik",
+      "pieceType": "Sinfoniesatz",
+      "year": 1788,
+      "source": "foundry",
+      "subEra": "Wiener Klassik",
+      "themes": [],
+      "historicalFact": "Der Komponist vollendete die Sinfonie am 25. Juli 1788 in Wien. Sie gehört zu den drei Sinfonien, die er in jenem Sommer komponierte.",
+      "funFact": "Der Komponist überarbeitete die Sinfonie später: In einer zweiten Fassung ergänzte er Klarinetten und passte unter anderem die Oboenstimmen an."
+    },
+    "spotify:2Xz4hxOYFPVdbZQuEq49FY": {
+      "piece": "Klavierkonzert Nr. 1 in b-Moll, op. 23, TH 55: 1. Satz, Allegro non troppo e molto maestoso (Ausschnitt)",
+      "composer": "Pjotr Iljitsch Tschaikowski",
+      "era": "Romantik",
+      "pieceType": "Klavierkonzert",
+      "year": 1875,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [],
+      "historicalFact": "Der Komponist schrieb das Konzert 1874–1875. Hans von Bülow spielte die Uraufführung am 25. Oktober 1875 in Boston.",
+      "funFact": "Der Komponist widmete das Konzert zunächst Nikolai Rubinstein. Nach dessen scharfer Zurückweisung überarbeitete er es und widmete es schließlich Hans von Bülow."
+    },
+    "spotify:3MfpnLwUxjJUaMxcn29HjD": {
+      "piece": "Sinfonie in c-Moll (1834), IV. Allegro molto",
+      "composer": "Philip Cipriani Hambly Potter",
+      "era": "Romantik",
+      "pieceType": "Sinfonie",
+      "year": 1834,
+      "source": "foundry",
+      "subEra": "Frühromantik",
+      "themes": [],
+      "historicalFact": "Der Komponist schrieb die Sinfonie 1834. Sie ist eine seiner neun erhaltenen Sinfonien.",
+      "funFact": null
+    },
+    "spotify:3By9jCy6b4dv5XnlhvIWwx": {
+      "piece": "Messa da Requiem: Dies irae",
+      "composer": "Giuseppe Verdi",
+      "era": "Romantik",
+      "pieceType": "Chorstück",
+      "year": 1874,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Tod",
+        "Religion",
+        "Jüngstes Gericht",
+        "Furcht"
+      ],
+      "historicalFact": "Der Komponist schrieb die Totenmesse zum Gedenken an den italienischen Schriftsteller Alessandro Manzoni. Die Uraufführung fand am 22. Mai 1874 in Mailand unter der Leitung des Komponisten statt.",
+      "funFact": "Zu Beginn dieses Abschnitts setzt der Komponist eine große Trommel mit wuchtigen Schlägen ein."
+    },
+    "spotify:0WHS6qbZ8EGIChqIejJph1": {
+      "piece": "Die Walküre, WWV 86B: Act III, Vorspiel („Walkürenritt“ / „Ritt der Walküren“)",
+      "composer": "Richard Wagner",
+      "era": "Romantik",
+      "pieceType": "Vorspiel",
+      "year": 1856,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Mythologie",
+        "Heldentum"
+      ],
+      "historicalFact": "Dieses orchestrale Vorspiel eröffnet die erste Szene des dritten Aufzugs einer Oper, die 1870 in München uraufgeführt wurde.",
+      "funFact": "Das Vorspiel wurde als eigenständiges Orchesterstück weithin bekannt, obwohl es in der Oper eine Szene einleitet."
+    },
+    "spotify:2M5i6KDGb4eu5k99zny9wB": {
+      "piece": "Klavierkonzert Nr. 1: III. Allegro con passione",
+      "composer": "Alexey Shor",
+      "era": "Zeitgenössische Musik",
+      "pieceType": "Klavierkonzert",
+      "year": 2023,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [],
+      "historicalFact": null,
+      "funFact": null
+    },
+    "spotify:6HGCJyDz6kYUVlSergY6Fw": {
+      "piece": "Cellokonzert Nr. 2 d-Moll, op. 119: II. Allegro non troppo – Cadenza – Molto allegro",
+      "composer": "Camille Saint-Saëns",
+      "era": "Romantik",
+      "pieceType": "Cellokonzert",
+      "year": 1902,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [],
+      "historicalFact": "Der Komponist vollendete das Konzert im November 1902 und widmete es dem niederländischen Cellisten Joseph Hollman. Hollman spielte die Uraufführung am 5. Februar 1905 in Paris.",
+      "funFact": "Das Konzert besteht aus zwei großen Sätzen statt der für ein Konzert üblichen drei. Der zweite Satz verbindet langsame und schnelle Abschnitte und enthält eine Solokadenz."
+    },
+    "spotify:4Q7oYxLvMr7kOuCXDnZFue": {
+      "piece": "Eine Alpensinfonie, op. 64, TrV 233: Gewitter und Sturm, Abstieg",
+      "composer": "Richard Strauss",
+      "era": "Moderne",
+      "pieceType": "Sinfonische Dichtung",
+      "year": 1915,
+      "source": "foundry",
+      "subEra": null,
+      "themes": [
+        "Natur",
+        "Bergbesteigung",
+        "Gewitter",
+        "Abstieg"
+      ],
+      "historicalFact": "Der Komponist schrieb diese Komposition zwischen 1911 und 1915. Das Werk wurde am 28. Oktober 1915 in Berlin vom Dresdner Hoforchester unter seiner Leitung uraufgeführt.",
+      "funFact": "Für die Darstellung eines Unwetters schrieb der Komponist ungewöhnliche Effektinstrumente wie Windmaschine und Donnerblech vor, um die Naturgewalt besonders plastisch klingen zu lassen."
+    },
+    "spotify:7ziy9EUNCwYgXQsqxyW7pb": {
+      "piece": "Eine Nacht auf dem kahlen Berge (auch: Johannisnacht auf dem kahlen Berge)",
+      "composer": "Modest Mussorgski",
+      "era": "Romantik",
+      "pieceType": "Sinfonische Dichtung",
+      "year": 1867,
+      "source": "foundry",
+      "subEra": "Hochromantik",
+      "themes": [
+        "Hexensabbat",
+        "russische Folklore",
+        "Übernatürliches"
+      ],
+      "historicalFact": "Der Komponist vollendete die ursprüngliche Orchesterfassung 1867. Eine heute oft gespielte Fassung wurde nach seinem Tod von Nikolai Rimski-Korsakow bearbeitet und 1886 uraufgeführt.",
+      "funFact": "Eine Bearbeitung von Leopold Stokowski machte das Werk 1940 durch einen Disney-Animationsfilm einem großen Kinopublikum bekannt."
+    },
+    "spotify:3FTtol76FmRdVNRUO42csG": {
+      "piece": "The Year 1812 (1812 Overture), Op. 49, TH 49",
+      "composer": "Pjotr Iljitsch Tschaikowski",
+      "era": "Romantik",
+      "pieceType": "Festouvertüre",
+      "year": 1880,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Krieg",
+        "Vaterland"
+      ],
+      "historicalFact": "Das Werk entstand 1880 zum Gedenken an die Abwehr von Napoleons Russlandfeldzug. Die offizielle Uraufführung fand am 20. August 1882 in Moskau statt.",
+      "funFact": "Für den Kanonenschusseffekt mussten laut Partitur nicht zwingend echte Kanonen verwendet werden: Auch eine große Trommel konnte entsprechend geschlagen werden."
+    },
+    "spotify:5wP8VOvKZRRhFRXOvLXkf1": {
+      "piece": "Tod und Verklärung, Op. 24, TrV 158",
+      "composer": "Richard Strauss",
+      "era": "Romantik",
+      "pieceType": "Sinfonische Dichtung",
+      "year": 1889,
+      "source": "foundry",
+      "subEra": "Spätromantik",
+      "themes": [
+        "Tod",
+        "Verklärung",
+        "Erinnerung",
+        "künstlerisches Streben"
+      ],
+      "historicalFact": "Diese Tondichtung wurde am 18. November 1889 vollendet und am 21. Juni 1890 beim Musikfest in Eisenach uraufgeführt. Der Komponist dirigierte selbst.",
+      "funFact": "Für den orchestralen Höhepunkt ist ein Tamtam vorgesehen – ein großer Gong, der dem Klang besondere Wucht verleiht."
     }
   }
 }

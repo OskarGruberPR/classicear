@@ -21,7 +21,8 @@ export function foundryPiece(value:FoundryResult):PreparedYear|undefined {
   const {piece,composer,era,pieceType,year}=value;
   if (!piece || !composer || !era || !pieceType || year===null) return;
   if (piece.length>500 || composer.length>300 || era.length>100 || pieceType.length>100) return;
-  return {piece,composer,era,pieceType,year,source:'foundry'};
+  return {piece,composer,era,pieceType,year,source:'foundry',subEra:value.subEra,themes:value.themes,
+    historicalFact:value.historicalFact,funFact:value.funFact};
 }
 
 export function retryableFoundryError(error:unknown) {
